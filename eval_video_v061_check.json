@@ -1,0 +1,56 @@
+{
+  "video": "benben_v0.6.1_demo.mp4",
+  "policy": "bc_policy_v0.6.1.pkl",
+  "camera": "wrist_camera_v3 (right-handed, no mirror, rigid)",
+  "fps": 20,
+  "total_video_frames": 691,
+  "episodes": [
+    {
+      "lifted": true,
+      "placed": true,
+      "place_err_cm": 2.1303933480335333,
+      "collision_steps": 0,
+      "recorded_frames": 304
+    },
+    {
+      "lifted": true,
+      "placed": false,
+      "place_err_cm": 6.519452874566832,
+      "collision_steps": 0,
+      "recorded_frames": 327
+    }
+  ],
+  "segmentation_sampled_frames": 158,
+  "body_in_wrist_view_frames": {
+    "base": 0,
+    "shoulder": 0,
+    "upper_arm": 0,
+    "lower_arm": 0,
+    "wrist": 0,
+    "gripper": 158,
+    "moving_jaw_so101_v1": 158,
+    "cube": 129
+  },
+  "cube_pixel_frac_by_stage_pct": {
+    "search": 0.0,
+    "hover": 0.059133333333333336,
+    "descend": 5.910136842105264,
+    "close": 6.3364,
+    "lift": 5.804685714285714,
+    "carry": 4.848876190476191,
+    "place": 3.0572000000000004,
+    "open": 2.1533999999999995,
+    "retreat": 0.6237999999999999
+  },
+  "wrist_frame_diff": {
+    "mean": 2.4507184737678855,
+    "median": 1.292072,
+    "max": 17.567873333333335,
+    "n": 629
+  },
+  "up_vector_turn_deg": {
+    "mean": 1.5092263362043716,
+    "max": 14.341551384901324,
+    "frames_over_20deg": 0
+  }
+}

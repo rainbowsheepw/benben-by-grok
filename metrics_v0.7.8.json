@@ -1,0 +1,410 @@
+{
+  "runtime": "v078 symmetric stereo center[-10,-8,0]cm tilt34 baseline3cm +-1.5cm, 192px bbox feature, fuse0.5 mono, servo approach, seat depth1.4cm unchanged",
+  "mount": {
+    "center_local_cm": [
+      -10,
+      -8,
+      0
+    ],
+    "tilt_deg": 34,
+    "baseline_cm": 3,
+    "left_local_cm": [
+      -10,
+      -8,
+      1.5
+    ],
+    "right_local_cm": [
+      -10,
+      -8,
+      -1.5
+    ],
+    "optical_axes": "parallel",
+    "stereo_res_px": 192,
+    "feature": "bbox_center",
+    "disp_bias_px96": -0.25,
+    "fuse_weight_stereo": 0.5
+  },
+  "validate": {
+    "rigidity": {
+      "baseline_cm": 3.0,
+      "center_local_cm": [
+        -10.0,
+        -8.0,
+        0.0
+      ],
+      "tilt_deg": 34.0,
+      "baseline_err_mm_max": 4.85722573273506e-14,
+      "optical_axis_angle_deg_max": 8.537736462515939e-07,
+      "det_left": 1.0,
+      "det_right": 1.0,
+      "left_local_mean_cm": [
+        -10.000000000000005,
+        -8.000000000000004,
+        1.500000000000001
+      ],
+      "right_local_mean_cm": [
+        -10.000000000000007,
+        -8.000000000000004,
+        -1.5000000000000009
+      ],
+      "left_local_std_mm": [
+        1.4967758709334046e-13,
+        1.146115403687305e-13,
+        3.0232005048181434e-14
+      ],
+      "right_local_std_mm": [
+        1.7570890692705247e-13,
+        1.1325074156334165e-13,
+        2.6836402048467535e-14
+      ],
+      "symmetry_center_z_cm": 1.734723475976807e-16
+    },
+    "ranging_inview": {
+      "n_samples": 38,
+      "mono_left": {
+        "n": 38,
+        "gate_pass_rate": 1.0,
+        "z_bias_cm": -3.8399005409082405,
+        "z_mae_cm": 4.152569996239743,
+        "xyz_mae_cm": 4.439585641996832,
+        "gate_counts": {}
+      },
+      "stereo2": {
+        "n": 37,
+        "gate_pass_rate": 0.9736842105263158,
+        "z_bias_cm": 0.10699084030428682,
+        "z_mae_cm": 1.8624905984041022,
+        "xyz_mae_cm": 1.9876519420254626,
+        "gate_counts": {
+          "ok": 37,
+          "ratio": 1
+        }
+      },
+      "stereo2.5": {
+        "n": 37,
+        "gate_pass_rate": 0.9736842105263158,
+        "z_bias_cm": -0.1837249031734558,
+        "z_mae_cm": 1.2061583776862568,
+        "xyz_mae_cm": 1.3440569631156303,
+        "gate_counts": {
+          "ok": 37,
+          "ratio": 1
+        }
+      },
+      "stereo3": {
+        "n": 37,
+        "gate_pass_rate": 0.9736842105263158,
+        "z_bias_cm": 0.10537484071610072,
+        "z_mae_cm": 1.0466144388795995,
+        "xyz_mae_cm": 1.1676561986335239,
+        "gate_counts": {
+          "ok": 37,
+          "ratio": 1
+        }
+      },
+      "stereo3.5": {
+        "n": 36,
+        "gate_pass_rate": 0.9473684210526315,
+        "z_bias_cm": 0.1575202397238582,
+        "z_mae_cm": 0.9321491967240383,
+        "xyz_mae_cm": 1.043682303685625,
+        "gate_counts": {
+          "ok": 36,
+          "ratio": 2
+        }
+      },
+      "stereo_final_calibdr": {
+        "n": 37,
+        "gate_pass_rate": 0.9736842105263158,
+        "z_bias_cm": 0.13318780593051896,
+        "z_mae_cm": 1.233475169476529,
+        "xyz_mae_cm": 1.3689964148801197,
+        "gate_counts": {}
+      },
+      "old_asym_b6": {
+        "n": 18,
+        "gate_pass_rate": 0.47368421052631576,
+        "z_bias_cm": 0.202788859636977,
+        "z_mae_cm": 1.787060987364726,
+        "xyz_mae_cm": 1.9805021199558002,
+        "gate_counts": {}
+      }
+    }
+  },
+  "acceptance_native": {
+    "acceptance_new": {
+      "悬停对准": {
+        "n": 16,
+        "common_complete_rate": 0.75,
+        "left_complete_rate": 0.8125,
+        "right_complete_rate": 0.8125,
+        "gripper_ratio_left": 0.22187174479166666,
+        "gripper_ratio_right": 0.1726980251736111,
+        "vis_left": 0.8708689599719753,
+        "vis_right": 0.8718904348925294,
+        "cube_px_left": 9931.0625,
+        "cube_px_right": 10573.9375,
+        "arm_px_max": 0
+      },
+      "闭合夹爪": {
+        "n": 16,
+        "common_complete_rate": 0.8125,
+        "left_complete_rate": 0.875,
+        "right_complete_rate": 0.8125,
+        "gripper_ratio_left": 0.20653157552083334,
+        "gripper_ratio_right": 0.19102430555555555,
+        "vis_left": 0.847559130839222,
+        "vis_right": 0.8454283800742588,
+        "cube_px_left": 11227.1875,
+        "cube_px_right": 11915.1875,
+        "arm_px_max": 0
+      },
+      "搬运": {
+        "n": 11,
+        "common_complete_rate": 0.9090909090909091,
+        "left_complete_rate": 1.0,
+        "right_complete_rate": 0.9090909090909091,
+        "gripper_ratio_left": 0.20566879734848484,
+        "gripper_ratio_right": 0.19044507575757574,
+        "vis_left": 0.9892740464312236,
+        "vis_right": 0.9842154029746812,
+        "cube_px_left": 15024.545454545454,
+        "cube_px_right": 16179.727272727272,
+        "arm_px_max": 0
+      }
+    },
+    "acceptance_old": {
+      "悬停对准": {
+        "n": 16,
+        "common_complete_rate": 0.0,
+        "left_complete_rate": 0.6875,
+        "right_complete_rate": 0.125,
+        "gripper_ratio_left": 0.37439805772569446,
+        "gripper_ratio_right": 0.09278238932291666,
+        "vis_left": 0.8054192790867364,
+        "vis_right": 0.5926345604650023,
+        "cube_px_left": 13488.3125,
+        "cube_px_right": 7032.625,
+        "arm_px_max": 4796
+      },
+      "闭合夹爪": {
+        "n": 16,
+        "common_complete_rate": 0.0625,
+        "left_complete_rate": 0.6875,
+        "right_complete_rate": 0.0625,
+        "gripper_ratio_left": 0.38669433593749997,
+        "gripper_ratio_right": 0.09201633029513889,
+        "vis_left": 0.7763874095648086,
+        "vis_right": 0.5610942073060852,
+        "cube_px_left": 15184.9375,
+        "cube_px_right": 7226.0625,
+        "arm_px_max": 0
+      },
+      "搬运": {
+        "n": 11,
+        "common_complete_rate": 0.0,
+        "left_complete_rate": 1.0,
+        "right_complete_rate": 0.0,
+        "gripper_ratio_left": 0.3858972537878787,
+        "gripper_ratio_right": 0.09616595643939396,
+        "vis_left": 0.9678521434639542,
+        "vis_right": 0.7464925830792183,
+        "cube_px_left": 22498.909090909092,
+        "cube_px_right": 7301.727272727273,
+        "arm_px_max": 0
+      }
+    },
+    "sheet_stats": {
+      "悬停对准": {
+        "左目": {
+          "base": 0,
+          "shoulder": 0,
+          "upper_arm": 0,
+          "lower_arm": 0,
+          "wrist": 0,
+          "gripper": 31151,
+          "moving_jaw_so101_v1": 20609,
+          "cube": 5951,
+          "total_px": 230400,
+          "cube_margin_px": 141
+        },
+        "右目": {
+          "base": 0,
+          "shoulder": 0,
+          "upper_arm": 0,
+          "lower_arm": 0,
+          "wrist": 0,
+          "gripper": 31084,
+          "moving_jaw_so101_v1": 9157,
+          "cube": 6064,
+          "total_px": 230400,
+          "cube_margin_px": 126
+        }
+      },
+      "闭合夹爪": {
+        "左目": {
+          "base": 0,
+          "shoulder": 0,
+          "upper_arm": 0,
+          "lower_arm": 0,
+          "wrist": 0,
+          "gripper": 29243,
+          "moving_jaw_so101_v1": 17271,
+          "cube": 15415,
+          "total_px": 230400,
+          "cube_margin_px": 131
+        },
+        "右目": {
+          "base": 0,
+          "shoulder": 0,
+          "upper_arm": 0,
+          "lower_arm": 0,
+          "wrist": 0,
+          "gripper": 29770,
+          "moving_jaw_so101_v1": 13136,
+          "cube": 16930,
+          "total_px": 230400,
+          "cube_margin_px": 63
+        }
+      },
+      "搬运": {
+        "左目": {
+          "base": 0,
+          "shoulder": 0,
+          "upper_arm": 0,
+          "lower_arm": 0,
+          "wrist": 0,
+          "gripper": 30697,
+          "moving_jaw_so101_v1": 18226,
+          "cube": 16731,
+          "total_px": 230400,
+          "cube_margin_px": 88
+        },
+        "右目": {
+          "base": 0,
+          "shoulder": 0,
+          "upper_arm": 0,
+          "lower_arm": 0,
+          "wrist": 0,
+          "gripper": 30213,
+          "moving_jaw_so101_v1": 17592,
+          "cube": 18117,
+          "total_px": 230400,
+          "cube_margin_px": 89
+        }
+      }
+    },
+    "mount": {
+      "center_local_cm": [
+        -10.0,
+        -8.0,
+        0.0
+      ],
+      "tilt_deg": 34.0,
+      "baseline_cm": 3.0
+    }
+  },
+  "scan_mount_synthetic_gate_hover": {
+    "old_asym_b6": 0.0625,
+    "sym_b3_center-10_-8_t34": 0.7
+  },
+  "grasp_air_std": {
+    "n": 50,
+    "success_rate": 0.46,
+    "held_rate": 0.46,
+    "hand_contact_rate": 0.4,
+    "seat_depth_cm_held": 1.2503066151005688,
+    "err_cm_held": 2.3909314611851262,
+    "stereo_ok_mean": 130.46,
+    "stereo_fail_mean": 92.1,
+    "gate_totals": {
+      "missing": 3788,
+      "edge": 686,
+      "ok": 6559,
+      "sanity": 35,
+      "ratio": 78,
+      "near": 17
+    }
+  },
+  "grasp_air_dr": {
+    "n": 50,
+    "success_rate": 0.38,
+    "held_rate": 0.38,
+    "hand_contact_rate": 0.52,
+    "seat_depth_cm_held": 1.6223024230196537,
+    "err_cm_held": 2.6121032564934064,
+    "stereo_ok_mean": 97.16,
+    "stereo_fail_mean": 141.24,
+    "gate_totals": {
+      "missing": 5592,
+      "edge": 750,
+      "ok": 4905,
+      "sanity": 47,
+      "ratio": 654,
+      "near": 19
+    }
+  },
+  "chain_std": {
+    "n": 50,
+    "lift_rate": 1.0,
+    "place_rate": 0.94,
+    "collision_rate": 0.0,
+    "mean_place_err_cm": 2.950125237998672
+  },
+  "chain_dr": {
+    "n": 50,
+    "lift_rate": 0.98,
+    "place_rate": 0.8,
+    "collision_rate": 0.04,
+    "mean_place_err_cm": 5.448323084269931
+  },
+  "comparisons": {
+    "grasp_held_std": {
+      "mono_v076": 0.52,
+      "old_stereo_v077": 0.5,
+      "v078": 0.46
+    },
+    "grasp_held_dr": {
+      "mono_v076": 0.28,
+      "old_stereo_v077": 0.28,
+      "v078": 0.38
+    },
+    "chain_std": {
+      "v077": [
+        0.94,
+        0.94,
+        0.0
+      ],
+      "v078": [
+        1.0,
+        0.94,
+        0.0
+      ]
+    },
+    "chain_dr": {
+      "v075": [
+        0.96,
+        0.88,
+        0.02
+      ],
+      "v078": [
+        0.98,
+        0.8,
+        0.04
+      ]
+    },
+    "ranging_z_mae_cm": {
+      "mono_left": 4.15,
+      "old_asym_b6_gate47pct": 1.79,
+      "v078_b3_gate97pct": 1.05
+    }
+  },
+  "ablations_n20": {
+    "B_mlp_approach_pure_stereo_held": 0.3,
+    "B_servo_approach_pure_stereo_held": 0.45,
+    "B_servo_fuse50_held": 0.65,
+    "A_servo_fuse50_held": 0.55,
+    "mono_mlp_held": 0.65,
+    "mono_servo_held": 0.7
+  }
+}

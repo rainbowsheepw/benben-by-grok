@@ -1,0 +1,28 @@
+{
+  "grasp_ground": {
+    "n": 40,
+    "success_rate": 0.075,
+    "collision_rate": 0.05,
+    "scenario": "clutter+size28-44mm+yaw+edge+DR"
+  },
+  "grasp_air": {
+    "n": 40,
+    "success_rate": 0.1,
+    "held_rate": 0.15,
+    "scenario": "hand_sway4-10mm+hand_occlusion_proxy+DR"
+  },
+  "chain_carry_place": {
+    "n": 40,
+    "lift_rate": 0.675,
+    "place_rate": 0.25,
+    "collision_rate": 0.025,
+    "scenario": "cup/box/tool_obstacles+edge_target+DR"
+  },
+  "place_air": {
+    "n": 30,
+    "success_rate": 0.8,
+    "mean_arrival_err_cm": 2.94253636086715,
+    "mean_hold_std_mm": 5.0517579044886025,
+    "scenario": "handover_pose_random+takeaway_timing_random+DR"
+  }
+}

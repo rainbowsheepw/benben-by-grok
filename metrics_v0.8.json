@@ -1,0 +1,1028 @@
+{
+  "version": "v0.8",
+  "date": "2026-12-27",
+  "method": "Residual RL: frozen v0.7.9 imitation backbone + small MLP residual delta-a, episodic KL-PPO (PPO clip + KL anchor to zero-residual prior N(0,0.5)); low-dim state obs, NumPy CPU (no PyTorch in venv)",
+  "method_rationale": "Sim allows online sampling, residual dim 3-5, terminal reward clear; KL anchor encodes do-not-destroy-backbone; IQL/AWAC offline value extrapolation unnecessary. Ordinary PPO on imitation weights not used.",
+  "constraints": {
+    "seat_depth_cm": 1.4,
+    "stereo_baseline_cm": 3.0,
+    "mount_locked": true,
+    "github_pushed": false
+  },
+  "reward": {
+    "air_v1": "2*holding+1*success+0.3*seat/3(only if holding)-1.5*hand_contact-0.02*pen_mm(cap25)-0.5*end_err(cap20cm)/20",
+    "air_v2": "hand_contact 1.5->0.3, pen 0.02->0.005 (v1 ablation: policy avoided hand, holding fell)",
+    "ground": "2*holding_true+1*(holding & true_end_err<6cm)-0.5*err(cap30)/30-0.02*collision_steps(cap25); err reported vs original end pose, residual cannot move target",
+    "irreg": "2*holding+bounded lifted-height shaping-0.02*collision_steps(cap25)"
+  },
+  "training": {
+    "air_v1": {
+      "skill": "air",
+      "iters": [
+        {
+          "iter": 0,
+          "reward_mean": 0.038012336758730024,
+          "holding_rate": 0.4375,
+          "delta_abs_mean": [
+            0.003744559837045275,
+            0.00382054640943329,
+            0.03031416420666,
+            0.0062893796375699295,
+            0.00703756992204282
+          ],
+          "ratio_mean": 1.0072852244774904,
+          "clip_frac": 0.14583333333333334,
+          "kl_to_prior": 0.012734008094475951,
+          "mu_abs_mean": 0.028401186737512723,
+          "std_mean": 0.45
+        },
+        {
+          "iter": 1,
+          "reward_mean": 0.12830111789750884,
+          "holding_rate": 0.4791666666666667,
+          "delta_abs_mean": [
+            0.003930312991756686,
+            0.003674012934153714,
+            0.025858225811354826,
+            0.005058414908846949,
+            0.006150986131112691
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.029930142347912286,
+          "mu_abs_mean": 0.04411799860738809,
+          "std_mean": 0.44846421811422754
+        },
+        {
+          "iter": 2,
+          "reward_mean": 0.11273913320252878,
+          "holding_rate": 0.5,
+          "delta_abs_mean": [
+            0.0036796400420373234,
+            0.0040028159501830024,
+            0.027549724735792175,
+            0.0066016216209272205,
+            0.004516426438406346
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.05697853285526298,
+          "mu_abs_mean": 0.060865898992260845,
+          "std_mean": 0.44958138211736953
+        },
+        {
+          "iter": 3,
+          "reward_mean": 0.20523021500020042,
+          "holding_rate": 0.4791666666666667,
+          "delta_abs_mean": [
+            0.004373621609291225,
+            0.0043748380610305945,
+            0.027847082497711007,
+            0.0060953033516159315,
+            0.007117169051082017
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.09725482136144653,
+          "mu_abs_mean": 0.07689210192869532,
+          "std_mean": 0.44986597513416493
+        },
+        {
+          "iter": 4,
+          "reward_mean": -0.1118331594770165,
+          "holding_rate": 0.3958333333333333,
+          "delta_abs_mean": [
+            0.0038669333409343757,
+            0.003502071800773042,
+            0.028328403338957076,
+            0.006655950760786636,
+            0.005925447048809161
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.15408740743473978,
+          "mu_abs_mean": 0.09668833371140186,
+          "std_mean": 0.4499989041616065
+        },
+        {
+          "iter": 5,
+          "reward_mean": 0.5620951851892565,
+          "holding_rate": 0.5208333333333334,
+          "delta_abs_mean": [
+            0.00451278730241433,
+            0.004028604418319674,
+            0.03033071087401408,
+            0.007184013657809556,
+            0.006209262743624661
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.1748193014921173,
+          "mu_abs_mean": 0.10723126082946402,
+          "std_mean": 0.45038263714599475
+        },
+        {
+          "iter": 6,
+          "reward_mean": 0.1791433637827061,
+          "holding_rate": 0.5,
+          "delta_abs_mean": [
+            0.0035401684515766647,
+            0.00446737657568011,
+            0.022881532803035416,
+            0.006648591610962395,
+            0.006798761444208951
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.26110536540453716,
+          "mu_abs_mean": 0.12825464479423718,
+          "std_mean": 0.45080455024305605
+        },
+        {
+          "iter": 7,
+          "reward_mean": 0.2224131149124339,
+          "holding_rate": 0.4791666666666667,
+          "delta_abs_mean": [
+            0.0038700352074317788,
+            0.004427958484576245,
+            0.02564746285978786,
+            0.007334839043687941,
+            0.006661842962440115
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.34191308530940107,
+          "mu_abs_mean": 0.1498172844942277,
+          "std_mean": 0.45082183971103157
+        },
+        {
+          "iter": 8,
+          "reward_mean": 0.28609490614849514,
+          "holding_rate": 0.5416666666666666,
+          "delta_abs_mean": [
+            0.004557295430659282,
+            0.004136235461048111,
+            0.032156331326103856,
+            0.007178286774525217,
+            0.005509057939274083
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.46538250307076884,
+          "mu_abs_mean": 0.17064681289643022,
+          "std_mean": 0.4506135445814133
+        },
+        {
+          "iter": 9,
+          "reward_mean": 0.024869393519843772,
+          "holding_rate": 0.4375,
+          "delta_abs_mean": [
+            0.004471249459321264,
+            0.0043334198243609135,
+            0.0336666244103536,
+            0.006628808572170527,
+            0.006236178655026954
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.5454039611396752,
+          "mu_abs_mean": 0.18578009140532045,
+          "std_mean": 0.4498327212264259
+        }
+      ],
+      "batch": 48,
+      "lr": 0.003,
+      "beta_kl": 0.05,
+      "total_episodes": 480,
+      "wall_s": 2617.5
+    },
+    "air_v2": {
+      "skill": "air",
+      "iters": [
+        {
+          "iter": 0,
+          "reward_mean": 0.9835235166849258,
+          "holding_rate": 0.4375,
+          "delta_abs_mean": [
+            0.003744559837045275,
+            0.00382054640943329,
+            0.03031416420666,
+            0.0062893796375699295,
+            0.00703756992204282
+          ],
+          "ratio_mean": 1.0072852244774904,
+          "clip_frac": 0.14583333333333334,
+          "kl_to_prior": 0.012734008094475951,
+          "mu_abs_mean": 0.028401186737512723,
+          "std_mean": 0.45
+        },
+        {
+          "iter": 1,
+          "reward_mean": 1.160228747416448,
+          "holding_rate": 0.5,
+          "delta_abs_mean": [
+            0.003942450272050087,
+            0.0037198654991651117,
+            0.02588578265520217,
+            0.005072322315134675,
+            0.006128910108756806
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.019129323452839752,
+          "mu_abs_mean": 0.033708094015679625,
+          "std_mean": 0.4497266941894316
+        },
+        {
+          "iter": 2,
+          "reward_mean": 1.5221101763355633,
+          "holding_rate": 0.6041666666666666,
+          "delta_abs_mean": [
+            0.0037034617597626516,
+            0.003912630463604942,
+            0.027401968832319,
+            0.006551485965400699,
+            0.004680439920442367
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.03162128725687114,
+          "mu_abs_mean": 0.04553837346341384,
+          "std_mean": 0.4496942442843663
+        },
+        {
+          "iter": 3,
+          "reward_mean": 1.4374139408677273,
+          "holding_rate": 0.5833333333333334,
+          "delta_abs_mean": [
+            0.004442344854317537,
+            0.004290168633979171,
+            0.027254544471982046,
+            0.0062437643633659265,
+            0.006755062346033128
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.05907017952514785,
+          "mu_abs_mean": 0.0617101863582403,
+          "std_mean": 0.44949780024594227
+        },
+        {
+          "iter": 4,
+          "reward_mean": 0.6964403678275252,
+          "holding_rate": 0.3541666666666667,
+          "delta_abs_mean": [
+            0.003796473842679865,
+            0.0035616195392275817,
+            0.02836180986209651,
+            0.006509845964671396,
+            0.00574415486970262
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.08372623928164132,
+          "mu_abs_mean": 0.07275652173451366,
+          "std_mean": 0.44936804132219893
+        },
+        {
+          "iter": 5,
+          "reward_mean": 0.9373066253701466,
+          "holding_rate": 0.4166666666666667,
+          "delta_abs_mean": [
+            0.004461930137673351,
+            0.003670392177912582,
+            0.030527085427166575,
+            0.007055401684567549,
+            0.006309653489326055
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.0859091784981587,
+          "mu_abs_mean": 0.07516922580037268,
+          "std_mean": 0.4495989878864127
+        },
+        {
+          "iter": 6,
+          "reward_mean": 1.1647766581113388,
+          "holding_rate": 0.5,
+          "delta_abs_mean": [
+            0.0035125463858956315,
+            0.003994235731909795,
+            0.02239394235280139,
+            0.006545438105603817,
+            0.006603357095080329
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.12720398654321294,
+          "mu_abs_mean": 0.08843311750735909,
+          "std_mean": 0.44995147562231913
+        },
+        {
+          "iter": 7,
+          "reward_mean": 1.1299989297692716,
+          "holding_rate": 0.4791666666666667,
+          "delta_abs_mean": [
+            0.0037811443169026883,
+            0.004251846073276129,
+            0.024879430379937412,
+            0.007012538510133545,
+            0.006432727546770073
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.13792873938786696,
+          "mu_abs_mean": 0.09399296767897565,
+          "std_mean": 0.450432169593996
+        }
+      ],
+      "batch": 48,
+      "lr": 0.002,
+      "beta_kl": 0.2,
+      "total_episodes": 384,
+      "wall_s": 2123.9
+    },
+    "ground": {
+      "skill": "ground",
+      "iters": [
+        {
+          "iter": 0,
+          "reward_mean": 1.4515881681937497,
+          "holding_rate": 0.59375,
+          "delta_abs_mean": [
+            0.003122552609826508,
+            0.0031491281911723784,
+            0.007361382542285574,
+            0.028917949530146092
+          ],
+          "ratio_mean": 1.0504549041670153,
+          "clip_frac": 0.21875,
+          "kl_to_prior": 0.012750670787835504,
+          "mu_abs_mean": 0.033688936619618345,
+          "std_mean": 0.45
+        },
+        {
+          "iter": 1,
+          "reward_mean": 1.5794947101132821,
+          "holding_rate": 0.625,
+          "delta_abs_mean": [
+            0.003352527244030289,
+            0.003198970027600987,
+            0.006775396489655867,
+            0.026035971814281116
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.0397205250259319,
+          "mu_abs_mean": 0.05648067829381673,
+          "std_mean": 0.44809531299945643
+        },
+        {
+          "iter": 2,
+          "reward_mean": 0.9997625499074413,
+          "holding_rate": 0.46875,
+          "delta_abs_mean": [
+            0.003156838230402838,
+            0.003250610296906266,
+            0.006601720451356502,
+            0.03479186840894667
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.07124183892548996,
+          "mu_abs_mean": 0.07735122339659595,
+          "std_mean": 0.44806337280027064
+        },
+        {
+          "iter": 3,
+          "reward_mean": 1.1236156585266042,
+          "holding_rate": 0.5,
+          "delta_abs_mean": [
+            0.0036133776826555906,
+            0.0033219070134113036,
+            0.0062617181146896305,
+            0.031550995437528914
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.09746303491433747,
+          "mu_abs_mean": 0.09205154718680293,
+          "std_mean": 0.4477762470717344
+        },
+        {
+          "iter": 4,
+          "reward_mean": 1.108704918315349,
+          "holding_rate": 0.46875,
+          "delta_abs_mean": [
+            0.003442778956988941,
+            0.003253388061482912,
+            0.006121089923764402,
+            0.03105710063791573
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.14142857571065048,
+          "mu_abs_mean": 0.11134404697919875,
+          "std_mean": 0.4479878839098198
+        },
+        {
+          "iter": 5,
+          "reward_mean": 1.014174926487233,
+          "holding_rate": 0.46875,
+          "delta_abs_mean": [
+            0.004058199701747668,
+            0.0034375269575729625,
+            0.006951067246705172,
+            0.03728632263769963
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.19631922390089773,
+          "mu_abs_mean": 0.12885709693792374,
+          "std_mean": 0.4481142097884279
+        },
+        {
+          "iter": 6,
+          "reward_mean": 1.356837076825695,
+          "holding_rate": 0.5625,
+          "delta_abs_mean": [
+            0.003467228868882112,
+            0.004284068613434669,
+            0.005374121399385578,
+            0.03452962592780767
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.2980465912876592,
+          "mu_abs_mean": 0.1472387517673704,
+          "std_mean": 0.449174847759624
+        },
+        {
+          "iter": 7,
+          "reward_mean": 1.0501152306263164,
+          "holding_rate": 0.46875,
+          "delta_abs_mean": [
+            0.0037616669586115242,
+            0.003920509368371916,
+            0.005520138431445413,
+            0.033055512364576864
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.26641362487579456,
+          "mu_abs_mean": 0.14001408237277452,
+          "std_mean": 0.45081836392862373
+        },
+        {
+          "iter": 8,
+          "reward_mean": 1.280318846362652,
+          "holding_rate": 0.53125,
+          "delta_abs_mean": [
+            0.004176006237059013,
+            0.0029028991014107782,
+            0.006458816664995056,
+            0.036456690892219874
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.39958094290600704,
+          "mu_abs_mean": 0.18174244266154804,
+          "std_mean": 0.45093885707630277
+        },
+        {
+          "iter": 9,
+          "reward_mean": 0.9208522553253454,
+          "holding_rate": 0.4375,
+          "delta_abs_mean": [
+            0.0034076559741265363,
+            0.0037612867128162227,
+            0.0073466175012290805,
+            0.034822548728838956
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.4448560672791509,
+          "mu_abs_mean": 0.18491366170120702,
+          "std_mean": 0.44907641202798854
+        }
+      ],
+      "batch": 32,
+      "lr": 0.003,
+      "beta_kl": 0.05,
+      "total_episodes": 320,
+      "wall_s": 1222.3
+    },
+    "irreg": {
+      "skill": "irreg",
+      "iters": [
+        {
+          "iter": 0,
+          "reward_mean": 0.6308087315379642,
+          "holding_rate": 0.265625,
+          "delta_abs_mean": [
+            0.003201055823147643,
+            0.0029919446007918263,
+            0.07813884253714776
+          ],
+          "ratio_mean": 1.0045910893076484,
+          "clip_frac": 0.015625,
+          "kl_to_prior": 0.011186093724873905,
+          "mu_abs_mean": 0.033872301479620025,
+          "std_mean": 0.45
+        },
+        {
+          "iter": 1,
+          "reward_mean": 0.6628729317444677,
+          "holding_rate": 0.28125,
+          "delta_abs_mean": [
+            0.0033308633353754994,
+            0.0032387127638037186,
+            0.07951513463858276
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.020756129749676177,
+          "mu_abs_mean": 0.048461776310517866,
+          "std_mean": 0.44748903758706354
+        },
+        {
+          "iter": 2,
+          "reward_mean": 0.7978587135221584,
+          "holding_rate": 0.34375,
+          "delta_abs_mean": [
+            0.0033138690272050985,
+            0.0034994792792761333,
+            0.08268802354930684
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.0626795866715235,
+          "mu_abs_mean": 0.08316075641724847,
+          "std_mean": 0.44519107361278515
+        },
+        {
+          "iter": 3,
+          "reward_mean": 0.8324997075319264,
+          "holding_rate": 0.359375,
+          "delta_abs_mean": [
+            0.003324910971794743,
+            0.0036895327523944386,
+            0.07687573835680886
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.13426387935809803,
+          "mu_abs_mean": 0.12416917813477747,
+          "std_mean": 0.4439598816422814
+        },
+        {
+          "iter": 4,
+          "reward_mean": 0.801514741820726,
+          "holding_rate": 0.34375,
+          "delta_abs_mean": [
+            0.003331038943271816,
+            0.003112921677681599,
+            0.085135049136591
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.17538977092394195,
+          "mu_abs_mean": 0.14170484508718167,
+          "std_mean": 0.44331555053561617
+        },
+        {
+          "iter": 5,
+          "reward_mean": 0.7975883553699581,
+          "holding_rate": 0.34375,
+          "delta_abs_mean": [
+            0.0036647918882166002,
+            0.003276634088377669,
+            0.08179216369478823
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.2098382598951732,
+          "mu_abs_mean": 0.15494898849755437,
+          "std_mean": 0.4433691823323895
+        },
+        {
+          "iter": 6,
+          "reward_mean": 0.8389294237980535,
+          "holding_rate": 0.359375,
+          "delta_abs_mean": [
+            0.003209335226255623,
+            0.0038366067651980787,
+            0.06840668795496088
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.2452819091888639,
+          "mu_abs_mean": 0.16570555334780399,
+          "std_mean": 0.44164746265232235
+        },
+        {
+          "iter": 7,
+          "reward_mean": 0.9146210467056347,
+          "holding_rate": 0.390625,
+          "delta_abs_mean": [
+            0.0031917978533241975,
+            0.0035505698107174233,
+            0.08979415362800942
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.2613127926058494,
+          "mu_abs_mean": 0.16251370516196045,
+          "std_mean": 0.4393178405623333
+        },
+        {
+          "iter": 8,
+          "reward_mean": 0.9081235815157764,
+          "holding_rate": 0.390625,
+          "delta_abs_mean": [
+            0.0038463216839977167,
+            0.0032017243386448305,
+            0.09166465716482376
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.221476248645037,
+          "mu_abs_mean": 0.1491147326767663,
+          "std_mean": 0.437907644121965
+        },
+        {
+          "iter": 9,
+          "reward_mean": 0.9756597051722207,
+          "holding_rate": 0.421875,
+          "delta_abs_mean": [
+            0.00291748086085604,
+            0.003630408404295572,
+            0.09976687619857683
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.2742390239245467,
+          "mu_abs_mean": 0.1627078969106359,
+          "std_mean": 0.43650755235527816
+        },
+        {
+          "iter": 10,
+          "reward_mean": 0.9085123712901912,
+          "holding_rate": 0.390625,
+          "delta_abs_mean": [
+            0.002581410913665736,
+            0.003453602139896246,
+            0.09845083223436563
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.37275949302550415,
+          "mu_abs_mean": 0.19881442961397866,
+          "std_mean": 0.43357828444450536
+        },
+        {
+          "iter": 11,
+          "reward_mean": 0.9372803488560535,
+          "holding_rate": 0.40625,
+          "delta_abs_mean": [
+            0.003136279707004516,
+            0.0032093732400229925,
+            0.09925612393358109
+          ],
+          "ratio_mean": 1.0,
+          "clip_frac": 0.0,
+          "kl_to_prior": 0.39658686433660173,
+          "mu_abs_mean": 0.19982624098493584,
+          "std_mean": 0.430073145578109
+        }
+      ],
+      "batch": 64,
+      "lr": 0.003,
+      "beta_kl": 0.05,
+      "total_episodes": 768,
+      "wall_s": 336.8
+    }
+  },
+  "eval": {
+    "air_v1_and_baseline": {
+      "zero_std": {
+        "n": 50,
+        "holding_rate": 0.5,
+        "success_rate": 0.5,
+        "reward_mean": 0.3558878579087045,
+        "hand_contact_rate": 0.48,
+        "pen_mm_mean": 21.07174649927952,
+        "seat_depth_cm_held": 0.936311013656081,
+        "delta_abs_mean": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "residual_std": {
+        "n": 50,
+        "holding_rate": 0.46,
+        "success_rate": 0.46,
+        "reward_mean": 0.34728735414466827,
+        "hand_contact_rate": 0.4,
+        "pen_mm_mean": 18.649528694175903,
+        "seat_depth_cm_held": 0.8459444478494763,
+        "delta_abs_mean": [
+          0.004006095852996831,
+          0.0017179418048460713,
+          0.014879598879154188,
+          0.002687321166986284,
+          0.0020684722243897035
+        ]
+      },
+      "fixed_max_dz_std": {
+        "n": 25,
+        "holding_rate": 0.4,
+        "success_rate": 0.4,
+        "reward_mean": 0.2960591602919337,
+        "hand_contact_rate": 0.28,
+        "pen_mm_mean": 21.606069586835478,
+        "seat_depth_cm_held": 0.022812790260605564,
+        "delta_abs_mean": [
+          0.0,
+          0.012000000000000004,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "fixed_min_dz_std": {
+        "n": 25,
+        "holding_rate": 0.52,
+        "success_rate": 0.52,
+        "reward_mean": 0.4063595185597178,
+        "hand_contact_rate": 0.48,
+        "pen_mm_mean": 21.864871802221643,
+        "seat_depth_cm_held": 1.5414679554973278,
+        "delta_abs_mean": [
+          0.0,
+          0.012000000000000004,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "zero_dr": {
+        "n": 50,
+        "holding_rate": 0.4,
+        "success_rate": 0.4,
+        "reward_mean": 0.02678123126874092,
+        "hand_contact_rate": 0.5,
+        "pen_mm_mean": 19.98473025092158,
+        "seat_depth_cm_held": 1.215096706496579,
+        "delta_abs_mean": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "residual_dr": {
+        "n": 50,
+        "holding_rate": 0.36,
+        "success_rate": 0.36,
+        "reward_mean": -0.05414516487859908,
+        "hand_contact_rate": 0.46,
+        "pen_mm_mean": 17.904695584214124,
+        "seat_depth_cm_held": 1.1055070362112538,
+        "delta_abs_mean": [
+          0.003497489400734076,
+          0.0017776509260785359,
+          0.014149109940423064,
+          0.0026509488580727793,
+          0.0022096462098986315
+        ]
+      }
+    },
+    "air_v2_residual": {
+      "residual_std": {
+        "n": 50,
+        "holding_rate": 0.48,
+        "success_rate": 0.48,
+        "reward_mean": 1.126093247840182,
+        "hand_contact_rate": 0.52,
+        "pen_mm_mean": 20.28160372978323,
+        "seat_depth_cm_held": 0.8037388306109877,
+        "delta_abs_mean": [
+          0.0015378826347079663,
+          0.0011305555192610204,
+          0.009553770948719493,
+          0.0027696099118672156,
+          0.0008109748965098251
+        ]
+      },
+      "residual_dr": {
+        "n": 50,
+        "holding_rate": 0.44,
+        "success_rate": 0.44,
+        "reward_mean": 0.9933820045366795,
+        "hand_contact_rate": 0.56,
+        "pen_mm_mean": 21.32937904911268,
+        "seat_depth_cm_held": 1.1993691729139866,
+        "delta_abs_mean": [
+          0.0012624476732656694,
+          0.0011874798591592116,
+          0.011113240479224806,
+          0.0022512719336098457,
+          0.0011665625836079958
+        ]
+      }
+    },
+    "ground": {
+      "zero_std": {
+        "n": 50,
+        "holding_rate": 0.6,
+        "success_rate": 0.46,
+        "reward_mean": 1.4557172312233542,
+        "err_cm_mean": 12.734019253991114,
+        "collision_steps_mean": 0.26
+      },
+      "residual_std": {
+        "n": 50,
+        "holding_rate": 0.64,
+        "success_rate": 0.5,
+        "reward_mean": 1.6031681232819275,
+        "err_cm_mean": 11.084801485233392,
+        "collision_steps_mean": 0.0
+      },
+      "zero_realistic": {
+        "n": 40,
+        "holding_rate": 0.375,
+        "success_rate": 0.225,
+        "reward_mean": 0.6258923389603265,
+        "err_cm_mean": 20.167511599268803,
+        "collision_steps_mean": 16.75
+      },
+      "residual_realistic": {
+        "n": 40,
+        "holding_rate": 0.4,
+        "success_rate": 0.3,
+        "reward_mean": 0.7544426966208319,
+        "err_cm_mean": 20.23881607536253,
+        "collision_steps_mean": 14.725
+      }
+    },
+    "irreg": {
+      "centroid_baseline": {
+        "n": 60,
+        "holding_rate": 0.25,
+        "reward_mean": 0.5894927146857025,
+        "collision_steps_mean": 0.0,
+        "by_family": {
+          "bar": {
+            "n": 8,
+            "held_rate": 0.5
+          },
+          "L": {
+            "n": 8,
+            "held_rate": 0.125
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.25
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.25
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.25
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.125
+          }
+        }
+      },
+      "candidate_zero": {
+        "n": 60,
+        "holding_rate": 0.25,
+        "reward_mean": 0.5917377965769277,
+        "collision_steps_mean": 0.0,
+        "by_family": {
+          "bar": {
+            "n": 8,
+            "held_rate": 0.375
+          },
+          "L": {
+            "n": 8,
+            "held_rate": 0.25
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.3
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.125
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.25
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.125
+          }
+        }
+      },
+      "candidate_residual": {
+        "n": 60,
+        "holding_rate": 0.4,
+        "reward_mean": 0.9409547269001367,
+        "collision_steps_mean": 0.0,
+        "by_family": {
+          "bar": {
+            "n": 8,
+            "held_rate": 0.5
+          },
+          "L": {
+            "n": 8,
+            "held_rate": 0.125
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.55
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.125
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.25
+          }
+        }
+      }
+    },
+    "chain_residual": {
+      "residual_std": {
+        "n": 50,
+        "lift_rate": 0.98,
+        "place_rate": 0.94,
+        "collision_rate": 0.0,
+        "mean_place_err_cm": 3.4543330206700187
+      },
+      "residual_dr": {
+        "n": 50,
+        "lift_rate": 0.98,
+        "place_rate": 0.84,
+        "collision_rate": 0.02,
+        "mean_place_err_cm": 4.60310932332326
+      }
+    }
+  },
+  "baselines_v079": {
+    "grasp_air_std_held": 0.5,
+    "grasp_air_dr_held": 0.4,
+    "mono_std_held": 0.52,
+    "chain_std_lift_place_contact": [
+      1.0,
+      0.94,
+      0.0
+    ],
+    "chain_dr": [
+      0.98,
+      0.8,
+      0.04
+    ]
+  },
+  "anti_hacking_checks": [
+    "zero-residual reproduces v0.7.9 exactly: air std 50% DR 40% (protocol valid)",
+    "air v1: hand_contact 48->40% std but holding 50->46% = reward tradeoff/hacking detected, fixed in v2 weights",
+    "fixed extreme dz ablation n=25 std: +1.2cm held 40% seat 0.02cm; -1.2cm held 52% seat 1.54cm",
+    "ground endpoint error vs original pose; collision steps std 0.26->0, realistic 16.75->14.7",
+    "residual magnitudes small: air delta_abs_mean <=0.4cm tangential, pitch ~0.01rad",
+    "irreg collision_steps 0 all variants"
+  ],
+  "limitations": [
+    "grasp_air std 48% still below backbone 50% and mono 52%; DR 44% above 40%. Air residual not a clear win.",
+    "irregular grasp physically evaluated for ground-style candidate grasp only; grasp_air/hold sharing of shape candidate not yet physically evaluated",
+    "irreg mask is synthetic footprint projection, not real-camera segmentation",
+    "SO-101 5DOF cannot arbitrarily set jaw yaw at low pose; candidate constrained to tangential jaw",
+    "chain std lift 98% vs 100% (-1 ep), place/contact unchanged; DR improved"
+  ],
+  "files": [
+    "residual_rl_v08.py",
+    "skills_v08.py",
+    "scene_v08.xml",
+    "train_v08.py",
+    "residual_policy_v08_air.npz",
+    "residual_policy_v08_air_v1.npz",
+    "residual_policy_v08_ground.npz",
+    "residual_policy_v08_irreg.npz"
+  ]
+}

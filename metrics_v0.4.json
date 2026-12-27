@@ -1,0 +1,65 @@
+{
+  "version": "v0.4",
+  "task": "grasp_and_carry_with_vision",
+  "method": "synthetic top-down camera + color segmentation/numpy-CNN fusion; v0.3 policy unchanged, cube/target obs and StageTracker from vision",
+  "vision": {
+    "cube_seg_mean_cm": 0.42803444432443927,
+    "cube_mlp_mean_cm": 1.0297495126724243,
+    "cube_fused_mean_cm": 0.5894170521847949,
+    "cube_fused_median_cm": 0.3136790953065757,
+    "cube_fused_p90_cm": 0.8634427494076548,
+    "cube_z_mlp_mean_cm": 1.602640151977539,
+    "target_seg_mean_cm": 0.4404151209690587,
+    "target_mlp_mean_cm": 0.7018658518791199,
+    "occluded_frac": 0.06,
+    "cube_fused_occluded_mean_cm": 3.840782329575345,
+    "cube_fused_visible_mean_cm": 0.38188309830880246,
+    "held_frac": 0.2946666666666667,
+    "cube_fused_held_mean_cm": 0.8074383145103099,
+    "cube_fused_table_mean_cm": 0.498334445428767,
+    "train_n": 7000,
+    "test_n": 1500,
+    "model": "numpy_cnn",
+    "train_seconds": 572.5,
+    "note": "cube_mlp_* 字段为 CNN 指标（复用评估函数命名）"
+  },
+  "eval_n": 50,
+  "eval_seed": 999,
+  "eval_lift_rate": 0.82,
+  "eval_place_rate": 0.34,
+  "eval_mean_place_err_m": 0.15708897925232568,
+  "v03_truth_baseline": {
+    "lift_rate": 0.9,
+    "place_rate": 0.54,
+    "mean_place_err_m": 0.0969
+  },
+  "closed_loop_cube_est_err_mean_cm": 1.016595040206389,
+  "target_est_err_mean_cm": 0.2647686839618197,
+  "vision_confident_frac_mean": 0.8674384199223423,
+  "iterations": [
+    {
+      "run": 1,
+      "lift_rate": 0.68,
+      "place_rate": 0.22,
+      "note": "z面积反推未校准，高度偏高约11cm"
+    },
+    {
+      "run": 2,
+      "lift_rate": 0.86,
+      "place_rate": 0.24,
+      "note": "面积校准后"
+    },
+    {
+      "run": 3,
+      "lift_rate": 0.82,
+      "place_rate": 0.34,
+      "note": "每步更新+时序平滑+速度平滑（最终）"
+    }
+  ],
+  "ablation_subset20": {
+    "vision_baseline_place": 0.45,
+    "zero_velocity_place": 0.4,
+    "truth_target_place": 0.25,
+    "note": "掉点非单一观测通道，主要是策略对观测扰动脆弱；下一步DAgger视觉观测微调"
+  }
+}

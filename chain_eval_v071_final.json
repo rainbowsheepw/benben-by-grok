@@ -1,0 +1,82 @@
+{
+  "model": "skill_models_v0.7.1.pkl",
+  "seed": 999,
+  "standard_seed999": {
+    "n": 50,
+    "lift_rate": 0.94,
+    "place_rate": 0.64,
+    "collision_rate": 0.08,
+    "mean_place_err_cm": 7.83844096907908,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success": 46,
+        "success_rate": 0.92
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success": 12,
+        "success_rate": 0.24
+      },
+      "carry_avoid": {
+        "calls": 52,
+        "success": 38,
+        "success_rate": 0.7307692307692307
+      },
+      "place_ground": {
+        "calls": 38,
+        "success": 21,
+        "success_rate": 0.5526315789473685
+      },
+      "retry": {
+        "calls": 52,
+        "success": 10,
+        "success_rate": 0.19230769230769232
+      },
+      "home": {
+        "calls": 50,
+        "success": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "dr": {
+    "n": 50,
+    "lift_rate": 0.76,
+    "place_rate": 0.38,
+    "collision_rate": 0.04,
+    "mean_place_err_cm": 14.692144209879734,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success": 43,
+        "success_rate": 0.86
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success": 14,
+        "success_rate": 0.28
+      },
+      "carry_avoid": {
+        "calls": 31,
+        "success": 27,
+        "success_rate": 0.8709677419354839
+      },
+      "place_ground": {
+        "calls": 27,
+        "success": 13,
+        "success_rate": 0.48148148148148145
+      },
+      "retry": {
+        "calls": 65,
+        "success": 5,
+        "success_rate": 0.07692307692307693
+      },
+      "home": {
+        "calls": 50,
+        "success": 50,
+        "success_rate": 1.0
+      }
+    }
+  }
+}

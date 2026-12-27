@@ -1,0 +1,23 @@
+{
+  "version": "v0.3",
+  "task": "grasp_and_carry",
+  "expert_demo_kept": 146,
+  "dataset_size": 43709,
+  "eval_n": 50,
+  "eval_seed": 999,
+  "bc_lift_rate": 0.78,
+  "bc_place_rate": 0.38,
+  "dagger_rounds": 1,
+  "dataset_size_after_dagger": 93649,
+  "eval_lift_rate": 0.9,
+  "eval_place_rate": 0.54,
+  "eval_mean_place_err_m": 0.09694497767395908,
+  "dagger_round2_lift_rate": 0.84,
+  "dagger_round2_place_rate": 0.42,
+  "note": "DAgger第2轮回退(42%)，保留第1轮模型(54%)",
+  "generalization_seed2027": {
+    "lift_rate": 0.96,
+    "place_rate": 0.64,
+    "mean_place_err_m": 0.08008155801154622
+  }
+}

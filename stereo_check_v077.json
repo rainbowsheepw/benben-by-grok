@@ -1,0 +1,80 @@
+{
+  "悬停对准": {
+    "左目": {
+      "base": 0,
+      "shoulder": 0,
+      "upper_arm": 0,
+      "lower_arm": 0,
+      "wrist": 0,
+      "gripper": 71815,
+      "moving_jaw_so101_v1": 14945,
+      "cube": 0,
+      "camera_bracket": 0,
+      "total_px": 230400
+    },
+    "右目": {
+      "base": 0,
+      "shoulder": 0,
+      "upper_arm": 0,
+      "lower_arm": 0,
+      "wrist": 0,
+      "gripper": 21952,
+      "moving_jaw_so101_v1": 0,
+      "cube": 2646,
+      "camera_bracket": 0,
+      "total_px": 230400
+    }
+  },
+  "闭合夹爪": {
+    "左目": {
+      "base": 0,
+      "shoulder": 0,
+      "upper_arm": 0,
+      "lower_arm": 0,
+      "wrist": 0,
+      "gripper": 66641,
+      "moving_jaw_so101_v1": 20656,
+      "cube": 22443,
+      "camera_bracket": 0,
+      "total_px": 230400
+    },
+    "右目": {
+      "base": 0,
+      "shoulder": 0,
+      "upper_arm": 0,
+      "lower_arm": 0,
+      "wrist": 0,
+      "gripper": 15682,
+      "moving_jaw_so101_v1": 0,
+      "cube": 15380,
+      "camera_bracket": 0,
+      "total_px": 230400
+    }
+  },
+  "搬运": {
+    "左目": {
+      "base": 0,
+      "shoulder": 0,
+      "upper_arm": 0,
+      "lower_arm": 0,
+      "wrist": 0,
+      "gripper": 71463,
+      "moving_jaw_so101_v1": 15521,
+      "cube": 25379,
+      "camera_bracket": 0,
+      "total_px": 230400
+    },
+    "右目": {
+      "base": 0,
+      "shoulder": 0,
+      "upper_arm": 0,
+      "lower_arm": 0,
+      "wrist": 0,
+      "gripper": 21928,
+      "moving_jaw_so101_v1": 0,
+      "cube": 6586,
+      "camera_bracket": 0,
+      "total_px": 230400
+    }
+  }
+}

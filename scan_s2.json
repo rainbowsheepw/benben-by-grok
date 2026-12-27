@@ -1,0 +1,50 @@
+{
+  "depth1.4_seatz_0.0cm": {
+    "n": 30,
+    "success_rate": 0.4666666666666667,
+    "held_rate": 0.4666666666666667,
+    "hand_contact_rate": 0.7666666666666667,
+    "hand_min_cm_mean": 5.062318588762632,
+    "pen_mm_mean": 20.046990894043088,
+    "pen_mm_max": 32.76639262225276,
+    "seat_depth_cm_held": 1.7736507087477202,
+    "seat_before_cm_held": 2.1836416422606764,
+    "err_cm_held": 2.332110422540731
+  },
+  "depth1.4_seatz_0.5cm": {
+    "n": 30,
+    "success_rate": 0.6,
+    "held_rate": 0.6,
+    "hand_contact_rate": 0.7666666666666667,
+    "hand_min_cm_mean": 5.104385191720502,
+    "pen_mm_mean": 19.0355348350239,
+    "pen_mm_max": 29.48197947676561,
+    "seat_depth_cm_held": 1.6315755102408387,
+    "seat_before_cm_held": 2.3182710964184006,
+    "err_cm_held": 2.378770850652314
+  },
+  "depth1.4_seatz_1.0cm": {
+    "n": 30,
+    "success_rate": 0.5666666666666667,
+    "held_rate": 0.5666666666666667,
+    "hand_contact_rate": 0.7666666666666667,
+    "hand_min_cm_mean": 4.274779457140772,
+    "pen_mm_mean": 21.669618473235303,
+    "pen_mm_max": 33.3099954943456,
+    "seat_depth_cm_held": 1.8720948893403317,
+    "seat_before_cm_held": 2.184982647951776,
+    "err_cm_held": 2.3340467399916034
+  },
+  "depth1.4_seatz_1.8cm": {
+    "n": 30,
+    "success_rate": 0.43333333333333335,
+    "held_rate": 0.43333333333333335,
+    "hand_contact_rate": 0.8,
+    "hand_min_cm_mean": 4.424363629376294,
+    "pen_mm_mean": 20.025881586881287,
+    "pen_mm_max": 33.317033112891195,
+    "seat_depth_cm_held": 1.7320304498193464,
+    "seat_before_cm_held": 2.2589328896532637,
+    "err_cm_held": 2.3838265638512057
+  }
+}

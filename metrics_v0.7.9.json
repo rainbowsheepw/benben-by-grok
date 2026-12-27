@@ -1,0 +1,545 @@
+{
+  "runtime": "v079 mount locked v078 symmetric center[-10,-8,0]cm tilt34 baseline3cm, seat depth1.4cm unchanged, fuse fixed0.5 hard gate, grasp Z bias +0.5cm",
+  "final_params": {
+    "fuse_mode": "fixed",
+    "fuse_weight": 0.5,
+    "gate_mode": "hard",
+    "air_z_bias_cm": 0.5,
+    "mono_eye": "left",
+    "ema_alpha": 0.55,
+    "stereo_max_bbox_w": 45
+  },
+  "failure_attribution_n50": {
+    "mono_std": {
+      "n": 50,
+      "held_rate": 0.52,
+      "categories": {
+        "held": 26,
+        "slip_after_release": 6,
+        "xy_eccentric": 1,
+        "squeeze_fly": 8,
+        "z_high_empty": 6,
+        "z_low": 2,
+        "other_empty": 1
+      },
+      "fail_rate_by_cat": {
+        "slip_after_release": 0.12,
+        "xy_eccentric": 0.02,
+        "squeeze_fly": 0.16,
+        "z_high_empty": 0.12,
+        "z_low": 0.04,
+        "other_empty": 0.02
+      },
+      "adv_dz_cm_held": {
+        "mean": -0.999947545994176,
+        "median": -0.9450403013464934,
+        "n": 26
+      },
+      "adv_dz_cm_fail": {
+        "mean": 1.3830854707354518,
+        "median": -0.14247908605094228,
+        "n": 24
+      },
+      "adv_xy_err_cm_held": {
+        "mean": 0.7996797764291639,
+        "median": 0.7688920962860739,
+        "n": 26
+      },
+      "adv_xy_err_cm_fail": {
+        "mean": 7.586276262191293,
+        "median": 1.0255472451483685,
+        "n": 24
+      },
+      "close_disp_cm_fail": {
+        "mean": 0.5430756390762833,
+        "median": 0.19026537631528706,
+        "n": 24
+      },
+      "pen_mm_fail": {
+        "mean": 13.160724493145183,
+        "median": 13.046430976821844,
+        "n": 24
+      },
+      "hand_contact_rate": 0.64,
+      "retries_mean": 0.4
+    },
+    "mono_dr": {
+      "n": 50,
+      "held_rate": 0.28,
+      "categories": {
+        "squeeze_fly": 17,
+        "held": 14,
+        "slip_after_release": 10,
+        "z_low": 6,
+        "z_high_empty": 2,
+        "xy_eccentric": 1
+      },
+      "fail_rate_by_cat": {
+        "squeeze_fly": 0.34,
+        "slip_after_release": 0.2,
+        "z_low": 0.12,
+        "z_high_empty": 0.04,
+        "xy_eccentric": 0.02
+      },
+      "adv_dz_cm_held": {
+        "mean": -1.1241378288832191,
+        "median": -0.5952945195679266,
+        "n": 14
+      },
+      "adv_dz_cm_fail": {
+        "mean": -3.3098445490140507,
+        "median": -0.5711747659308014,
+        "n": 34
+      },
+      "adv_xy_err_cm_held": {
+        "mean": 1.0604794933939445,
+        "median": 1.092696757526265,
+        "n": 14
+      },
+      "adv_xy_err_cm_fail": {
+        "mean": 6.7419156231228285,
+        "median": 1.6597518122608177,
+        "n": 34
+      },
+      "close_disp_cm_fail": {
+        "mean": 0.5622832474695042,
+        "median": 0.459362226392199,
+        "n": 36
+      },
+      "pen_mm_fail": {
+        "mean": 18.02104943135256,
+        "median": 23.269283520724848,
+        "n": 36
+      },
+      "hand_contact_rate": 0.74,
+      "retries_mean": 0.62
+    },
+    "stereo_std": {
+      "n": 50,
+      "held_rate": 0.46,
+      "categories": {
+        "slip_after_release": 12,
+        "held": 23,
+        "squeeze_fly": 6,
+        "z_low": 9
+      },
+      "fail_rate_by_cat": {
+        "slip_after_release": 0.24,
+        "squeeze_fly": 0.12,
+        "z_low": 0.18
+      },
+      "adv_dz_cm_held": {
+        "mean": -0.4605780847820582,
+        "median": -0.555524202275634,
+        "n": 23
+      },
+      "adv_dz_cm_fail": {
+        "mean": -6.007250634672386,
+        "median": -0.17983848935147762,
+        "n": 27
+      },
+      "adv_xy_err_cm_held": {
+        "mean": 0.4983791602779572,
+        "median": 0.4561591226034201,
+        "n": 23
+      },
+      "adv_xy_err_cm_fail": {
+        "mean": 8.623044309176349,
+        "median": 0.8077436168680444,
+        "n": 27
+      },
+      "close_disp_cm_fail": {
+        "mean": 0.5992063253683796,
+        "median": 0.37759748820969735,
+        "n": 27
+      },
+      "pen_mm_fail": {
+        "mean": 18.68151761029225,
+        "median": 26.15734207188652,
+        "n": 27
+      },
+      "hand_contact_rate": 0.4,
+      "retries_mean": 0.58
+    },
+    "stereo_dr": {
+      "n": 50,
+      "held_rate": 0.38,
+      "categories": {
+        "z_low": 14,
+        "slip_after_release": 13,
+        "held": 19,
+        "squeeze_fly": 4
+      },
+      "fail_rate_by_cat": {
+        "z_low": 0.28,
+        "slip_after_release": 0.26,
+        "squeeze_fly": 0.08
+      },
+      "adv_dz_cm_held": {
+        "mean": -0.5982238046549909,
+        "median": -0.6371079987803313,
+        "n": 19
+      },
+      "adv_dz_cm_fail": {
+        "mean": -8.268578423960383,
+        "median": -2.1754529245099046,
+        "n": 31
+      },
+      "adv_xy_err_cm_held": {
+        "mean": 0.5743384997550952,
+        "median": 0.5209290373889389,
+        "n": 19
+      },
+      "adv_xy_err_cm_fail": {
+        "mean": 10.834862801452624,
+        "median": 1.262146657522693,
+        "n": 31
+      },
+      "close_disp_cm_fail": {
+        "mean": 0.5835817232555244,
+        "median": 0.36421046585254374,
+        "n": 31
+      },
+      "pen_mm_fail": {
+        "mean": 14.287508115815346,
+        "median": 15.608718870830828,
+        "n": 31
+      },
+      "hand_contact_rate": 0.52,
+      "retries_mean": 0.8
+    }
+  },
+  "ablations_n50": {
+    "adaptive_dr": {
+      "held_rate": 0.32,
+      "success_rate": 0.32,
+      "hand_contact_rate": 0.46,
+      "err_cm_held": 2.091525560516631,
+      "fuse_w_mean": 0.7161316711420818,
+      "jump": {
+        "gate_fail_rate": 0.24165468935880732,
+        "n_switch": 15.38,
+        "switch_jump_cm_mean": 2.5385878090149734,
+        "switch_jump_cm_max": 6.365249171670932,
+        "jump_cm_p90": 2.1444470604479893
+      }
+    },
+    "adaptive_std": {
+      "held_rate": 0.44,
+      "success_rate": 0.44,
+      "hand_contact_rate": 0.38,
+      "err_cm_held": 2.331273100922197,
+      "fuse_w_mean": 0.7195078213523437,
+      "jump": {
+        "gate_fail_rate": 0.1056588902914452,
+        "n_switch": 5.16,
+        "switch_jump_cm_mean": 2.5098417047828443,
+        "switch_jump_cm_max": 5.495151618438615,
+        "jump_cm_p90": 1.1497655995699156
+      }
+    },
+    "combo_p05_fuse03_dr": {
+      "held_rate": 0.4,
+      "success_rate": 0.4,
+      "hand_contact_rate": 0.54,
+      "err_cm_held": 2.278088683287209,
+      "fuse_w_mean": 0.3186186313235186,
+      "jump": {
+        "gate_fail_rate": 0.27850334240641916,
+        "n_switch": 16.04,
+        "switch_jump_cm_mean": 1.541088411912545,
+        "switch_jump_cm_max": 5.174772560356456,
+        "jump_cm_p90": 1.9269283530426955
+      }
+    },
+    "combo_p05_fuse03_std": {
+      "held_rate": 0.48,
+      "success_rate": 0.48,
+      "hand_contact_rate": 0.54,
+      "err_cm_held": 1.827423216817137,
+      "fuse_w_mean": 0.30089463695324287,
+      "jump": {
+        "gate_fail_rate": 0.10062922407802191,
+        "n_switch": 6.12,
+        "switch_jump_cm_mean": 1.6975559929352362,
+        "switch_jump_cm_max": 4.177727450300719,
+        "jump_cm_p90": 1.1691577692473674
+      }
+    },
+    "fuse03_dr": {
+      "held_rate": 0.36,
+      "success_rate": 0.36,
+      "hand_contact_rate": 0.48,
+      "err_cm_held": 2.222485818722823,
+      "fuse_w_mean": 0.31550257030484796,
+      "jump": {
+        "gate_fail_rate": 0.2810549603219153,
+        "n_switch": 14.48,
+        "switch_jump_cm_mean": 1.1881067454897285,
+        "switch_jump_cm_max": 4.153147667623789,
+        "jump_cm_p90": 1.5713559757529234
+      }
+    },
+    "fuse03_std": {
+      "held_rate": 0.4,
+      "success_rate": 0.4,
+      "hand_contact_rate": 0.46,
+      "err_cm_held": 2.595399296946685,
+      "fuse_w_mean": 0.301098796761912,
+      "jump": {
+        "gate_fail_rate": 0.1270147625159027,
+        "n_switch": 7.28,
+        "switch_jump_cm_mean": 1.1788989682709803,
+        "switch_jump_cm_max": 2.7478110207984843,
+        "jump_cm_p90": 1.1281170987989364
+      }
+    },
+    "gate_hard_std": {
+      "held_rate": 0.46,
+      "success_rate": 0.46,
+      "hand_contact_rate": 0.4,
+      "err_cm_held": 2.3909314611851262,
+      "fuse_w_mean": 0.5006621662483877,
+      "jump": {
+        "gate_fail_rate": 0.12016690864729687,
+        "n_switch": 5.4,
+        "switch_jump_cm_mean": 1.3452353028000454,
+        "switch_jump_cm_max": 2.6700071762533506,
+        "jump_cm_p90": 1.0312993065771023
+      }
+    },
+    "gate_hold_std": {
+      "held_rate": 0.38,
+      "success_rate": 0.38,
+      "hand_contact_rate": 0.38,
+      "err_cm_held": 2.30952516946958,
+      "fuse_w_mean": 0.5011319974740673,
+      "jump": {
+        "gate_fail_rate": 0.11727257581546571,
+        "n_switch": 4.9,
+        "switch_jump_cm_mean": 1.437827884310326,
+        "switch_jump_cm_max": 2.752419725516381,
+        "jump_cm_p90": 1.0801393452719663
+      }
+    },
+    "gate_smooth_std": {
+      "held_rate": 0.38,
+      "success_rate": 0.38,
+      "hand_contact_rate": 0.4,
+      "err_cm_held": 2.378194191043587,
+      "fuse_w_mean": 0.5008494855085205,
+      "jump": {
+        "gate_fail_rate": 0.11402001896765189,
+        "n_switch": 6.06,
+        "switch_jump_cm_mean": 1.4883513312848486,
+        "switch_jump_cm_max": 3.769705954045384,
+        "jump_cm_p90": 1.0316508325113543
+      }
+    },
+    "zb_m05_dr": {
+      "held_rate": 0.34,
+      "success_rate": 0.34,
+      "hand_contact_rate": 0.52,
+      "err_cm_held": 2.411910223008235,
+      "fuse_w_mean": 0.5120124544566561,
+      "jump": {
+        "gate_fail_rate": 0.29732605522809835,
+        "n_switch": 19.22,
+        "switch_jump_cm_mean": 1.6174989589176065,
+        "switch_jump_cm_max": 5.150559975373991,
+        "jump_cm_p90": 1.687557029469604
+      }
+    },
+    "zb_m05_std": {
+      "held_rate": 0.44,
+      "success_rate": 0.44,
+      "hand_contact_rate": 0.48,
+      "err_cm_held": 2.2139182284425534,
+      "fuse_w_mean": 0.5008987909183886,
+      "jump": {
+        "gate_fail_rate": 0.14073733710050873,
+        "n_switch": 5.9,
+        "switch_jump_cm_mean": 1.2278895799629466,
+        "switch_jump_cm_max": 2.6220302444791295,
+        "jump_cm_p90": 1.0237264502014136
+      }
+    },
+    "zb_m10_dr": {
+      "held_rate": 0.32,
+      "success_rate": 0.32,
+      "hand_contact_rate": 0.58,
+      "err_cm_held": 2.380532425592145,
+      "fuse_w_mean": 0.5127350331239067,
+      "jump": {
+        "gate_fail_rate": 0.36715143246406995,
+        "n_switch": 15.78,
+        "switch_jump_cm_mean": 1.5812086862847214,
+        "switch_jump_cm_max": 5.245037311617796,
+        "jump_cm_p90": 1.5875868006060314
+      }
+    },
+    "zb_m10_std": {
+      "held_rate": 0.44,
+      "success_rate": 0.44,
+      "hand_contact_rate": 0.5,
+      "err_cm_held": 2.9061620155074057,
+      "fuse_w_mean": 0.5008802152101386,
+      "jump": {
+        "gate_fail_rate": 0.1824926079926882,
+        "n_switch": 7.24,
+        "switch_jump_cm_mean": 1.2695725945425762,
+        "switch_jump_cm_max": 2.938305222559729,
+        "jump_cm_p90": 1.0047152678330014
+      }
+    },
+    "zb_p05_dr": {
+      "held_rate": 0.4,
+      "success_rate": 0.4,
+      "hand_contact_rate": 0.5,
+      "err_cm_held": 2.0836289078889765,
+      "fuse_w_mean": 0.5104371320157638,
+      "jump": {
+        "gate_fail_rate": 0.24757346927602875,
+        "n_switch": 15.26,
+        "switch_jump_cm_mean": 2.104036541541878,
+        "switch_jump_cm_max": 7.667886102111654,
+        "jump_cm_p90": 2.1400724955501986
+      }
+    },
+    "zb_p05_std": {
+      "held_rate": 0.5,
+      "success_rate": 0.5,
+      "hand_contact_rate": 0.48,
+      "err_cm_held": 2.005493637937279,
+      "fuse_w_mean": 0.5006947346738511,
+      "jump": {
+        "gate_fail_rate": 0.08964723642694004,
+        "n_switch": 4.42,
+        "switch_jump_cm_mean": 1.5245624737717427,
+        "switch_jump_cm_max": 3.780457524424685,
+        "jump_cm_p90": 1.1014054529999744
+      }
+    },
+    "zb_p10_dr": {
+      "held_rate": 0.34,
+      "success_rate": 0.34,
+      "hand_contact_rate": 0.48,
+      "err_cm_held": 2.132401925669063,
+      "fuse_w_mean": 0.5113453037742091,
+      "jump": {
+        "gate_fail_rate": 0.22640467939781037,
+        "n_switch": 16.06,
+        "switch_jump_cm_mean": 2.3176508980529005,
+        "switch_jump_cm_max": 9.159675406989871,
+        "jump_cm_p90": 1.911283080001886
+      }
+    },
+    "zb_p10_std": {
+      "held_rate": 0.5,
+      "success_rate": 0.5,
+      "hand_contact_rate": 0.46,
+      "err_cm_held": 1.8983246195239525,
+      "fuse_w_mean": 0.5006650038278808,
+      "jump": {
+        "gate_fail_rate": 0.08391545367136498,
+        "n_switch": 4.4,
+        "switch_jump_cm_mean": 2.5552390087238277,
+        "switch_jump_cm_max": 4.439834343263508,
+        "jump_cm_p90": 1.113519460136058
+      }
+    },
+    "zb_p15_dr": {
+      "held_rate": 0.38,
+      "success_rate": 0.38,
+      "hand_contact_rate": 0.38,
+      "err_cm_held": 2.04926948970806,
+      "fuse_w_mean": 0.5095758323250921,
+      "jump": {
+        "gate_fail_rate": 0.21038255452605908,
+        "n_switch": 16.12,
+        "switch_jump_cm_mean": 2.538883026907675,
+        "switch_jump_cm_max": 9.3918095752618,
+        "jump_cm_p90": 2.333782748617192
+      }
+    },
+    "zb_p15_std": {
+      "held_rate": 0.44,
+      "success_rate": 0.44,
+      "hand_contact_rate": 0.36,
+      "err_cm_held": 1.8422693876813403,
+      "fuse_w_mean": 0.5008391785136639,
+      "jump": {
+        "gate_fail_rate": 0.08878475524590794,
+        "n_switch": 4.24,
+        "switch_jump_cm_mean": 3.098280255676166,
+        "switch_jump_cm_max": 5.527787213833299,
+        "jump_cm_p90": 1.2145850725895466
+      }
+    },
+    "zb_p20_std": {
+      "held_rate": 0.34,
+      "success_rate": 0.34,
+      "hand_contact_rate": 0.38,
+      "err_cm_held": 2.226988970353502,
+      "fuse_w_mean": 0.5005820306908564,
+      "jump": {
+        "gate_fail_rate": 0.07722619675020188,
+        "n_switch": 5.1,
+        "switch_jump_cm_mean": 2.639966315083336,
+        "switch_jump_cm_max": 6.047503372427254,
+        "jump_cm_p90": 1.3347367278260518
+      }
+    }
+  },
+  "grasp_air_final": {
+    "std_held": 0.5,
+    "dr_held": 0.4,
+    "comparisons": {
+      "mono_std": 0.52,
+      "mono_dr": 0.28,
+      "v078_std": 0.46,
+      "v078_dr": 0.38
+    }
+  },
+  "chain_seed999_50": {
+    "v075_dr": {
+      "lift_rate": 0.94,
+      "place_rate": 0.84,
+      "collision_rate": 0.02,
+      "mean_place_err_cm": 5.688406697351628
+    },
+    "v078_dr": {
+      "lift_rate": 0.98,
+      "place_rate": 0.8,
+      "collision_rate": 0.04,
+      "mean_place_err_cm": 5.448323084269931
+    },
+    "v079_std": {
+      "lift_rate": 1.0,
+      "place_rate": 0.94,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 2.950125237998672
+    },
+    "v079_dr": {
+      "lift_rate": 0.98,
+      "place_rate": 0.8,
+      "collision_rate": 0.04,
+      "mean_place_err_cm": 5.448323084269931
+    },
+    "v078_std": {
+      "lift_rate": 1.0,
+      "place_rate": 0.94,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 2.95
+    }
+  },
+  "conclusions": [
+    "std gap mono52 vs stereo46: slip_after_release 6->12 eps main, z_low 2->9, offset by z_high 6->0 and squeeze 8->6; paired 7 lost/4 gained",
+    "stereo seat shallower: held close local_x mono -2.40cm vs stereo -1.76cm; adv dz held mono -1.00 vs stereo -0.46cm",
+    "Z bias scan std/dr: -1.0cm 44/32, -0.5 44/34, 0 46/38, +0.5 50/40, +1.0 50/34, +1.5 44/38, +2.0 34/- ; lock +0.5cm",
+    "gate advance/close fail rate std12.0% switch jump mean1.35cm max2.67cm; hold 38% and smooth 38% both worse than hard 46% (stale stereo hurts, median+EMA already smooth)",
+    "adaptive fuse (w~0.72) 44/32 and fuse03 40/36 both worse than fixed0.5; combo zb+0.5+fuse03 48/40",
+    "chain DR place 88->80 churn: same-script v075 94/84/2 vs v078 98/80/4, placed transitions 7 lost/5 gained, median err 2.33 vs 2.54cm, not systematic; DAgger not justified, grasp_air MLP unused in servo loop",
+    "target std>=52 not reached: final 50 std / 40 DR (DR above 38 target)"
+  ]
+}

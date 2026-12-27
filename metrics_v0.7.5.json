@@ -1,0 +1,159 @@
+{
+  "runtime": "v075 four-carry (scene_v073 pads + vision v4, models v0.7.3_selected, pitch-balanced IK)",
+  "chain_standard": {
+    "n": 50,
+    "lift_rate": 0.98,
+    "place_rate": 0.94,
+    "collision_rate": 0.02,
+    "mean_place_err_cm": 3.4036106047961296,
+    "grasp_pitch_err_deg": 3.3268875024073385,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 1.0
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.84
+      },
+      "carry_ground_ground": {
+        "calls": 47,
+        "success_rate": 1.0
+      },
+      "retry": {
+        "calls": 11,
+        "success_rate": 0.45454545454545453
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "chain_dr": {
+    "n": 50,
+    "lift_rate": 0.96,
+    "place_rate": 0.88,
+    "collision_rate": 0.02,
+    "mean_place_err_cm": 4.721088740686319,
+    "grasp_pitch_err_deg": 5.842093417233883,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 0.98
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.78
+      },
+      "carry_ground_ground": {
+        "calls": 44,
+        "success_rate": 0.9772727272727273
+      },
+      "retry": {
+        "calls": 17,
+        "success_rate": 0.23529411764705882
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "carry_ground_ground_standard": {
+    "n": 50,
+    "grasp_held_rate": 0.94,
+    "success_rate_e2e": 0.74,
+    "carry_success_given_holding": 0.7872340425531915,
+    "pos_ok_given_holding": 0.8085106382978723,
+    "mean_err_cm_given_holding": 3.9916209780543164,
+    "mean_pitch_err_deg_given_holding": 2.1694363397503484,
+    "slip_rate_given_holding": 0.0,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 500.1914893617021
+  },
+  "carry_ground_ground_dr": {
+    "n": 50,
+    "grasp_held_rate": 0.88,
+    "success_rate_e2e": 0.68,
+    "carry_success_given_holding": 0.7727272727272727,
+    "pos_ok_given_holding": 0.7727272727272727,
+    "mean_err_cm_given_holding": 4.388513167931865,
+    "mean_pitch_err_deg_given_holding": 1.9933212317314286,
+    "slip_rate_given_holding": 0.0,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 499.0
+  },
+  "carry_ground_air_standard": {
+    "n": 50,
+    "grasp_held_rate": 0.94,
+    "success_rate_e2e": 0.76,
+    "carry_success_given_holding": 0.8085106382978723,
+    "pos_ok_given_holding": 0.8085106382978723,
+    "mean_err_cm_given_holding": 3.9809656229600168,
+    "mean_pitch_err_deg_given_holding": 6.130437985263995,
+    "slip_rate_given_holding": 0.0,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 240.72340425531914
+  },
+  "carry_ground_air_dr": {
+    "n": 50,
+    "grasp_held_rate": 0.84,
+    "success_rate_e2e": 0.66,
+    "carry_success_given_holding": 0.7857142857142857,
+    "pos_ok_given_holding": 0.7857142857142857,
+    "mean_err_cm_given_holding": 4.360181620252929,
+    "mean_pitch_err_deg_given_holding": 6.264790147232483,
+    "slip_rate_given_holding": 0.023809523809523808,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 237.21428571428572
+  },
+  "carry_air_ground_standard": {
+    "n": 50,
+    "grasp_held_rate": 0.46,
+    "success_rate_e2e": 0.38,
+    "carry_success_given_holding": 0.8260869565217391,
+    "pos_ok_given_holding": 0.8260869565217391,
+    "mean_err_cm_given_holding": 4.4507899951776855,
+    "mean_pitch_err_deg_given_holding": 4.170700289562095,
+    "slip_rate_given_holding": 0.08695652173913043,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 476.2608695652174
+  },
+  "carry_air_ground_dr": {
+    "n": 50,
+    "grasp_held_rate": 0.34,
+    "success_rate_e2e": 0.2,
+    "carry_success_given_holding": 0.5882352941176471,
+    "pos_ok_given_holding": 0.5882352941176471,
+    "mean_err_cm_given_holding": 5.517372407710348,
+    "mean_pitch_err_deg_given_holding": 5.9166121891135175,
+    "slip_rate_given_holding": 0.4117647058823529,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 333.7647058823529
+  },
+  "carry_air_air_standard": {
+    "n": 50,
+    "grasp_held_rate": 0.4,
+    "success_rate_e2e": 0.32,
+    "carry_success_given_holding": 0.8,
+    "pos_ok_given_holding": 0.8,
+    "mean_err_cm_given_holding": 7.169870041613015,
+    "mean_pitch_err_deg_given_holding": 13.17252861108226,
+    "slip_rate_given_holding": 0.15,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 203.4
+  },
+  "carry_air_air_dr": {
+    "n": 50,
+    "grasp_held_rate": 0.3,
+    "success_rate_e2e": 0.24,
+    "carry_success_given_holding": 0.8,
+    "pos_ok_given_holding": 0.8,
+    "mean_err_cm_given_holding": 5.384476738351301,
+    "mean_pitch_err_deg_given_holding": 4.871049915069749,
+    "slip_rate_given_holding": 0.13333333333333333,
+    "collision_rate_given_holding": 0.0,
+    "mean_steps_given_holding": 241.06666666666666
+  }
+}

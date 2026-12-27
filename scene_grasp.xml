@@ -1,0 +1,41 @@
+<mujoco model="benben_grasp_scene">
+  <!-- 笨笨 v0.2 抓取场景：官方 SO-101 模型 + 可抓取方块 + 目标区。
+       不修改官方 upstream 文件，仅 include。 -->
+  <include file="../so101-upstream/Simulation/SO101/so101_new_calib.xml"/>
+
+  <option timestep="0.001" iterations="100" impratio="100">
+    <flag contact="enable"/>
+  </option>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="160" elevation="-20"/>
+  </visual>
+
+  <asset>
+    <material name="floor_mat" rgba="0.82 0.84 0.87 1"/>
+    <material name="cube_mat" rgba="0.10 0.62 0.92 1"/>
+    <material name="target_mat" rgba="0.15 0.80 0.35 0.55"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 3.5" dir="0 0 -1" directional="true"/>
+    <geom name="floor" type="plane" size="0 0 0.05" pos="0 0 0"
+          material="floor_mat" friction="1.2 0.05 0.001" condim="3"/>
+
+    <!-- 目标区标记（纯视觉，无碰撞），位置由代码在运行时移动 -->
+    <geom name="target_zone" type="cylinder" size="0.045 0.002"
+          pos="0.28 -0.16 0.002" material="target_mat"
+          contype="0" conaffinity="0"/>
+
+    <!-- 可抓取方块：36mm，30g，高摩擦 -->
+    <body name="cube" pos="0.28 0.08 0.018">
+      <freejoint name="cube_free"/>
+      <geom name="cube_geom" type="box" size="0.018 0.018 0.018"
+            mass="0.03" material="cube_mat"
+            friction="4.0 0.1 0.005" condim="4"
+            solref="0.004 1" solimp="0.95 0.99 0.001"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,31 @@
+{
+  "collect": {
+    "grasp_ground": {
+      "eps": 120,
+      "held": 60
+    },
+    "grasp_air": {
+      "eps": 60,
+      "held": 23
+    },
+    "chain": {
+      "eps": 80,
+      "lifted": 77,
+      "placed": 54
+    }
+  },
+  "samples": {
+    "grasp_ground": 25593,
+    "grasp_air": 3356,
+    "chain_search_observe": 1658,
+    "chain_carry_avoid": 3327,
+    "chain_place_ground": 7246,
+    "chain_grasp_ground": 18410
+  },
+  "grasp_ground_train": 175010,
+  "grasp_air_train": 55983,
+  "search_observe_train": 12511,
+  "carry_avoid_train": 56549,
+  "place_ground_train": 63705,
+  "total_s": 2884.9
+}

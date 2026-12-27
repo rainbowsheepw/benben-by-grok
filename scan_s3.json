@@ -1,0 +1,74 @@
+{
+  "depth1.4_z1.0_pitch_-8": {
+    "n": 30,
+    "success_rate": 0.5,
+    "held_rate": 0.5,
+    "hand_contact_rate": 0.9,
+    "hand_min_cm_mean": 4.1168630709144605,
+    "pen_mm_mean": 22.705859121059863,
+    "pen_mm_max": 31.72015420348427,
+    "seat_depth_cm_held": 1.6990991769796335,
+    "seat_before_cm_held": 2.3746063000673137,
+    "err_cm_held": 2.8427367086213247
+  },
+  "depth1.4_z1.0_pitch_+8": {
+    "n": 30,
+    "success_rate": 0.36666666666666664,
+    "held_rate": 0.36666666666666664,
+    "hand_contact_rate": 0.5333333333333333,
+    "hand_min_cm_mean": 4.852073527908398,
+    "pen_mm_mean": 21.331324212734653,
+    "pen_mm_max": 32.29163502225396,
+    "seat_depth_cm_held": 2.0725702790850495,
+    "seat_before_cm_held": 2.3084622332595455,
+    "err_cm_held": 2.522248426047217
+  },
+  "depth1.4_z1.0_adv_slow_tol6": {
+    "n": 30,
+    "success_rate": 0.5666666666666667,
+    "held_rate": 0.5666666666666667,
+    "hand_contact_rate": 0.8,
+    "hand_min_cm_mean": 4.15433304634065,
+    "pen_mm_mean": 22.316230318709486,
+    "pen_mm_max": 34.26073385134498,
+    "seat_depth_cm_held": 1.863859341446071,
+    "seat_before_cm_held": 2.281806858513466,
+    "err_cm_held": 2.4252466337990395
+  },
+  "depth1.4_z1.0_adv_fast_tol14": {
+    "n": 30,
+    "success_rate": 0.5333333333333333,
+    "held_rate": 0.5333333333333333,
+    "hand_contact_rate": 0.7,
+    "hand_min_cm_mean": 5.451253032582039,
+    "pen_mm_mean": 19.46478454759953,
+    "pen_mm_max": 30.927468752702595,
+    "seat_depth_cm_held": 1.7276249813928406,
+    "seat_before_cm_held": 2.2463420788447372,
+    "err_cm_held": 2.352473558379372
+  },
+  "depth1.4_z1.0_adv_slow_tol9": {
+    "n": 30,
+    "success_rate": 0.5333333333333333,
+    "held_rate": 0.5333333333333333,
+    "hand_contact_rate": 0.7666666666666667,
+    "hand_min_cm_mean": 4.148553765751627,
+    "pen_mm_mean": 22.400920443623704,
+    "pen_mm_max": 34.26073385134498,
+    "seat_depth_cm_held": 1.8089883453629496,
+    "seat_before_cm_held": 2.309101070165976,
+    "err_cm_held": 2.383863970468057
+  },
+  "depth1.4_z1.0_adv_tol6": {
+    "n": 30,
+    "success_rate": 0.5,
+    "held_rate": 0.5,
+    "hand_contact_rate": 0.7666666666666667,
+    "hand_min_cm_mean": 4.299230256501847,
+    "pen_mm_mean": 21.651414782648455,
+    "pen_mm_max": 32.98443995055066,
+    "seat_depth_cm_held": 1.6825480615860529,
+    "seat_before_cm_held": 2.196500025439924,
+    "err_cm_held": 2.2287174450509357
+  }
+}

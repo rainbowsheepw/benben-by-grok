@@ -1,0 +1,48 @@
+{
+  "variant": "adaptive",
+  "n": 2,
+  "dr": false,
+  "overrides": {
+    "FUSE_MODE": "adaptive"
+  },
+  "held_rate": 0.5,
+  "success_rate": 0.5,
+  "hand_contact_rate": 0.0,
+  "err_cm_held": 3.514188183909303,
+  "fuse_w_mean": 0.731314338019365,
+  "rows": [
+    {
+      "ep": 0,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -14.239756572181186,
+      "err_cm": 1.2208392073640217,
+      "stereo_ok": 99,
+      "fuse_w_mean": 0.730113795513903,
+      "gate": {
+        "missing": 16,
+        "edge": 20,
+        "ok": 101,
+        "sanity": 2,
+        "ratio": 3
+      }
+    },
+    {
+      "ep": 1,
+      "success": true,
+      "holding": true,
+      "hand_contact": false,
+      "seat_depth_cm": 0.6785756103016867,
+      "err_cm": 3.514188183909303,
+      "stereo_ok": 89,
+      "fuse_w_mean": 0.732514880524827,
+      "gate": {
+        "missing": 7,
+        "edge": 3,
+        "ok": 89,
+        "ratio": 20
+      }
+    }
+  ]
+}

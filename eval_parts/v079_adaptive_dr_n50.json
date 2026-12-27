@@ -1,0 +1,1253 @@
+{
+  "variant": "adaptive",
+  "n": 50,
+  "dr": true,
+  "overrides": {
+    "FUSE_MODE": "adaptive"
+  },
+  "held_rate": 0.32,
+  "success_rate": 0.32,
+  "hand_contact_rate": 0.46,
+  "err_cm_held": 2.091525560516631,
+  "fuse_w_mean": 0.7161316711420818,
+  "jump": {
+    "gate_fail_rate": 0.24165468935880732,
+    "n_switch": 15.38,
+    "switch_jump_cm_mean": 2.5385878090149734,
+    "switch_jump_cm_max": 6.365249171670932,
+    "jump_cm_p90": 2.1444470604479893
+  },
+  "rows": [
+    {
+      "ep": 0,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.602882862474528,
+      "err_cm": 23.821611713221383,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 242,
+        "gate_fail": 114,
+        "gate_fail_rate": 0.47107438016528924,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 313
+      }
+    },
+    {
+      "ep": 1,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -14.041688578354917,
+      "err_cm": 3.6129603394580045,
+      "stereo_ok": 84,
+      "fuse_w_mean": 0.6728967606451693,
+      "jump": {
+        "n_updates": 65,
+        "gate_fail": 8,
+        "gate_fail_rate": 0.12307692307692308,
+        "n_switch": 10,
+        "switch_jump_cm_mean": 0.8754960002801762,
+        "switch_jump_cm_max": 1.3984431357087763,
+        "jump_cm_p90": 1.4562388805339983
+      },
+      "gate": {
+        "missing": 8,
+        "edge": 8,
+        "ok": 88,
+        "sanity": 4,
+        "ratio": 28,
+        "near": 1
+      }
+    },
+    {
+      "ep": 2,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -16.778522160701833,
+      "err_cm": 1.400985495403922,
+      "stereo_ok": 68,
+      "fuse_w_mean": 0.7339207171998989,
+      "jump": {
+        "n_updates": 75,
+        "gate_fail": 29,
+        "gate_fail_rate": 0.38666666666666666,
+        "n_switch": 29,
+        "switch_jump_cm_mean": 2.9861707222348626,
+        "switch_jump_cm_max": 4.0138236515208545,
+        "jump_cm_p90": 3.4252436030161344
+      },
+      "gate": {
+        "missing": 2,
+        "edge": 29,
+        "ok": 70,
+        "ratio": 29,
+        "sanity": 2
+      }
+    },
+    {
+      "ep": 3,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 2.7036148212375872,
+      "err_cm": 1.5245909381508833,
+      "stereo_ok": 219,
+      "fuse_w_mean": 0.7299815822606361,
+      "jump": {
+        "n_updates": 265,
+        "gate_fail": 4,
+        "gate_fail_rate": 0.01509433962264151,
+        "n_switch": 10,
+        "switch_jump_cm_mean": 1.6198898983070518,
+        "switch_jump_cm_max": 2.687425253227797,
+        "jump_cm_p90": 1.241904743448441
+      },
+      "gate": {
+        "missing": 12,
+        "edge": 29,
+        "ok": 219,
+        "ratio": 4
+      }
+    },
+    {
+      "ep": 4,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -9.074790810880733,
+      "err_cm": 0.7557705262445737,
+      "stereo_ok": 93,
+      "fuse_w_mean": 0.7184354799426663,
+      "jump": {
+        "n_updates": 64,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": 0.7038171972586225
+      },
+      "gate": {
+        "missing": 13,
+        "edge": 3,
+        "ok": 95,
+        "ratio": 8,
+        "sanity": 2
+      }
+    },
+    {
+      "ep": 5,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -12.158836055222702,
+      "err_cm": 11.121376738828236,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 300,
+        "gate_fail": 170,
+        "gate_fail_rate": 0.5666666666666667,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 386
+      }
+    },
+    {
+      "ep": 6,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 0.43768226812664346,
+      "err_cm": 3.1562749736626117,
+      "stereo_ok": 258,
+      "fuse_w_mean": 0.7371021211620645,
+      "jump": {
+        "n_updates": 267,
+        "gate_fail": 31,
+        "gate_fail_rate": 0.11610486891385768,
+        "n_switch": 38,
+        "switch_jump_cm_mean": 1.567525521599187,
+        "switch_jump_cm_max": 7.29267708537096,
+        "jump_cm_p90": 1.510143459992427
+      },
+      "gate": {
+        "missing": 12,
+        "edge": 35,
+        "ok": 258,
+        "ratio": 27
+      }
+    },
+    {
+      "ep": 7,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -13.74018831301616,
+      "err_cm": 1.9794895622033168,
+      "stereo_ok": 108,
+      "fuse_w_mean": 0.7351864332797524,
+      "jump": {
+        "n_updates": 121,
+        "gate_fail": 5,
+        "gate_fail_rate": 0.04132231404958678,
+        "n_switch": 9,
+        "switch_jump_cm_mean": 1.1984880017317883,
+        "switch_jump_cm_max": 1.7948634237233534,
+        "jump_cm_p90": 1.6916839080567057
+      },
+      "gate": {
+        "missing": 36,
+        "edge": 6,
+        "ok": 108,
+        "ratio": 3,
+        "near": 5
+      }
+    },
+    {
+      "ep": 8,
+      "success": true,
+      "holding": true,
+      "hand_contact": false,
+      "seat_depth_cm": -0.2218075943525359,
+      "err_cm": 3.0559651419389504,
+      "stereo_ok": 106,
+      "fuse_w_mean": 0.7236082542847567,
+      "jump": {
+        "n_updates": 106,
+        "gate_fail": 2,
+        "gate_fail_rate": 0.018867924528301886,
+        "n_switch": 10,
+        "switch_jump_cm_mean": 1.8948207925662761,
+        "switch_jump_cm_max": 3.0658338229432305,
+        "jump_cm_p90": 1.6548620616698253
+      },
+      "gate": {
+        "missing": 15,
+        "edge": 23,
+        "ok": 106,
+        "ratio": 7
+      }
+    },
+    {
+      "ep": 9,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 2.6622244939591653,
+      "err_cm": 4.408668511658523,
+      "stereo_ok": 158,
+      "fuse_w_mean": 0.6927258338443885,
+      "jump": {
+        "n_updates": 121,
+        "gate_fail": 4,
+        "gate_fail_rate": 0.03305785123966942,
+        "n_switch": 4,
+        "switch_jump_cm_mean": 1.3854107746299409,
+        "switch_jump_cm_max": 1.5278722175612218,
+        "jump_cm_p90": 0.8310476158708999
+      },
+      "gate": {
+        "missing": 15,
+        "edge": 29,
+        "ratio": 7,
+        "ok": 162,
+        "sanity": 4
+      }
+    },
+    {
+      "ep": 10,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -13.261075282947093,
+      "err_cm": 0.5926910867102053,
+      "stereo_ok": 259,
+      "fuse_w_mean": 0.68079510048132,
+      "jump": {
+        "n_updates": 263,
+        "gate_fail": 2,
+        "gate_fail_rate": 0.0076045627376425855,
+        "n_switch": 9,
+        "switch_jump_cm_mean": 2.2973149087254523,
+        "switch_jump_cm_max": 4.273404714016517,
+        "jump_cm_p90": 1.62505587011931
+      },
+      "gate": {
+        "missing": 9,
+        "edge": 5,
+        "ok": 260,
+        "sanity": 1,
+        "ratio": 5
+      }
+    },
+    {
+      "ep": 11,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.466495036775912,
+      "err_cm": 1.8875884290936589,
+      "stereo_ok": 231,
+      "fuse_w_mean": 0.6882936292276726,
+      "jump": {
+        "n_updates": 120,
+        "gate_fail": 5,
+        "gate_fail_rate": 0.041666666666666664,
+        "n_switch": 4,
+        "switch_jump_cm_mean": 2.686106247155525,
+        "switch_jump_cm_max": 3.582909812060129,
+        "jump_cm_p90": 1.5811116813867288
+      },
+      "gate": {
+        "missing": 17,
+        "edge": 26,
+        "ok": 233,
+        "ratio": 1,
+        "sanity": 2
+      }
+    },
+    {
+      "ep": 12,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -15.303755163768193,
+      "err_cm": 0.32818247278021734,
+      "stereo_ok": 177,
+      "fuse_w_mean": 0.6813601584108278,
+      "jump": {
+        "n_updates": 175,
+        "gate_fail": 15,
+        "gate_fail_rate": 0.08571428571428572,
+        "n_switch": 26,
+        "switch_jump_cm_mean": 4.837343335247996,
+        "switch_jump_cm_max": 33.9897517128085,
+        "jump_cm_p90": 3.559473288706688
+      },
+      "gate": {
+        "missing": 28,
+        "edge": 23,
+        "ok": 184,
+        "ratio": 16,
+        "sanity": 7
+      }
+    },
+    {
+      "ep": 13,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.910460749349806,
+      "err_cm": 22.224067002675458,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 289,
+        "gate_fail": 160,
+        "gate_fail_rate": 0.5536332179930796,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 358
+      }
+    },
+    {
+      "ep": 14,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.241343898845834,
+      "err_cm": 13.950804185720674,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 267,
+        "gate_fail": 138,
+        "gate_fail_rate": 0.5168539325842697,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 349,
+        "edge": 3
+      }
+    },
+    {
+      "ep": 15,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 1.7447813689197529,
+      "err_cm": 0.8456428353156767,
+      "stereo_ok": 131,
+      "fuse_w_mean": 0.743087651722573,
+      "jump": {
+        "n_updates": 121,
+        "gate_fail": 16,
+        "gate_fail_rate": 0.1322314049586777,
+        "n_switch": 8,
+        "switch_jump_cm_mean": 3.710617382791951,
+        "switch_jump_cm_max": 4.383732551401862,
+        "jump_cm_p90": 1.00492243566951
+      },
+      "gate": {
+        "edge": 35,
+        "ok": 132,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 16,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -13.462156779783346,
+      "err_cm": 1.827730083084652,
+      "stereo_ok": 82,
+      "fuse_w_mean": 0.7065179263742047,
+      "jump": {
+        "n_updates": 64,
+        "gate_fail": 4,
+        "gate_fail_rate": 0.0625,
+        "n_switch": 19,
+        "switch_jump_cm_mean": 2.0334654018831073,
+        "switch_jump_cm_max": 4.219057801088409,
+        "jump_cm_p90": 2.370568511991523
+      },
+      "gate": {
+        "missing": 10,
+        "edge": 4,
+        "ok": 83,
+        "ratio": 12,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 17,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -14.888024854376495,
+      "err_cm": 1.005719762210943,
+      "stereo_ok": 60,
+      "fuse_w_mean": 0.7228524843505449,
+      "jump": {
+        "n_updates": 120,
+        "gate_fail": 40,
+        "gate_fail_rate": 0.3333333333333333,
+        "n_switch": 41,
+        "switch_jump_cm_mean": 3.0924091016474793,
+        "switch_jump_cm_max": 10.072053250817314,
+        "jump_cm_p90": 5.178996676262195
+      },
+      "gate": {
+        "missing": 38,
+        "edge": 6,
+        "ratio": 46,
+        "ok": 61,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 18,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -14.522890167483649,
+      "err_cm": 4.549841941753551,
+      "stereo_ok": 18,
+      "fuse_w_mean": 0.7281812539877062,
+      "jump": {
+        "n_updates": 76,
+        "gate_fail": 29,
+        "gate_fail_rate": 0.3815789473684211,
+        "n_switch": 24,
+        "switch_jump_cm_mean": 3.1193902900374515,
+        "switch_jump_cm_max": 9.241017006229052,
+        "jump_cm_p90": 5.145488715547759
+      },
+      "gate": {
+        "missing": 80,
+        "edge": 1,
+        "ok": 18,
+        "ratio": 22
+      }
+    },
+    {
+      "ep": 19,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 1.5112616487216666,
+      "err_cm": 1.4957980021577606,
+      "stereo_ok": 303,
+      "fuse_w_mean": 0.6891451806630925,
+      "jump": {
+        "n_updates": 332,
+        "gate_fail": 19,
+        "gate_fail_rate": 0.0572289156626506,
+        "n_switch": 18,
+        "switch_jump_cm_mean": 2.5388894201277723,
+        "switch_jump_cm_max": 9.504772454201346,
+        "jump_cm_p90": 2.033042553735351
+      },
+      "gate": {
+        "missing": 10,
+        "edge": 23,
+        "ok": 308,
+        "ratio": 6,
+        "sanity": 5,
+        "near": 1
+      }
+    },
+    {
+      "ep": 20,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -14.437040998442615,
+      "err_cm": 2.951258029060002,
+      "stereo_ok": 83,
+      "fuse_w_mean": 0.7244928738980612,
+      "jump": {
+        "n_updates": 63,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 4,
+        "switch_jump_cm_mean": 2.9736677426234563,
+        "switch_jump_cm_max": 3.8220248559464243,
+        "jump_cm_p90": 1.3248863872279772
+      },
+      "gate": {
+        "edge": 9,
+        "missing": 7,
+        "ok": 85,
+        "sanity": 2,
+        "ratio": 1
+      }
+    },
+    {
+      "ep": 21,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.725032836634083,
+      "err_cm": 1.2767754850903257,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 326,
+        "gate_fail": 199,
+        "gate_fail_rate": 0.6104294478527608,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 401
+      }
+    },
+    {
+      "ep": 22,
+      "success": true,
+      "holding": true,
+      "hand_contact": false,
+      "seat_depth_cm": 0.9612106278678746,
+      "err_cm": 2.5578954493016317,
+      "stereo_ok": 141,
+      "fuse_w_mean": 0.6550591988931037,
+      "jump": {
+        "n_updates": 78,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": 0.7410570889552738
+      },
+      "gate": {
+        "missing": 6,
+        "edge": 7,
+        "ok": 144,
+        "sanity": 3
+      }
+    },
+    {
+      "ep": 23,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -12.801222157262169,
+      "err_cm": 11.99093701978372,
+      "stereo_ok": 181,
+      "fuse_w_mean": 0.7144354213098314,
+      "jump": {
+        "n_updates": 205,
+        "gate_fail": 2,
+        "gate_fail_rate": 0.00975609756097561,
+        "n_switch": 5,
+        "switch_jump_cm_mean": 2.3967957510932076,
+        "switch_jump_cm_max": 4.079061217657171,
+        "jump_cm_p90": 1.6241538766430939
+      },
+      "gate": {
+        "missing": 7,
+        "edge": 6,
+        "ok": 181,
+        "ratio": 1
+      }
+    },
+    {
+      "ep": 24,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 2.5668561137128525,
+      "err_cm": 2.6836111888720855,
+      "stereo_ok": 64,
+      "fuse_w_mean": 0.7060351516078364,
+      "jump": {
+        "n_updates": 68,
+        "gate_fail": 1,
+        "gate_fail_rate": 0.014705882352941176,
+        "n_switch": 13,
+        "switch_jump_cm_mean": 1.9796817538385019,
+        "switch_jump_cm_max": 3.662658234762824,
+        "jump_cm_p90": 2.03823875846161
+      },
+      "gate": {
+        "missing": 9,
+        "edge": 7,
+        "ok": 65,
+        "ratio": 7,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 25,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.888910545599655,
+      "err_cm": 16.210752352282288,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 238,
+        "gate_fail": 111,
+        "gate_fail_rate": 0.46638655462184875,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 315
+      }
+    },
+    {
+      "ep": 26,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -18.318868408026997,
+      "err_cm": 3.661988953362403,
+      "stereo_ok": 100,
+      "fuse_w_mean": 0.6919195920156744,
+      "jump": {
+        "n_updates": 95,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 7,
+        "switch_jump_cm_mean": 1.3529849259449027,
+        "switch_jump_cm_max": 1.7301967014724084,
+        "jump_cm_p90": 1.2490026674321042
+      },
+      "gate": {
+        "missing": 12,
+        "edge": 24,
+        "ok": 100
+      }
+    },
+    {
+      "ep": 27,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -10.944638781106452,
+      "err_cm": 14.681429541101728,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 283,
+        "gate_fail": 155,
+        "gate_fail_rate": 0.5477031802120141,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 354
+      }
+    },
+    {
+      "ep": 28,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -13.126342838624483,
+      "err_cm": 1.156230295330636,
+      "stereo_ok": 141,
+      "fuse_w_mean": 0.7116839300071451,
+      "jump": {
+        "n_updates": 145,
+        "gate_fail": 34,
+        "gate_fail_rate": 0.23448275862068965,
+        "n_switch": 64,
+        "switch_jump_cm_mean": 2.998139285543415,
+        "switch_jump_cm_max": 12.876228759187459,
+        "jump_cm_p90": 4.369413622529625
+      },
+      "gate": {
+        "missing": 12,
+        "edge": 6,
+        "ok": 144,
+        "ratio": 45,
+        "sanity": 3,
+        "near": 1
+      }
+    },
+    {
+      "ep": 29,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -11.686824473709388,
+      "err_cm": 2.861044224565428,
+      "stereo_ok": 211,
+      "fuse_w_mean": 0.7322972487860833,
+      "jump": {
+        "n_updates": 267,
+        "gate_fail": 5,
+        "gate_fail_rate": 0.018726591760299626,
+        "n_switch": 11,
+        "switch_jump_cm_mean": 2.139628840944595,
+        "switch_jump_cm_max": 5.316441321930444,
+        "jump_cm_p90": 1.1619000751305957
+      },
+      "gate": {
+        "missing": 30,
+        "edge": 15,
+        "ok": 211,
+        "ratio": 8
+      }
+    },
+    {
+      "ep": 30,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 1.5269138185071898,
+      "err_cm": 0.8944840888711989,
+      "stereo_ok": 112,
+      "fuse_w_mean": 0.7220283336039476,
+      "jump": {
+        "n_updates": 68,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 4,
+        "switch_jump_cm_mean": 5.558148290264393,
+        "switch_jump_cm_max": 5.890174093947699,
+        "jump_cm_p90": 1.6157130768379513
+      },
+      "gate": {
+        "missing": 9,
+        "edge": 8,
+        "ok": 113,
+        "ratio": 1,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 31,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.959160921973965,
+      "err_cm": 15.160449958583655,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 293,
+        "gate_fail": 167,
+        "gate_fail_rate": 0.5699658703071673,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 369
+      }
+    },
+    {
+      "ep": 32,
+      "success": true,
+      "holding": true,
+      "hand_contact": false,
+      "seat_depth_cm": 0.7321256411082377,
+      "err_cm": 1.0890043853936493,
+      "stereo_ok": 132,
+      "fuse_w_mean": 0.6866936501905312,
+      "jump": {
+        "n_updates": 70,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 8,
+        "switch_jump_cm_mean": 4.8300458980235685,
+        "switch_jump_cm_max": 5.155309515465211,
+        "jump_cm_p90": 4.642471773384828
+      },
+      "gate": {
+        "missing": 9,
+        "edge": 13,
+        "ok": 132,
+        "ratio": 2
+      }
+    },
+    {
+      "ep": 33,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.032599520804727,
+      "err_cm": 14.368291619266998,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 306,
+        "gate_fail": 177,
+        "gate_fail_rate": 0.5784313725490197,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 386
+      }
+    },
+    {
+      "ep": 34,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.462871874772263,
+      "err_cm": 14.825967119164854,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 276,
+        "gate_fail": 145,
+        "gate_fail_rate": 0.5253623188405797,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 350
+      }
+    },
+    {
+      "ep": 35,
+      "success": true,
+      "holding": true,
+      "hand_contact": false,
+      "seat_depth_cm": 0.46744322711545677,
+      "err_cm": 1.1571914483374257,
+      "stereo_ok": 51,
+      "fuse_w_mean": 0.7899235072874566,
+      "jump": {
+        "n_updates": 121,
+        "gate_fail": 81,
+        "gate_fail_rate": 0.6694214876033058,
+        "n_switch": 65,
+        "switch_jump_cm_mean": 2.6223877568679534,
+        "switch_jump_cm_max": 12.86481973496771,
+        "jump_cm_p90": 4.186448718287739
+      },
+      "gate": {
+        "missing": 60,
+        "edge": 33,
+        "ok": 53,
+        "ratio": 43,
+        "sanity": 2
+      }
+    },
+    {
+      "ep": 36,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -12.131888811683051,
+      "err_cm": 13.838286514122903,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 203,
+        "gate_fail": 113,
+        "gate_fail_rate": 0.5566502463054187,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 300
+      }
+    },
+    {
+      "ep": 37,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -10.951811069563089,
+      "err_cm": 17.739771074558103,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 294,
+        "gate_fail": 165,
+        "gate_fail_rate": 0.5612244897959183,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 365
+      }
+    },
+    {
+      "ep": 38,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.812866027813497,
+      "err_cm": 1.5348686509226883,
+      "stereo_ok": 75,
+      "fuse_w_mean": 0.7139654445797643,
+      "jump": {
+        "n_updates": 69,
+        "gate_fail": 1,
+        "gate_fail_rate": 0.014492753623188406,
+        "n_switch": 12,
+        "switch_jump_cm_mean": 3.126985818582129,
+        "switch_jump_cm_max": 10.7836703832214,
+        "jump_cm_p90": 2.4539082086092203
+      },
+      "gate": {
+        "missing": 16,
+        "edge": 22,
+        "ok": 76,
+        "ratio": 4,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 39,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -11.08839176530707,
+      "err_cm": 3.232935103405321,
+      "stereo_ok": 137,
+      "fuse_w_mean": 0.7239392858308488,
+      "jump": {
+        "n_updates": 215,
+        "gate_fail": 48,
+        "gate_fail_rate": 0.22325581395348837,
+        "n_switch": 60,
+        "switch_jump_cm_mean": 1.8629475581236261,
+        "switch_jump_cm_max": 3.9485953303998316,
+        "jump_cm_p90": 2.400715863922358
+      },
+      "gate": {
+        "missing": 1,
+        "edge": 14,
+        "ratio": 77,
+        "ok": 138,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 40,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.404700853440737,
+      "err_cm": 26.978177124413815,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 227,
+        "gate_fail": 98,
+        "gate_fail_rate": 0.43171806167400884,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 314
+      }
+    },
+    {
+      "ep": 41,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 1.5018458418648577,
+      "err_cm": 2.6322364787894057,
+      "stereo_ok": 102,
+      "fuse_w_mean": 0.7402384332227281,
+      "jump": {
+        "n_updates": 69,
+        "gate_fail": 2,
+        "gate_fail_rate": 0.028985507246376812,
+        "n_switch": 5,
+        "switch_jump_cm_mean": 2.1194899759754575,
+        "switch_jump_cm_max": 3.186607632115887,
+        "jump_cm_p90": 0.9949210747373782
+      },
+      "gate": {
+        "missing": 4,
+        "edge": 8,
+        "ratio": 14,
+        "ok": 104,
+        "sanity": 2
+      }
+    },
+    {
+      "ep": 42,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -10.8194055074909,
+      "err_cm": 3.481790512832449,
+      "stereo_ok": 159,
+      "fuse_w_mean": 0.7321112786100202,
+      "jump": {
+        "n_updates": 267,
+        "gate_fail": 86,
+        "gate_fail_rate": 0.32209737827715357,
+        "n_switch": 77,
+        "switch_jump_cm_mean": 1.8638253221864018,
+        "switch_jump_cm_max": 7.79808224083087,
+        "jump_cm_p90": 2.2707333747554626
+      },
+      "gate": {
+        "missing": 14,
+        "edge": 69,
+        "ratio": 54,
+        "ok": 163,
+        "sanity": 4
+      }
+    },
+    {
+      "ep": 43,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -18.473263867465224,
+      "err_cm": 3.7568275376829177,
+      "stereo_ok": 126,
+      "fuse_w_mean": 0.7392967385485538,
+      "jump": {
+        "n_updates": 120,
+        "gate_fail": 2,
+        "gate_fail_rate": 0.016666666666666666,
+        "n_switch": 5,
+        "switch_jump_cm_mean": 0.9207480065150653,
+        "switch_jump_cm_max": 1.091128853329706,
+        "jump_cm_p90": 0.6585449816778318
+      },
+      "gate": {
+        "missing": 5,
+        "edge": 28,
+        "ok": 126
+      }
+    },
+    {
+      "ep": 44,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 1.9474889479733142,
+      "err_cm": 1.9769479801102547,
+      "stereo_ok": 63,
+      "fuse_w_mean": 0.7556366304237436,
+      "jump": {
+        "n_updates": 84,
+        "gate_fail": 39,
+        "gate_fail_rate": 0.4642857142857143,
+        "n_switch": 41,
+        "switch_jump_cm_mean": 2.6246153453845027,
+        "switch_jump_cm_max": 8.670341544333168,
+        "jump_cm_p90": 2.9130435395508605
+      },
+      "gate": {
+        "missing": 8,
+        "edge": 23,
+        "ratio": 55,
+        "ok": 63
+      }
+    },
+    {
+      "ep": 45,
+      "success": true,
+      "holding": true,
+      "hand_contact": false,
+      "seat_depth_cm": 0.5852022231463668,
+      "err_cm": 1.0900300283536055,
+      "stereo_ok": 112,
+      "fuse_w_mean": 0.7019031161776861,
+      "jump": {
+        "n_updates": 62,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": 0.5863933556646124
+      },
+      "gate": {
+        "missing": 11,
+        "edge": 4,
+        "ok": 113,
+        "sanity": 1,
+        "ratio": 5
+      }
+    },
+    {
+      "ep": 46,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 0.7545787254932357,
+      "err_cm": 3.9420391507986112,
+      "stereo_ok": 134,
+      "fuse_w_mean": 0.7279232953512624,
+      "jump": {
+        "n_updates": 193,
+        "gate_fail": 51,
+        "gate_fail_rate": 0.26424870466321243,
+        "n_switch": 76,
+        "switch_jump_cm_mean": 2.120514998115755,
+        "switch_jump_cm_max": 6.585853949241277,
+        "jump_cm_p90": 2.577491361711733
+      },
+      "gate": {
+        "missing": 19,
+        "edge": 24,
+        "ratio": 64,
+        "ok": 134
+      }
+    },
+    {
+      "ep": 47,
+      "success": true,
+      "holding": true,
+      "hand_contact": true,
+      "seat_depth_cm": 2.009658864441385,
+      "err_cm": 0.9540283665538283,
+      "stereo_ok": 104,
+      "fuse_w_mean": 0.7132033223673293,
+      "jump": {
+        "n_updates": 68,
+        "gate_fail": 0,
+        "gate_fail_rate": 0.0,
+        "n_switch": 2,
+        "switch_jump_cm_mean": 3.4987747360391763,
+        "switch_jump_cm_max": 3.7785493967168544,
+        "jump_cm_p90": 0.7226497329369388
+      },
+      "gate": {
+        "edge": 5,
+        "missing": 4,
+        "ok": 104,
+        "ratio": 9
+      }
+    },
+    {
+      "ep": 48,
+      "success": false,
+      "holding": false,
+      "hand_contact": true,
+      "seat_depth_cm": -12.841651720311505,
+      "err_cm": 1.5387042847561583,
+      "stereo_ok": 91,
+      "fuse_w_mean": 0.7138631405660629,
+      "jump": {
+        "n_updates": 112,
+        "gate_fail": 46,
+        "gate_fail_rate": 0.4107142857142857,
+        "n_switch": 51,
+        "switch_jump_cm_mean": 2.9406778924619954,
+        "switch_jump_cm_max": 7.76584100693508,
+        "jump_cm_p90": 3.654805434404311
+      },
+      "gate": {
+        "missing": 12,
+        "edge": 15,
+        "ratio": 52,
+        "ok": 92,
+        "sanity": 1
+      }
+    },
+    {
+      "ep": 49,
+      "success": false,
+      "holding": false,
+      "hand_contact": false,
+      "seat_depth_cm": -11.843610414416196,
+      "err_cm": 15.713063627300281,
+      "stereo_ok": 0,
+      "fuse_w_mean": null,
+      "jump": {
+        "n_updates": 319,
+        "gate_fail": 191,
+        "gate_fail_rate": 0.5987460815047022,
+        "n_switch": 0,
+        "switch_jump_cm_mean": null,
+        "switch_jump_cm_max": null,
+        "jump_cm_p90": null
+      },
+      "gate": {
+        "missing": 394
+      }
+    }
+  ]
+}

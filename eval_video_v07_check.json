@@ -1,0 +1,80 @@
+{
+  "video": "benben_v0.7_demo.mp4",
+  "policy": "skill_models_v0.7.pkl (4 skill MLPs + retry scheduler)",
+  "camera": "wrist_camera_v3 (right-handed, no mirror, rigid)",
+  "fps": 20,
+  "total_video_frames": 1510,
+  "episodes": [
+    {
+      "lifted": true,
+      "placed": true,
+      "place_err_cm": 1.1203949296141642,
+      "collision_steps": 5,
+      "recorded_frames": 555
+    },
+    {
+      "lifted": true,
+      "placed": true,
+      "place_err_cm": 18.527219339300707,
+      "collision_steps": 0,
+      "recorded_frames": 305
+    },
+    {
+      "lifted": false,
+      "placed": true,
+      "place_err_cm": 0.0,
+      "collision_steps": 0,
+      "recorded_frames": 560
+    }
+  ],
+  "segmentation_sampled_frames": 356,
+  "body_in_wrist_view_frames": {
+    "base": 0,
+    "shoulder": 0,
+    "upper_arm": 0,
+    "lower_arm": 0,
+    "wrist": 0,
+    "gripper": 356,
+    "moving_jaw_so101_v1": 356,
+    "cube": 227
+  },
+  "cube_pixel_frac_by_stage_pct": {
+    "search": 0.0,
+    "hover": 0.19572,
+    "descend": 2.6449799999999994,
+    "close": 5.823773913043477,
+    "lift": 5.057777777777778,
+    "move_end": 2.892203278688525,
+    "carry": 2.8428,
+    "home_lift": 0.16407058823529413,
+    "home_return": 0.3797756097560976,
+    "air_observe": 0.03726666666666666,
+    "approach": 1.236,
+    "advance": 1.9828,
+    "hold": 0.2778,
+    "open": 0.8213333333333332,
+    "retreat": 0.15095,
+    "check_pose": 1.18184,
+    "check_joint0": 1.9030909090909094,
+    "check_joint1": 2.372,
+    "check_joint2": 1.9708727272727273,
+    "check_joint3": 1.8090909090909089,
+    "check_joint4": 3.677018181818182,
+    "check_gripper": 2.7219272727272728,
+    "check_wave": 0.23185454545454545,
+    "check_snap": 1.2924923076923076,
+    "hold_teach": 0.7514,
+    "hold_lock": 0.0
+  },
+  "wrist_frame_diff": {
+    "mean": 4.172638397553516,
+    "median": 3.1087013333333333,
+    "max": 26.587297333333332,
+    "n": 1417
+  },
+  "up_vector_turn_deg": {
+    "mean": 2.2854226578921013,
+    "max": 25.834075450858066,
+    "frames_over_20deg": 1
+  }
+}

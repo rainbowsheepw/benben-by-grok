@@ -1,0 +1,39 @@
+__pycache__/
+*.npz
+*.pkl
+*.mp4
+*.log
+assets/
+
+# Local environments and caches
+.venv/
+venv/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Simulator logs and temporary files
+MUJOCO_LOG.TXT
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+
+# Scratch, diagnostic, backup, and intermediate evaluation files
+*_backup*
+*_pre_fix*
+*_prev0954*
+diag_*
+test_*
+probe_*
+trace_*
+eval_diag_*
+eval_v095_ground_*.json
+eval_v09_chain_rl.json
+eval_v09_chain_zero.json
+ckpt_v09_irreg/
+
+# Keep all v0.9 / v0.95 policy weights for deployment
+!policy_v09*.npz
+!policy_v095*.npz

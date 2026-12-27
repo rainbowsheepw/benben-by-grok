@@ -1,0 +1,553 @@
+{
+  "version": "v0.9_irreg",
+  "date": "2026-12-27",
+  "method": "Full closed-loop control (5DOF radial-vertical jaw frame + 180deg symmetry, multi-angle collision-aware candidate selection, live q5 pad-midpoint compensation, orientation-converged servoing, stall/slip/empty-pinch detection & live wrist-camera rescan recovery) + Phase-wise PPO Actor-Critic with GAE and hard-family balanced curriculum",
+  "baseline_v08": {
+    "centroid_baseline": {
+      "n": 60,
+      "holding_rate": 0.25,
+      "reward_mean": 0.5894927146857025,
+      "collision_steps_mean": 0.0,
+      "by_family": {
+        "bar": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "L": {
+          "n": 8,
+          "held_rate": 0.125
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.25
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.25
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.25
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.125
+        }
+      }
+    },
+    "candidate_zero": {
+      "n": 60,
+      "holding_rate": 0.25,
+      "reward_mean": 0.5917377965769277,
+      "collision_steps_mean": 0.0,
+      "by_family": {
+        "bar": {
+          "n": 8,
+          "held_rate": 0.375
+        },
+        "L": {
+          "n": 8,
+          "held_rate": 0.25
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.3
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.125
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.25
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.125
+        }
+      }
+    },
+    "candidate_residual": {
+      "n": 60,
+      "holding_rate": 0.4,
+      "reward_mean": 0.9409547269001367,
+      "collision_steps_mean": 0.0,
+      "by_family": {
+        "bar": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "L": {
+          "n": 8,
+          "held_rate": 0.125
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.55
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.125
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.25
+        }
+      }
+    }
+  },
+  "benchmark_seed41000_n60": {
+    "v09_closed_loop_zero": {
+      "n": 60,
+      "holding_rate": 0.85,
+      "reward_v08_mean": 1.9583618885204077,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.85
+        }
+      }
+    },
+    "v09_closed_loop_rl": {
+      "n": 60,
+      "holding_rate": 0.85,
+      "reward_v08_mean": 1.9583618885204077,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.85
+        }
+      }
+    }
+  },
+  "heldout_seeds": {
+    "seed_52000_n60": {
+      "v09_closed_loop_zero": {
+        "n": 60,
+        "holding_rate": 0.7333333333333333,
+        "reward_v08_mean": 1.7027923448816076,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.38333333333333336,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.375
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.7
+          }
+        }
+      },
+      "v09_closed_loop_rl": {
+        "n": 60,
+        "holding_rate": 0.7333333333333333,
+        "reward_v08_mean": 1.7027923448816076,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.38333333333333336,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.375
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.7
+          }
+        }
+      }
+    },
+    "seed_63000_n60": {
+      "v09_closed_loop_zero": {
+        "n": 60,
+        "holding_rate": 0.7333333333333333,
+        "reward_v08_mean": 1.690918638900124,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.43333333333333335,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.5
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.75
+          }
+        }
+      },
+      "v09_closed_loop_rl": {
+        "n": 60,
+        "holding_rate": 0.75,
+        "reward_v08_mean": 1.7288250066198587,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.4166666666666667,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.5
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.75
+          }
+        }
+      }
+    }
+  },
+  "training_summary": {
+    "total_episodes": 576,
+    "wall_s": 679.6,
+    "best_val_holding_rate": 0.8333333333333334,
+    "n_iters": 9
+  },
+  "heldout_combined_n120": {
+    "v09_closed_loop_zero": {
+      "n": 120,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.6968554918908656,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4083333333333333,
+      "by_family": {
+        "L": {
+          "n": 16,
+          "held_rate": 0.5625
+        },
+        "T": {
+          "n": 16,
+          "held_rate": 0.875
+        },
+        "bar": {
+          "n": 16,
+          "held_rate": 0.8125
+        },
+        "cube": {
+          "n": 16,
+          "held_rate": 0.75
+        },
+        "dumbbell": {
+          "n": 16,
+          "held_rate": 0.6875
+        },
+        "random_union": {
+          "n": 40,
+          "held_rate": 0.725
+        }
+      }
+    },
+    "v09_closed_loop_rl": {
+      "n": 120,
+      "holding_rate": 0.7416666666666667,
+      "reward_v08_mean": 1.7158086757507331,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4,
+      "by_family": {
+        "L": {
+          "n": 16,
+          "held_rate": 0.5625
+        },
+        "T": {
+          "n": 16,
+          "held_rate": 0.875
+        },
+        "bar": {
+          "n": 16,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 16,
+          "held_rate": 0.75
+        },
+        "dumbbell": {
+          "n": 16,
+          "held_rate": 0.6875
+        },
+        "random_union": {
+          "n": 40,
+          "held_rate": 0.725
+        }
+      }
+    }
+  },
+  "eval_wall_s": 196.8,
+  "rl_run_note": {
+    "summary": "Trust-region PPO from exact zero residual on the 09:52 chassis (bound_scale 0.15, beta_kl 0.12, 9 updates, 576 episodes, 679.6 s). Best checkpoint by training validation (seed 310000) was iter 6 at 83.3% vs zero 81.9%, but on two extra validation seeds (710000, 810000; n=72 each) no checkpoint beat the zero-residual chassis on both, so the saved policy_v09_irreg.npz is the exact zero-residual policy (output layer all zeros). Previous 09:38 RL policy scored 76.7% benchmark / 72.5% held-out.",
+    "extra_validation_selection": {
+      "zero": {
+        "710000": {
+          "held": 0.7222222222222222,
+          "rew": 1.6654584547099358,
+          "gained": 0,
+          "lost": 0,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.8055555555555556,
+          "rew": 1.854231958653222,
+          "gained": 0,
+          "lost": 0,
+          "col": 0.0
+        }
+      },
+      "it00": {
+        "710000": {
+          "held": 0.6944444444444444,
+          "rew": 1.606657322015331,
+          "gained": 3,
+          "lost": 5,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.8055555555555556,
+          "rew": 1.8539685157446653,
+          "gained": 3,
+          "lost": 3,
+          "col": 0.0
+        }
+      },
+      "it01": {
+        "710000": {
+          "held": 0.6666666666666666,
+          "rew": 1.5431119710644712,
+          "gained": 2,
+          "lost": 6,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.75,
+          "rew": 1.7282617324004306,
+          "gained": 0,
+          "lost": 4,
+          "col": 0.0
+        }
+      },
+      "it02": {
+        "710000": {
+          "held": 0.6527777777777778,
+          "rew": 1.5132256851072878,
+          "gained": 3,
+          "lost": 8,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.7638888888888888,
+          "rew": 1.75752722263782,
+          "gained": 2,
+          "lost": 5,
+          "col": 0.0
+        }
+      },
+      "it03": {
+        "710000": {
+          "held": 0.6944444444444444,
+          "rew": 1.6127136634290502,
+          "gained": 4,
+          "lost": 6,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.7777777777777778,
+          "rew": 1.7959732455499118,
+          "gained": 1,
+          "lost": 3,
+          "col": 0.0
+        }
+      },
+      "it04": {
+        "710000": {
+          "held": 0.6527777777777778,
+          "rew": 1.510971930086033,
+          "gained": 3,
+          "lost": 8,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.8055555555555556,
+          "rew": 1.8498598442457934,
+          "gained": 5,
+          "lost": 5,
+          "col": 0.0
+        }
+      },
+      "it05": {
+        "710000": {
+          "held": 0.75,
+          "rew": 1.7361791120260586,
+          "gained": 6,
+          "lost": 4,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.7777777777777778,
+          "rew": 1.7875797508852211,
+          "gained": 3,
+          "lost": 5,
+          "col": 0.0
+        }
+      },
+      "it06": {
+        "710000": {
+          "held": 0.6944444444444444,
+          "rew": 1.600798475909107,
+          "gained": 4,
+          "lost": 6,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.7777777777777778,
+          "rew": 1.7949686085606769,
+          "gained": 0,
+          "lost": 2,
+          "col": 0.0
+        }
+      },
+      "it07": {
+        "710000": {
+          "held": 0.6944444444444444,
+          "rew": 1.608533167717579,
+          "gained": 4,
+          "lost": 6,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.7777777777777778,
+          "rew": 1.7906450368285494,
+          "gained": 1,
+          "lost": 3,
+          "col": 0.0
+        }
+      },
+      "it08": {
+        "710000": {
+          "held": 0.6805555555555556,
+          "rew": 1.5758978599104911,
+          "gained": 3,
+          "lost": 6,
+          "col": 0.0
+        },
+        "810000": {
+          "held": 0.7638888888888888,
+          "rew": 1.757721062868098,
+          "gained": 1,
+          "lost": 4,
+          "col": 0.0
+        }
+      }
+    },
+    "train_best_checkpoint": "/workspace/gb9_irreg/run2/policy_v09_irreg_trainbest_it06.npz",
+    "per_update_checkpoints": "/workspace/benben/ckpt_v09_irreg/",
+    "nondeterminism_note": "Seed 63000 zero-residual scored 73.3% in this run vs 71.7% in the 09:54 metrics; the zero policy scored 75.0% when evaluated as 'rl' in this same run, so single-episode flips occur between identical runs. The held-out RL 74.2% vs zero 73.3% is one episode and within that noise.",
+    "previous_metrics": "/workspace/benben/metrics_v09_irreg_prev0954.json"
+  }
+}

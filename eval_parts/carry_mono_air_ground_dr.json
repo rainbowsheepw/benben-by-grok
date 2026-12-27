@@ -1,0 +1,9 @@
+{
+  "n": 50,
+  "grasp_held_rate": 0.28,
+  "success_rate_e2e": 0.2,
+  "carry_success_given_holding": 0.7142857142857143,
+  "slip_rate_given_holding": 0.2857142857142857,
+  "mean_err_cm_given_holding": 4.375105463904105,
+  "collision_rate_given_holding": 0.07142857142857142
+}

@@ -1,0 +1,18 @@
+{
+  "n": 50,
+  "success_rate": 0.38,
+  "held_rate": 0.38,
+  "hand_contact_rate": 0.52,
+  "seat_depth_cm_held": 1.6223024230196537,
+  "err_cm_held": 2.6121032564934064,
+  "stereo_ok_mean": 97.16,
+  "stereo_fail_mean": 141.24,
+  "gate_totals": {
+    "missing": 5592,
+    "edge": 750,
+    "ok": 4905,
+    "sanity": 47,
+    "ratio": 654,
+    "near": 19
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "acceptance_new": {
+    "悬停对准": {
+      "n": 16,
+      "common_complete_rate": 0.75,
+      "left_complete_rate": 0.8125,
+      "right_complete_rate": 0.8125,
+      "gripper_ratio_left": 0.22187174479166666,
+      "gripper_ratio_right": 0.1726980251736111,
+      "vis_left": 0.8708689599719753,
+      "vis_right": 0.8718904348925294,
+      "cube_px_left": 9931.0625,
+      "cube_px_right": 10573.9375,
+      "arm_px_max": 0
+    },
+    "闭合夹爪": {
+      "n": 16,
+      "common_complete_rate": 0.8125,
+      "left_complete_rate": 0.875,
+      "right_complete_rate": 0.8125,
+      "gripper_ratio_left": 0.20653157552083334,
+      "gripper_ratio_right": 0.19102430555555555,
+      "vis_left": 0.847559130839222,
+      "vis_right": 0.8454283800742588,
+      "cube_px_left": 11227.1875,
+      "cube_px_right": 11915.1875,
+      "arm_px_max": 0
+    },
+    "搬运": {
+      "n": 11,
+      "common_complete_rate": 0.9090909090909091,
+      "left_complete_rate": 1.0,
+      "right_complete_rate": 0.9090909090909091,
+      "gripper_ratio_left": 0.20566879734848484,
+      "gripper_ratio_right": 0.19044507575757574,
+      "vis_left": 0.9892740464312236,
+      "vis_right": 0.9842154029746812,
+      "cube_px_left": 15024.545454545454,
+      "cube_px_right": 16179.727272727272,
+      "arm_px_max": 0
+    }
+  },
+  "acceptance_old": {
+    "悬停对准": {
+      "n": 16,
+      "common_complete_rate": 0.0,
+      "left_complete_rate": 0.6875,
+      "right_complete_rate": 0.125,
+      "gripper_ratio_left": 0.37439805772569446,
+      "gripper_ratio_right": 0.09278238932291666,
+      "vis_left": 0.8054192790867364,
+      "vis_right": 0.5926345604650023,
+      "cube_px_left": 13488.3125,
+      "cube_px_right": 7032.625,
+      "arm_px_max": 4796
+    },
+    "闭合夹爪": {
+      "n": 16,
+      "common_complete_rate": 0.0625,
+      "left_complete_rate": 0.6875,
+      "right_complete_rate": 0.0625,
+      "gripper_ratio_left": 0.38669433593749997,
+      "gripper_ratio_right": 0.09201633029513889,
+      "vis_left": 0.7763874095648086,
+      "vis_right": 0.5610942073060852,
+      "cube_px_left": 15184.9375,
+      "cube_px_right": 7226.0625,
+      "arm_px_max": 0
+    },
+    "搬运": {
+      "n": 11,
+      "common_complete_rate": 0.0,
+      "left_complete_rate": 1.0,
+      "right_complete_rate": 0.0,
+      "gripper_ratio_left": 0.3858972537878787,
+      "gripper_ratio_right": 0.09616595643939396,
+      "vis_left": 0.9678521434639542,
+      "vis_right": 0.7464925830792183,
+      "cube_px_left": 22498.909090909092,
+      "cube_px_right": 7301.727272727273,
+      "arm_px_max": 0
+    }
+  },
+  "sheet_stats": {
+    "悬停对准": {
+      "左目": {
+        "base": 0,
+        "shoulder": 0,
+        "upper_arm": 0,
+        "lower_arm": 0,
+        "wrist": 0,
+        "gripper": 31151,
+        "moving_jaw_so101_v1": 20609,
+        "cube": 5951,
+        "total_px": 230400,
+        "cube_margin_px": 141
+      },
+      "右目": {
+        "base": 0,
+        "shoulder": 0,
+        "upper_arm": 0,
+        "lower_arm": 0,
+        "wrist": 0,
+        "gripper": 31084,
+        "moving_jaw_so101_v1": 9157,
+        "cube": 6064,
+        "total_px": 230400,
+        "cube_margin_px": 126
+      }
+    },
+    "闭合夹爪": {
+      "左目": {
+        "base": 0,
+        "shoulder": 0,
+        "upper_arm": 0,
+        "lower_arm": 0,
+        "wrist": 0,
+        "gripper": 29243,
+        "moving_jaw_so101_v1": 17271,
+        "cube": 15415,
+        "total_px": 230400,
+        "cube_margin_px": 131
+      },
+      "右目": {
+        "base": 0,
+        "shoulder": 0,
+        "upper_arm": 0,
+        "lower_arm": 0,
+        "wrist": 0,
+        "gripper": 29770,
+        "moving_jaw_so101_v1": 13136,
+        "cube": 16930,
+        "total_px": 230400,
+        "cube_margin_px": 63
+      }
+    },
+    "搬运": {
+      "左目": {
+        "base": 0,
+        "shoulder": 0,
+        "upper_arm": 0,
+        "lower_arm": 0,
+        "wrist": 0,
+        "gripper": 30697,
+        "moving_jaw_so101_v1": 18226,
+        "cube": 16731,
+        "total_px": 230400,
+        "cube_margin_px": 88
+      },
+      "右目": {
+        "base": 0,
+        "shoulder": 0,
+        "upper_arm": 0,
+        "lower_arm": 0,
+        "wrist": 0,
+        "gripper": 30213,
+        "moving_jaw_so101_v1": 17592,
+        "cube": 18117,
+        "total_px": 230400,
+        "cube_margin_px": 89
+      }
+    }
+  },
+  "mount": {
+    "center_local_cm": [
+      -10.0,
+      -8.0,
+      0.0
+    ],
+    "tilt_deg": 34.0,
+    "baseline_cm": 3.0
+  }
+}

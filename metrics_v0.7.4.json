@@ -1,0 +1,170 @@
+{
+  "runtime": "v074 servo (scene_v073 pads + vision v4, models v0.7.3_selected)",
+  "chain_standard": {
+    "n": 50,
+    "lift_rate": 0.98,
+    "place_rate": 0.9,
+    "collision_rate": 0.0,
+    "mean_place_err_cm": 4.2002574253387746,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 1.0
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.8
+      },
+      "carry_avoid": {
+        "calls": 49,
+        "success_rate": 0.9387755102040817
+      },
+      "place_ground": {
+        "calls": 46,
+        "success_rate": 0.9347826086956522
+      },
+      "retry": {
+        "calls": 13,
+        "success_rate": 0.46153846153846156
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "chain_dr": {
+    "n": 50,
+    "lift_rate": 0.96,
+    "place_rate": 0.8,
+    "collision_rate": 0.02,
+    "mean_place_err_cm": 6.477667778809025,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 0.98
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.76
+      },
+      "carry_avoid": {
+        "calls": 47,
+        "success_rate": 0.8723404255319149
+      },
+      "place_ground": {
+        "calls": 41,
+        "success_rate": 0.7804878048780488
+      },
+      "retry": {
+        "calls": 23,
+        "success_rate": 0.2608695652173913
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "grasp_ground_random_end": {
+    "n": 50,
+    "success_rate": 0.6,
+    "held_rate": 0.66,
+    "mean_end_err_cm": 12.171561985303624,
+    "held_mean_end_err_cm": 3.528703036364208,
+    "mean_pitch_err_deg": 22.07945548645431,
+    "collision_rate": 0.0
+  },
+  "grasp_air_random_end": {
+    "n": 50,
+    "success_rate": 0.62,
+    "held_rate": 0.66,
+    "mean_end_err_cm": 11.906732419993041,
+    "held_mean_end_err_cm": 2.725277641566414,
+    "mean_pitch_err_deg": 10.040641080778022,
+    "collision_rate": 0.0
+  },
+  "home": {
+    "home_zero": {
+      "q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.85
+      ],
+      "tip": [
+        0.3913619000000001,
+        -1.1255287011580816e-05,
+        0.22646874461625616
+      ],
+      "cam": [
+        0.2913619000000001,
+        -0.04995202460579326,
+        0.22403573005644928
+      ],
+      "f": [
+        0.882947592858927,
+        0.4689154203763622,
+        0.0228446229534674
+      ],
+      "coverage": 0.012121212121212121,
+      "core_coverage": 0.0,
+      "cube_visible": 0.0,
+      "target_visible": 0.0,
+      "obstacle_visible": 0.022222222222222223,
+      "dist_search_goal": 0.16125769634950954
+    },
+    "home_v074": {
+      "q": [
+        0.0,
+        -0.8,
+        -0.3,
+        1.55,
+        1.57,
+        0.85
+      ],
+      "tip": [
+        0.207846020275986,
+        -0.008078929223924761,
+        0.2682827480985594
+      ],
+      "cam": [
+        0.13952297381924783,
+        -0.010551712180863735,
+        0.35674656368051505
+      ],
+      "f": [
+        0.5910935327107736,
+        0.02321802558448897,
+        -0.8062687882309817
+      ],
+      "coverage": 0.8287878787878787,
+      "core_coverage": 0.9946666666666667,
+      "cube_visible": 1.0,
+      "target_visible": 1.0,
+      "obstacle_visible": 0.7888888888888889,
+      "dist_search_goal": 0.07389168317676295
+    },
+    "vision_zero": {
+      "cube_detect": 0.0,
+      "target_detect": 0.0,
+      "obstacle_detect": 0.03333333333333333,
+      "cube_xy_err_cm": null
+    },
+    "vision_v074": {
+      "cube_detect": 0.94,
+      "target_detect": 1.0,
+      "obstacle_detect": 0.9888888888888889,
+      "cube_xy_err_cm": 2.0475593191749724
+    },
+    "home_then_search": {
+      "n": 20,
+      "home_success": 1.0,
+      "home_collision_eps": 0.0,
+      "search_success": 1.0,
+      "search_err_cm": 1.391290707771314
+    }
+  }
+}

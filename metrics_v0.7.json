@@ -1,0 +1,554 @@
+{
+  "version": "v0.7",
+  "task": "cerebellum_skill_split",
+  "scene": "scene_v05_fixed.xml",
+  "camera": "wrist_camera_v3",
+  "baseline_v061_single_model": {
+    "standard": {
+      "lift_rate": 0.98,
+      "place_rate": 0.72,
+      "collision_rate": 0.04
+    },
+    "dr": {
+      "lift_rate": 0.98,
+      "place_rate": 0.6,
+      "collision_rate": 0.02
+    }
+  },
+  "chain_standard_seed999": {
+    "n": 50,
+    "lift_rate": 0.88,
+    "place_rate": 0.58,
+    "collision_rate": 0.08,
+    "mean_place_err_cm": 9.78791397642023,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 0.48
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.26
+      },
+      "carry_avoid": {
+        "calls": 32,
+        "success_rate": 0.0
+      },
+      "retry": {
+        "calls": 66,
+        "success_rate": 0.2878787878787879
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "chain_dr": {
+    "n": 50,
+    "lift_rate": 0.78,
+    "place_rate": 0.36,
+    "collision_rate": 0.06,
+    "mean_place_err_cm": 15.372350812815663,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 0.24
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.32
+      },
+      "carry_avoid": {
+        "calls": 25,
+        "success_rate": 0.36
+      },
+      "place_ground": {
+        "calls": 9,
+        "success_rate": 0.3333333333333333
+      },
+      "retry": {
+        "calls": 77,
+        "success_rate": 0.11688311688311688
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "per_skill": {
+    "grasp_ground_random_end": {
+      "n": 50,
+      "success": 0.4,
+      "held": 0.44,
+      "mean_err_cm": 17.160867223880523
+    },
+    "grasp_air_random_end": {
+      "n": 50,
+      "success": 0.32,
+      "held": 0.34,
+      "mean_err_cm": 23.55251967306342
+    },
+    "place_air": {
+      "n": 50,
+      "success": 0.94,
+      "mean_arrival_cm": 3.475750731610246,
+      "mean_hold_std_mm": 4.052677586369427
+    },
+    "home": {
+      "n": 30,
+      "success_rate": 0.9666666666666667,
+      "mean_joint_err_rad": 0.049274640690461134,
+      "mean_steps": 161.33333333333334,
+      "collision_rate": 0.0
+    },
+    "self_check": {
+      "normal": {
+        "runs": 3,
+        "false_alarm_rate": 0.0,
+        "report": {
+          "base_yaw": {
+            "status": "pass",
+            "range_ratio": 0.97,
+            "rms_track_err_rad": 0.079,
+            "max_track_err_rad": 0.5323
+          },
+          "shoulder": {
+            "status": "pass",
+            "range_ratio": 0.807,
+            "rms_track_err_rad": 0.049,
+            "max_track_err_rad": 0.3358
+          },
+          "elbow": {
+            "status": "pass",
+            "range_ratio": 0.66,
+            "rms_track_err_rad": 0.0989,
+            "max_track_err_rad": 0.554
+          },
+          "wrist_pitch": {
+            "status": "pass",
+            "range_ratio": 0.995,
+            "rms_track_err_rad": 0.0151,
+            "max_track_err_rad": 0.1473
+          },
+          "wrist_roll": {
+            "status": "pass",
+            "range_ratio": 1.001,
+            "rms_track_err_rad": 0.0188,
+            "max_track_err_rad": 0.0431
+          },
+          "gripper": {
+            "status": "pass",
+            "range_ratio": 0.978,
+            "rms_track_err_rad": 0.0094,
+            "max_track_err_rad": 0.0431
+          },
+          "wrist_camera": {
+            "status": "pass",
+            "img_std": 52.2338,
+            "img_mean": 134.859
+          }
+        },
+        "steps": 756
+      },
+      "elbow_limit": {
+        "detected": true,
+        "joint_status": "fail",
+        "joint_detail": {
+          "status": "fail",
+          "range_ratio": 0.573,
+          "rms_track_err_rad": 0.1248,
+          "max_track_err_rad": 0.6496
+        },
+        "fails": [
+          "elbow"
+        ]
+      },
+      "wrist_roll_bias": {
+        "detected": true,
+        "joint_status": "fail",
+        "joint_detail": {
+          "status": "fail",
+          "range_ratio": 1.051,
+          "rms_track_err_rad": 1.3108,
+          "max_track_err_rad": 2.2412
+        },
+        "fails": [
+          "wrist_roll"
+        ]
+      },
+      "shoulder_limit": {
+        "detected": true,
+        "joint_status": "fail",
+        "joint_detail": {
+          "status": "fail",
+          "range_ratio": 0.459,
+          "rms_track_err_rad": 0.0725,
+          "max_track_err_rad": 0.3503
+        },
+        "fails": [
+          "shoulder"
+        ]
+      }
+    },
+    "hold": {
+      "n": 20,
+      "success_rate": 1.0,
+      "mean_drift_rad": 0.002225,
+      "disturb_recovery_rate": 1.0,
+      "mean_max_deviation_rad": 0.0046,
+      "mean_recovery_err_rad": 0.000445
+    }
+  },
+  "realistic_eval": {
+    "grasp_ground": {
+      "n": 40,
+      "success_rate": 0.075,
+      "collision_rate": 0.05,
+      "scenario": "clutter+size28-44mm+yaw+edge+DR"
+    },
+    "grasp_air": {
+      "n": 40,
+      "success_rate": 0.1,
+      "held_rate": 0.15,
+      "scenario": "hand_sway4-10mm+hand_occlusion_proxy+DR"
+    },
+    "chain_carry_place": {
+      "n": 40,
+      "lift_rate": 0.675,
+      "place_rate": 0.25,
+      "collision_rate": 0.025,
+      "scenario": "cup/box/tool_obstacles+edge_target+DR"
+    },
+    "place_air": {
+      "n": 30,
+      "success_rate": 0.8,
+      "mean_arrival_err_cm": 2.94253636086715,
+      "mean_hold_std_mm": 5.0517579044886025,
+      "scenario": "handover_pose_random+takeaway_timing_random+DR"
+    }
+  },
+  "hold_third_hand_eval": {
+    "scenario": "third_hand_plate_welding",
+    "plate_mm": [
+      100,
+      70,
+      8
+    ],
+    "n": 20,
+    "grasp_air_plate_rate": 0.0,
+    "hold_success_rate": 1.0,
+    "plate_held_rate": 0.0,
+    "mean_max_deviation_rad": 0.00468,
+    "mean_recovery_err_rad": 0.00091,
+    "mean_plate_slip_mm": 121.14,
+    "hold_steps": 300,
+    "note": "薄板夹持失败（板宽超颚口/滑脱），hold 姿态锁定本身成功"
+  },
+  "skill_specs": {
+    "search_observe": {
+      "description": "移动到观测位，用腕部相机定位目标方块与放置区",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "timeout_steps": {
+            "type": "integer",
+            "default": 90
+          }
+        },
+        "required": []
+      },
+      "preconditions": [
+        "无（任意姿态可调用）"
+      ],
+      "success_criteria": "末端到达观测位（误差<5cm）且方块已被视觉定位",
+      "timeout_steps": 90,
+      "returns": "status/search_err_m/cube_est/target_est/steps"
+    },
+    "grasp_ground": {
+      "description": "从桌面抓取物体，停到指定位置和角度",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "default": null,
+            "description": "目标 xy；null=视觉估计方块位置"
+          },
+          "end_pose": {
+            "type": "object",
+            "properties": {
+              "pos": {
+                "type": "array",
+                "description": "方块中心目标位置 xyz（米）"
+              },
+              "pitch_deg": {
+                "type": "number",
+                "description": "结束时夹爪俯仰角（度，25-80）"
+              }
+            },
+            "required": [
+              "pos",
+              "pitch_deg"
+            ]
+          }
+        },
+        "required": [
+          "end_pose"
+        ]
+      },
+      "preconditions": [
+        "方块在桌面且已被定位",
+        "夹爪未持物"
+      ],
+      "success_criteria": "方块被抓起并停到结束位姿（估计误差<6cm）",
+      "timeout_steps": 620,
+      "returns": "status/reason(empty_grasp)/end_err_est_m/pitch_deg/steps"
+    },
+    "grasp_air": {
+      "description": "从空中抓取（接别人递的东西），停到指定位置和角度；从机器人一侧斜下接近，不越过物体冲向递物者",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "default": null,
+            "description": "空中物体位置；null=视觉估计"
+          },
+          "end_pose": {
+            "type": "object",
+            "properties": {
+              "pos": {
+                "type": "array",
+                "description": "方块中心目标位置 xyz（米）"
+              },
+              "pitch_deg": {
+                "type": "number",
+                "description": "结束时夹爪俯仰角（度，25-80）"
+              }
+            },
+            "required": [
+              "pos",
+              "pitch_deg"
+            ]
+          }
+        },
+        "required": [
+          "end_pose"
+        ]
+      },
+      "preconditions": [
+        "物体被递物者悬持在空中（z 0.12-0.26m）",
+        "夹爪未持物"
+      ],
+      "success_criteria": "物体被抓起并停到结束位姿（估计误差<6cm）",
+      "timeout_steps": 620,
+      "returns": "status/reason(empty_grasp)/end_err_est_m/pitch_deg/steps"
+    },
+    "carry_avoid": {
+      "description": "持物避障搬运到放置区上方",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "dest": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "default": null
+          }
+        },
+        "required": []
+      },
+      "preconditions": [
+        "抓取成功、夹爪持物"
+      ],
+      "success_criteria": "到达放置区上方且物体未滑脱",
+      "timeout_steps": 175,
+      "returns": "status/reason(slip)/steps"
+    },
+    "place_ground": {
+      "description": "放置到桌面目标区，松开撤退",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "zone": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "default": null
+          }
+        },
+        "required": []
+      },
+      "preconditions": [
+        "carry_avoid 成功、物体在目标区上方"
+      ],
+      "success_criteria": "物体落入目标区（估计误差<6cm）且已撤离",
+      "timeout_steps": 225,
+      "returns": "status/reason(slip/miss)/place_err_est_m/steps"
+    },
+    "place_air": {
+      "description": "递给别人：夹着物体停到空中交接位姿，保持稳定等待对方取走，检测到取走后松开撤退",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "pose": {
+            "type": "object",
+            "properties": {
+              "pos": {
+                "type": "array",
+                "description": "方块中心目标位置 xyz（米）"
+              },
+              "pitch_deg": {
+                "type": "number",
+                "description": "结束时夹爪俯仰角（度，25-80）"
+              }
+            },
+            "required": [
+              "pos",
+              "pitch_deg"
+            ]
+          },
+          "hold_timeout_steps": {
+            "type": "integer",
+            "default": 300,
+            "description": "等待取走超时（20Hz）"
+          }
+        },
+        "required": [
+          "pose"
+        ]
+      },
+      "preconditions": [
+        "夹爪持物"
+      ],
+      "success_criteria": "到达交接位姿（误差<6cm）、保持稳定、取走后松开撤退",
+      "timeout_steps": 700,
+      "returns": "status/arrival_err_est_m/hold_std_m/taken/steps"
+    },
+    "retry": {
+      "description": "抓取失败/滑脱后重新抓取（调度技能）",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "default": ""
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "ground",
+              "air"
+            ],
+            "default": "ground"
+          },
+          "end_pose": {
+            "type": "object",
+            "properties": {
+              "pos": {
+                "type": "array",
+                "description": "方块中心目标位置 xyz（米）"
+              },
+              "pitch_deg": {
+                "type": "number",
+                "description": "结束时夹爪俯仰角（度，25-80）"
+              }
+            },
+            "required": [
+              "pos",
+              "pitch_deg"
+            ]
+          }
+        },
+        "required": [
+          "end_pose"
+        ]
+      },
+      "preconditions": [
+        "上一次抓取/搬运/放置返回 failed"
+      ],
+      "success_criteria": "同对应抓取技能",
+      "timeout_steps": 620,
+      "returns": "同抓取技能，另带 attempt 序号"
+    },
+    "home": {
+      "description": "从任意姿态安全归位到观测/待机位（避障、防自碰撞）",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "timeout_steps": {
+            "type": "integer",
+            "default": 220
+          }
+        },
+        "required": []
+      },
+      "preconditions": [
+        "夹爪未持物（持物时先 place）"
+      ],
+      "success_criteria": "关节角到达 home 位姿（最大误差<0.08rad）",
+      "timeout_steps": 220,
+      "returns": "status/joint_err_rad/collision_steps/steps"
+    },
+    "hold": {
+      "description": "第三只手：夹住递来的物体（如电路板）后进入柔顺示教，人手动掰到合适角度，锁定保持不动供焊接/操作；夹持力全程保持、抗操作扰动、可再次掰动微调重新锁定；也是遥操作示教数据采集基础",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "teach",
+              "lock",
+              "release"
+            ],
+            "default": "teach"
+          },
+          "stiffness": {
+            "type": "number",
+            "default": 0.6,
+            "description": "保持刚度增益 0.1-1.0"
+          }
+        },
+        "required": []
+      },
+      "preconditions": [
+        "夹爪未持物或持物均可（示教拖动）"
+      ],
+      "success_criteria": "锁定后姿态漂移<0.02rad、工件不滑移、焊接扰动后恢复",
+      "timeout_steps": 600,
+      "returns": "status/q_hold/drift_rad/max_deviation_rad/recovery_err_rad/teach_trajectory_len"
+    },
+    "self_check": {
+      "description": "开机自检表演：逐关节全行程扫描+波浪联动+夹爪节奏开合+腕部相机自检，输出每关节健康报告",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "show": {
+            "type": "boolean",
+            "default": true,
+            "description": "炫技编排（波浪联动/快速定位）"
+          }
+        },
+        "required": []
+      },
+      "preconditions": [
+        "夹爪未持物",
+        "周围无障碍（自检幅度内）"
+      ],
+      "success_criteria": "全部关节 pass/warn，无 fail",
+      "timeout_steps": 900,
+      "returns": "status/report{joint:pass/warn/fail}/camera/steps"
+    }
+  }
+}

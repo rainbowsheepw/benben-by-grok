@@ -1,0 +1,122 @@
+{
+  "camera": "wrist_camera_v3",
+  "definition": {
+    "cam_local_gripperframe": [
+      -0.1,
+      -0.05,
+      0.0
+    ],
+    "rigid_tilt_deg": 28.0,
+    "f_local": [
+      0.882947592858927,
+      0.4694715627858908,
+      0.0
+    ],
+    "basis": "columns [f,r,d], r=-R[:,2] proj, d=f x r, det=+1 right-handed, no mirror",
+    "cube_area_k_v3": 3.33
+  },
+  "rigidity": {
+    "n_random_configs": 200,
+    "v2_det": -0.9999999999999963,
+    "v3_det": 1.0,
+    "v2_f_local_std": [
+      2.9930060203331606e-14,
+      0.3564427477847169,
+      0.30145816909333617
+    ],
+    "v3_f_local_std": [
+      4.532239889376609e-16,
+      1.725709470544147e-15,
+      5.550786031017562e-17
+    ],
+    "v3_f_local_mean": [
+      0.8829475928589262,
+      0.46947156278588886,
+      6.507333335750977e-18
+    ]
+  },
+  "localization_obs_pose": {
+    "v2": {
+      "cube_visible": "60/60",
+      "cube_xy_err_mean_cm": 0.6310678120097553,
+      "cube_xy_err_median_cm": 0.45537153024820376,
+      "target_err_mean_cm": 0.7288370370334366,
+      "target_n": 60,
+      "obstacles_detected": "162/180"
+    },
+    "v3": {
+      "cube_visible": "60/60",
+      "cube_xy_err_mean_cm": 0.672794961232709,
+      "cube_xy_err_median_cm": 0.4768349468392059,
+      "target_err_mean_cm": 0.7605300858537828,
+      "target_n": 60,
+      "obstacles_detected": "164/180"
+    }
+  },
+  "v06_policy_on_v3": {
+    "standard_simple_seed999": {
+      "lift_rate": 1.0,
+      "place_rate": 0.64,
+      "collision_rate": 0.04,
+      "mean_collision_steps": 1.28,
+      "mean_place_err_m": 0.0623502132647951,
+      "mean_search_err_m": 0.022579101822280668,
+      "mean_hover_err_m": 0.06471934721022082
+    },
+    "dr_perturbed_simple_seed999": {
+      "lift_rate": 0.92,
+      "place_rate": 0.5,
+      "collision_rate": 0.0,
+      "mean_collision_steps": 0.0,
+      "mean_place_err_m": 0.09343136298739634,
+      "mean_search_err_m": 0.021840007550063645,
+      "mean_hover_err_m": 0.07079312798177695
+    }
+  },
+  "dagger1_v3": {
+    "standard_simple_seed999": {
+      "lift_rate": 0.98,
+      "place_rate": 0.66,
+      "collision_rate": 0.04,
+      "mean_collision_steps": 0.24,
+      "mean_place_err_m": 0.05221942352554837,
+      "mean_search_err_m": 0.026889594625086263,
+      "mean_hover_err_m": 0.045346515543018676
+    },
+    "dr_perturbed_simple_seed999": {
+      "lift_rate": 0.92,
+      "place_rate": 0.52,
+      "collision_rate": 0.02,
+      "mean_collision_steps": 0.02,
+      "mean_place_err_m": 0.10019303432546532,
+      "mean_search_err_m": 0.02283347521582506,
+      "mean_hover_err_m": 0.0500624091795359
+    },
+    "score": 1.18,
+    "dataset_size": 198695
+  },
+  "dagger2_v3": {
+    "standard_simple_seed999": {
+      "lift_rate": 0.98,
+      "place_rate": 0.72,
+      "collision_rate": 0.04,
+      "mean_collision_steps": 8.86,
+      "mean_place_err_m": 0.06500876673895249,
+      "mean_search_err_m": 0.02320421152614961,
+      "mean_hover_err_m": 0.03644092221484738
+    },
+    "dr_perturbed_simple_seed999": {
+      "lift_rate": 0.98,
+      "place_rate": 0.6,
+      "collision_rate": 0.02,
+      "mean_collision_steps": 3.52,
+      "mean_place_err_m": 0.06500979946942445,
+      "mean_search_err_m": 0.02227830730212136,
+      "mean_hover_err_m": 0.034826876424063895
+    },
+    "score": 1.3199999999999998,
+    "dataset_size": 237367,
+    "note": "运行时重启中断后从已保存数据集恢复训练"
+  },
+  "best": "dagger2_v3 -> bc_policy_v0.6.1.pkl"
+}

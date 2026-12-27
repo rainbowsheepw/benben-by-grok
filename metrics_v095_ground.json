@@ -1,0 +1,217 @@
+{
+ "skill": "grasp_ground_v095",
+ "status": "partial: zero-residual v0.95 fully evaluated on benchmark + held-out. Residual RL trained only 3 short iterations; its saved policy was evaluated on std only (rl_std) before the run was stopped at the time limit. realistic / held-out RL not evaluated.",
+ "controller_change": "closed_loop_v095_ground.py: descent termination now measured against the final grasp goal instead of the staged intermediate waypoint (pre-fix copy: closed_loop_v095_ground_pre_fix.py)",
+ "dev_pickup_before_fix": {
+  "zero_dev_std": {
+   "n": 50,
+   "holding_rate": 0.94,
+   "success_rate": 0.9,
+   "reward_mean": 2.7184971100083266,
+   "err_cm_mean": 3.776117289323759,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "zero_dev_realistic": {
+   "n": 50,
+   "holding_rate": 0.66,
+   "success_rate": 0.54,
+   "reward_mean": 1.6263505433832017,
+   "err_cm_mean": 11.876656566175944,
+   "collision_steps_mean": 19.3,
+   "zero_collision_rate": 0.86
+  }
+ },
+ "dev_after_fix": {
+  "zero_dev_std": {
+   "n": 50,
+   "holding_rate": 0.98,
+   "success_rate": 0.92,
+   "reward_mean": 2.8325983504392105,
+   "err_cm_mean": 2.9098399162288073,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "zero_dev_realistic": {
+   "n": 50,
+   "holding_rate": 0.8,
+   "success_rate": 0.7,
+   "reward_mean": 2.129104463106944,
+   "err_cm_mean": 7.71799398843617,
+   "collision_steps_mean": 18.32,
+   "zero_collision_rate": 0.86
+  }
+ },
+ "v095_zero_final": {
+  "zero_std": {
+   "n": 50,
+   "holding_rate": 0.9,
+   "success_rate": 0.84,
+   "reward_mean": 2.5633421244304175,
+   "err_cm_mean": 4.758902334604159,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "zero_realistic": {
+   "n": 40,
+   "holding_rate": 0.725,
+   "success_rate": 0.675,
+   "reward_mean": 1.9331930463255245,
+   "err_cm_mean": 9.757178578038188,
+   "collision_steps_mean": 19.35,
+   "zero_collision_rate": 0.875
+  },
+  "zero_heldout_std": {
+   "n": 50,
+   "holding_rate": 0.96,
+   "success_rate": 0.92,
+   "reward_mean": 2.789991606956387,
+   "err_cm_mean": 3.0552718128591367,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "zero_heldout_realistic": {
+   "n": 50,
+   "holding_rate": 0.78,
+   "success_rate": 0.72,
+   "reward_mean": 2.1127405515656648,
+   "err_cm_mean": 8.178930356020237,
+   "collision_steps_mean": 13.14,
+   "zero_collision_rate": 0.9
+  }
+ },
+ "policy": null,
+ "v09_baseline": {
+  "zero_cl_std": {
+   "n": 50,
+   "holding_rate": 0.86,
+   "success_rate": 0.82,
+   "reward_mean": 2.4470042522135924,
+   "err_cm_mean": 5.992407451973096,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "rl_cl_std": {
+   "n": 50,
+   "holding_rate": 0.98,
+   "success_rate": 0.9,
+   "reward_mean": 2.8119118900391613,
+   "err_cm_mean": 2.88528659765035,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "zero_cl_realistic": {
+   "n": 40,
+   "holding_rate": 0.75,
+   "success_rate": 0.725,
+   "reward_mean": 2.0206628668433853,
+   "err_cm_mean": 9.52366021971395,
+   "collision_steps_mean": 20.375,
+   "zero_collision_rate": 0.85
+  },
+  "rl_cl_realistic": {
+   "n": 40,
+   "holding_rate": 0.675,
+   "success_rate": 0.625,
+   "reward_mean": 1.7351510524437104,
+   "err_cm_mean": 10.833545589564899,
+   "collision_steps_mean": 25.475,
+   "zero_collision_rate": 0.825
+  },
+  "zero_cl_heldout_std": {
+   "n": 50,
+   "holding_rate": 0.92,
+   "success_rate": 0.82,
+   "reward_mean": 2.58350690450305,
+   "err_cm_mean": 4.755759434903462,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "rl_cl_heldout_std": {
+   "n": 50,
+   "holding_rate": 0.92,
+   "success_rate": 0.86,
+   "reward_mean": 2.62780574655375,
+   "err_cm_mean": 4.503494532198215,
+   "collision_steps_mean": 0.0,
+   "zero_collision_rate": 1.0
+  },
+  "zero_cl_heldout_realistic": {
+   "n": 50,
+   "holding_rate": 0.66,
+   "success_rate": 0.62,
+   "reward_mean": 1.725713442303954,
+   "err_cm_mean": 10.541531204218893,
+   "collision_steps_mean": 20.04,
+   "zero_collision_rate": 0.88
+  },
+  "rl_cl_heldout_realistic": {
+   "n": 50,
+   "holding_rate": 0.64,
+   "success_rate": 0.58,
+   "reward_mean": 1.6453178501951458,
+   "err_cm_mean": 11.099303785711733,
+   "collision_steps_mean": 13.02,
+   "zero_collision_rate": 0.9
+  }
+ },
+ "v08_baseline": {
+  "zero_std": {
+   "n": 50,
+   "holding_rate": 0.6,
+   "success_rate": 0.46,
+   "reward_mean": 1.4557172312233542,
+   "err_cm_mean": 12.734019253991114,
+   "collision_steps_mean": 0.26
+  },
+  "residual_std": {
+   "n": 50,
+   "holding_rate": 0.64,
+   "success_rate": 0.5,
+   "reward_mean": 1.6031681232819275,
+   "err_cm_mean": 11.084801485233392,
+   "collision_steps_mean": 0.0
+  },
+  "zero_realistic": {
+   "n": 40,
+   "holding_rate": 0.375,
+   "success_rate": 0.225,
+   "reward_mean": 0.6258923389603265,
+   "err_cm_mean": 20.167511599268803,
+   "collision_steps_mean": 16.75
+  },
+  "residual_realistic": {
+   "n": 40,
+   "holding_rate": 0.4,
+   "success_rate": 0.3,
+   "reward_mean": 0.7544426966208319,
+   "err_cm_mean": 20.23881607536253,
+   "collision_steps_mean": 14.725
+  }
+ },
+ "v095_rl_partial": {
+  "rl_std": {
+   "n": 50,
+   "success_rate": 0.86,
+   "holding_rate": 0.92,
+   "err_cm_mean": 4.5,
+   "collision_steps_mean": 0.0,
+   "fails": [
+    3,
+    10,
+    23,
+    24,
+    34,
+    39,
+    43
+   ],
+   "source": "eval_v095_ground_final_rl.log (partial run)"
+  }
+ },
+ "policy_v095_ground": "policy_v095_ground.npz (best-by-validation from train_v095_ground.py, 3 iters x batch 16; val it02 rew 2.655 succ 0.875 vs zero-res val rew 2.447 succ 0.812 on 16 val specs)",
+ "targets": {
+  "std": "95%+",
+  "realistic": "85%+"
+ },
+ "targets_met": false
+}

@@ -1,0 +1,56 @@
+{
+  "version": "v0.5",
+  "task": "wrist_vision_obstacle_grasp_carry",
+  "expert_demo_kept": 127,
+  "dataset_size": 43185,
+  "eval_n": 50,
+  "eval_seed": 999,
+  "bc": {
+    "lift_rate": 0.9,
+    "place_rate": 0.22,
+    "collision_rate": 0.24,
+    "mean_collision_steps": 13.36,
+    "mean_place_err_m": 0.1429025875859946,
+    "mean_search_err_m": 0.0710755423777398,
+    "mean_hover_err_m": 0.15783134218895803
+  },
+  "dagger1": {
+    "lift_rate": 0.92,
+    "place_rate": 0.26,
+    "collision_rate": 0.36,
+    "mean_collision_steps": 33.28,
+    "mean_place_err_m": 0.14513349659497682,
+    "mean_search_err_m": 0.02508910883685268,
+    "mean_hover_err_m": 0.08829910957316978
+  },
+  "dataset_size_after_dagger": 85412,
+  "best_round": 2,
+  "dagger2": {
+    "lift_rate": 0.92,
+    "place_rate": 0.54,
+    "collision_rate": 0.38,
+    "mean_collision_steps": 21.24,
+    "mean_place_err_m": 0.08450023614380132,
+    "mean_search_err_m": 0.023066626762210024,
+    "mean_hover_err_m": 0.07395824698812412
+  },
+  "ablation_no_safety": {
+    "lift_rate": 0.92,
+    "place_rate": 0.42,
+    "collision_rate": 0.32,
+    "mean_collision_steps": 31.34,
+    "mean_place_err_m": 0.10594547987536139,
+    "mean_search_err_m": 0.023066626762210024,
+    "mean_hover_err_m": 0.06761832604809176
+  },
+  "generalization_seed2027": {
+    "lift_rate": 0.9,
+    "place_rate": 0.46,
+    "collision_rate": 0.26,
+    "mean_collision_steps": 23.0,
+    "mean_place_err_m": 0.12083138279830537,
+    "mean_search_err_m": 0.0223745262692628,
+    "mean_hover_err_m": 0.060041528494278074
+  },
+  "resume_minutes": 57.8386727253596
+}

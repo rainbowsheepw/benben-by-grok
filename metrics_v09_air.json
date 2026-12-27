@@ -1,0 +1,246 @@
+{
+  "version": "v0.9_air",
+  "date": "2026-12-27",
+  "policy_path": "policy_v09_air.npz",
+  "constraints": {
+    "seat_depth_cm": 1.4,
+    "stereo_baseline_cm": 3,
+    "mount_locked": true,
+    "zero_oracle_leak": true,
+    "max_workers": 2
+  },
+  "v08_reference": {
+    "zero_std_n50": {
+      "holding_rate": 0.5,
+      "success_rate": 0.5,
+      "hand_contact_rate": 0.48,
+      "pen_mm_mean": 21.07
+    },
+    "zero_dr_n50": {
+      "holding_rate": 0.4,
+      "success_rate": 0.4,
+      "hand_contact_rate": 0.5,
+      "pen_mm_mean": 19.98
+    },
+    "v08_rl_std_n50": {
+      "holding_rate": 0.48,
+      "success_rate": 0.48,
+      "hand_contact_rate": 0.52,
+      "pen_mm_mean": 20.28
+    },
+    "v08_rl_dr_n50": {
+      "holding_rate": 0.44,
+      "success_rate": 0.44,
+      "hand_contact_rate": 0.56,
+      "pen_mm_mean": 21.33
+    }
+  },
+  "eval_seed8000": {
+    "cl_zero_std": {
+      "n": 50,
+      "holding_rate": 0.94,
+      "success_rate": 0.94,
+      "reward_mean": 2.6389836367341775,
+      "hand_contact_rate": 0.6,
+      "pen_mm_mean": 12.941549190344256,
+      "seat_depth_cm_held": 1.5742566661550983,
+      "err_cm_mean": 3.385814889545304,
+      "retries_mean": 0.0,
+      "delta_abs_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "cl_rl_std": {
+      "n": 50,
+      "holding_rate": 0.92,
+      "success_rate": 0.92,
+      "reward_mean": 2.5571983309977164,
+      "hand_contact_rate": 0.58,
+      "pen_mm_mean": 14.590762345691758,
+      "seat_depth_cm_held": 1.5104262807023907,
+      "err_cm_mean": 3.8886687527107004,
+      "retries_mean": 0.06,
+      "delta_abs_mean": [
+        0.0024282435205830602,
+        0.0007745079009858659,
+        0.023718893226658763,
+        0.00198018219356293,
+        0.002797723003372657
+      ]
+    },
+    "cl_zero_dr": {
+      "n": 50,
+      "holding_rate": 0.86,
+      "success_rate": 0.86,
+      "reward_mean": 2.359135187915003,
+      "hand_contact_rate": 0.54,
+      "pen_mm_mean": 15.248190726283255,
+      "seat_depth_cm_held": 1.2432300092244888,
+      "err_cm_mean": 3.921210126202137,
+      "retries_mean": 0.08,
+      "delta_abs_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "cl_rl_dr": {
+      "n": 50,
+      "holding_rate": 0.84,
+      "success_rate": 0.84,
+      "reward_mean": 2.2556440192696083,
+      "hand_contact_rate": 0.6,
+      "pen_mm_mean": 16.92080798529184,
+      "seat_depth_cm_held": 1.163650289322059,
+      "err_cm_mean": 4.418151174884492,
+      "retries_mean": 0.1,
+      "delta_abs_mean": [
+        0.002512860634547171,
+        0.0007778801614742805,
+        0.02139980223600848,
+        0.002366067188210038,
+        0.002846932374786058
+      ]
+    }
+  },
+  "eval_heldout_seed9000": {
+    "cl_zero_std": {
+      "n": 50,
+      "holding_rate": 0.88,
+      "success_rate": 0.88,
+      "reward_mean": 2.4263801331806087,
+      "hand_contact_rate": 0.64,
+      "pen_mm_mean": 13.884076713973544,
+      "seat_depth_cm_held": 1.6101725147590356,
+      "err_cm_mean": 3.8287799266635325,
+      "retries_mean": 0.06,
+      "delta_abs_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "cl_rl_std": {
+      "n": 50,
+      "holding_rate": 0.94,
+      "success_rate": 0.94,
+      "reward_mean": 2.5962872742335366,
+      "hand_contact_rate": 0.7,
+      "pen_mm_mean": 15.949777510273124,
+      "seat_depth_cm_held": 1.5410405909196188,
+      "err_cm_mean": 3.229628676982044,
+      "retries_mean": 0.06,
+      "delta_abs_mean": [
+        0.002412295416344572,
+        0.0007988101505437607,
+        0.02165949878189875,
+        0.002206813536858308,
+        0.0028303595468739924
+      ]
+    },
+    "cl_zero_dr": {
+      "n": 50,
+      "holding_rate": 0.9,
+      "success_rate": 0.9,
+      "reward_mean": 2.469065183601401,
+      "hand_contact_rate": 0.68,
+      "pen_mm_mean": 16.281662704373648,
+      "seat_depth_cm_held": 1.6572370135433787,
+      "err_cm_mean": 4.060972662693837,
+      "retries_mean": 0.06,
+      "delta_abs_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "cl_rl_dr": {
+      "n": 50,
+      "holding_rate": 0.8,
+      "success_rate": 0.8,
+      "reward_mean": 2.121296287344341,
+      "hand_contact_rate": 0.66,
+      "pen_mm_mean": 17.747917415227693,
+      "seat_depth_cm_held": 1.3960001911535973,
+      "err_cm_mean": 4.43820662008176,
+      "retries_mean": 0.0,
+      "delta_abs_mean": [
+        0.0025067248093489196,
+        0.000971921082111572,
+        0.021051966916718654,
+        0.00247904245773669,
+        0.0029269423694208295
+      ]
+    }
+  },
+  "training_summary": {
+    "algo": "Closed-Loop GRPO (CRN paired) + KL-PPO + Critic",
+    "total_episodes": 512,
+    "total_transitions": 4957,
+    "wall_s": 810.6,
+    "iters_count": 16
+  },
+  "controller_change": {
+    "change": "AIR_PITCH_CL_BIAS = -0.05 rad added to _air_pitch_cl (advance/close closed-loop pitch only)",
+    "reason": "pitch sweep /tmp/sweep_v09_air_pitch + full sweep /tmp/sweep_v09_air_full: p-05 was the only constant offset improving both std and DR",
+    "sweep_seed8000_n50": {
+      "zero": {
+        "std": 0.86,
+        "dr": 0.82
+      },
+      "z+0.010": {
+        "std": 0.94,
+        "dr": 0.74
+      },
+      "pitch-0.10": {
+        "std": 1.0,
+        "dr": 0.8
+      },
+      "z+0.006_pitch-0.06": {
+        "std": 0.92,
+        "dr": 0.84
+      },
+      "pitch-0.03": {
+        "std": 0.92,
+        "dr": 0.76
+      },
+      "pitch-0.05": {
+        "std": 0.94,
+        "dr": 0.86
+      },
+      "pitch-0.07": {
+        "std": 0.96,
+        "dr": 0.84
+      },
+      "pitch+0.04": {
+        "std": 0.92,
+        "dr": 0.74
+      }
+    },
+    "v09_zero_before_bias": {
+      "std": 0.86,
+      "dr": 0.82
+    }
+  },
+  "checkpoint_note": {
+    "policy_v09_air.npz": "final checkpoint after 16 GRPO iters (512 episodes), trained on the pitch-biased controller",
+    "best_train_checkpoint_partial_eval": {
+      "source": "policy_v09_air_best_train.npz (iter 10, best training-batch reward)",
+      "seed8000_std": 0.9,
+      "seed8000_dr": 0.72,
+      "heldout9000_std": 0.9,
+      "heldout9000_dr": "not finished; eval stopped because it was already worse than the final checkpoint",
+      "decision": "kept final checkpoint as policy_v09_air.npz"
+    }
+  }
+}

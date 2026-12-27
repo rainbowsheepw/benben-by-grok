@@ -1,0 +1,35 @@
+{
+ "log": [
+  {
+   "iter": 0,
+   "val_full": 0.7291666666666666,
+   "val_reward": 0.2809912504661553
+  },
+  {
+   "iter": 1,
+   "train_full": 0.6666666666666666,
+   "val_full": 0.7291666666666666,
+   "val_reward": 0.28086436046732194,
+   "mean_abs_u": 0.20377148400449122
+  },
+  {
+   "iter": 2,
+   "train_full": 0.7916666666666666,
+   "val_full": 0.7291666666666666,
+   "val_reward": 0.28118981327540576,
+   "mean_abs_u": 0.18807358319859654
+  },
+  {
+   "iter": 3,
+   "train_full": 0.8333333333333334,
+   "val_full": 0.7291666666666666,
+   "val_reward": 0.28047204784870866,
+   "mean_abs_u": 0.18700483244266405
+  }
+ ],
+ "best_iter": 2,
+ "best_val_full": 0.7291666666666666,
+ "best_val_reward": 0.28118981327540576,
+ "status": "stopped_after_iter_3_of_6_for_time_budget",
+ "note": "Checkpoints written after every update. Best is iter 2 by (val_full, val_reward)."
+}

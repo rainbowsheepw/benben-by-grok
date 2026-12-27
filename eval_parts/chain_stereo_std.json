@@ -1,0 +1,7 @@
+{
+  "n": 50,
+  "lift_rate": 0.94,
+  "place_rate": 0.94,
+  "collision_rate": 0.0,
+  "mean_place_err_cm": 3.426312456081884
+}

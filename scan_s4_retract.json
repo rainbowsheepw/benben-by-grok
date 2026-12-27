@@ -1,0 +1,26 @@
+{
+  "seat_action_retract_std": {
+    "n": 50,
+    "success_rate": 0.52,
+    "held_rate": 0.52,
+    "hand_contact_rate": 0.64,
+    "hand_min_cm_mean": 5.544554734918956,
+    "pen_mm_mean": 17.61955743123461,
+    "pen_mm_max": 32.12774244257856,
+    "seat_depth_cm_held": 1.6506716584139438,
+    "seat_before_cm_held": 2.3733690766282556,
+    "err_cm_held": 2.4383158505653806
+  },
+  "seat_action_retract_dr": {
+    "n": 50,
+    "success_rate": 0.26,
+    "held_rate": 0.26,
+    "hand_contact_rate": 0.74,
+    "hand_min_cm_mean": 6.052526114319302,
+    "pen_mm_mean": 19.052335978375137,
+    "pen_mm_max": 34.124614627687045,
+    "seat_depth_cm_held": 1.7374121894215444,
+    "seat_before_cm_held": 2.1858609877896753,
+    "err_cm_held": 3.1366071735334717
+  }
+}

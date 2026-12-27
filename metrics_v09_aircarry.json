@@ -1,0 +1,799 @@
+{
+  "task": "v0.9 closed-loop + residual RL for carry_air_ground / carry_air_air",
+  "protocol": {
+    "benchmark_seed": 8000,
+    "benchmark_n": 50,
+    "heldout_seed": 18000,
+    "heldout_n": 30,
+    "scene": "scene_v073.xml",
+    "success": "ground: xy err<6cm and cube z<0.05; air: 3D err<6cm and still holding; both pitch err<=15deg",
+    "eval_script": "eval_v09_aircarry.py",
+    "air_pickup_policy": "not loaded (default grasp_air, no policy_v09_air residual)",
+    "ground_recovery": "enabled"
+  },
+  "baseline_v075": {
+    "carry_air_ground_standard": {
+      "n": 50,
+      "grasp_held_rate": 0.46,
+      "success_rate_e2e": 0.38,
+      "carry_success_given_holding": 0.8260869565217391,
+      "pos_ok_given_holding": 0.8260869565217391,
+      "mean_err_cm_given_holding": 4.4507899951776855,
+      "mean_pitch_err_deg_given_holding": 4.170700289562095,
+      "slip_rate_given_holding": 0.08695652173913043,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 476.2608695652174
+    },
+    "carry_air_ground_dr": {
+      "n": 50,
+      "grasp_held_rate": 0.34,
+      "success_rate_e2e": 0.2,
+      "carry_success_given_holding": 0.5882352941176471,
+      "pos_ok_given_holding": 0.5882352941176471,
+      "mean_err_cm_given_holding": 5.517372407710348,
+      "mean_pitch_err_deg_given_holding": 5.9166121891135175,
+      "slip_rate_given_holding": 0.4117647058823529,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 333.7647058823529
+    },
+    "carry_air_air_standard": {
+      "n": 50,
+      "grasp_held_rate": 0.4,
+      "success_rate_e2e": 0.32,
+      "carry_success_given_holding": 0.8,
+      "pos_ok_given_holding": 0.8,
+      "mean_err_cm_given_holding": 7.169870041613015,
+      "mean_pitch_err_deg_given_holding": 13.17252861108226,
+      "slip_rate_given_holding": 0.15,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 203.4
+    },
+    "carry_air_air_dr": {
+      "n": 50,
+      "grasp_held_rate": 0.3,
+      "success_rate_e2e": 0.24,
+      "carry_success_given_holding": 0.8,
+      "pos_ok_given_holding": 0.8,
+      "mean_err_cm_given_holding": 5.384476738351301,
+      "mean_pitch_err_deg_given_holding": 4.871049915069749,
+      "slip_rate_given_holding": 0.13333333333333333,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 241.06666666666666
+    }
+  },
+  "v09_zero_residual": {
+    "carry_air_ground_standard": {
+      "n": 50,
+      "n_holding": 49,
+      "grasp_held_rate": 0.98,
+      "recovery_rate": 0.12,
+      "success_rate_e2e": 0.88,
+      "carry_success_given_holding": 0.8979591836734694,
+      "pos_ok_given_holding": 0.9183673469387755,
+      "mean_err_cm_given_holding": 3.381987438545908,
+      "mean_pitch_err_deg_given_holding": 4.5247937989649385,
+      "slip_rate_given_holding": 0.061224489795918366,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 750.7551020408164,
+      "held_failures": [
+        {
+          "ep": 22,
+          "recovered": false,
+          "err_cm": 30.416650218213082,
+          "pitch_err_deg": 16.58205816639292,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 61
+        },
+        {
+          "ep": 30,
+          "recovered": false,
+          "err_cm": 36.95375552024709,
+          "pitch_err_deg": 16.285238088519662,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 67
+        },
+        {
+          "ep": 32,
+          "recovered": false,
+          "err_cm": 6.45401920928947,
+          "pitch_err_deg": 67.49035157123134,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 894
+        },
+        {
+          "ep": 38,
+          "recovered": false,
+          "err_cm": 6.400340132255124,
+          "pitch_err_deg": 25.469519751757616,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 190
+        },
+        {
+          "ep": 40,
+          "recovered": false,
+          "err_cm": 2.894902431070407,
+          "pitch_err_deg": 37.332951435064444,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 894
+        }
+      ],
+      "not_holding_episodes": 1
+    },
+    "carry_air_ground_dr": {
+      "n": 50,
+      "n_holding": 46,
+      "grasp_held_rate": 0.92,
+      "recovery_rate": 0.12,
+      "success_rate_e2e": 0.74,
+      "carry_success_given_holding": 0.8043478260869565,
+      "pos_ok_given_holding": 0.8478260869565217,
+      "mean_err_cm_given_holding": 4.688404305632534,
+      "mean_pitch_err_deg_given_holding": 5.575193838962416,
+      "slip_rate_given_holding": 0.15217391304347827,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 703.2826086956521,
+      "held_failures": [
+        {
+          "ep": 3,
+          "recovered": false,
+          "err_cm": 15.831966194088551,
+          "pitch_err_deg": 35.448827391926955,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 126
+        },
+        {
+          "ep": 12,
+          "recovered": false,
+          "err_cm": 6.182483277677275,
+          "pitch_err_deg": 5.63606957107509,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 697
+        },
+        {
+          "ep": 14,
+          "recovered": false,
+          "err_cm": 25.12031691976575,
+          "pitch_err_deg": 9.94126629976072,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 110
+        },
+        {
+          "ep": 30,
+          "recovered": true,
+          "err_cm": 29.81453569306476,
+          "pitch_err_deg": 5.635534019497449,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 63
+        },
+        {
+          "ep": 31,
+          "recovered": false,
+          "err_cm": 12.383983961968264,
+          "pitch_err_deg": 4.554381852290852,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 206
+        },
+        {
+          "ep": 32,
+          "recovered": false,
+          "err_cm": 4.130544360498409,
+          "pitch_err_deg": 62.32587792032738,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 849
+        },
+        {
+          "ep": 38,
+          "recovered": false,
+          "err_cm": 19.49300602959455,
+          "pitch_err_deg": 43.82913270657751,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 149
+        },
+        {
+          "ep": 40,
+          "recovered": false,
+          "err_cm": 3.311634363635321,
+          "pitch_err_deg": 36.53715534995034,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 894
+        },
+        {
+          "ep": 45,
+          "recovered": false,
+          "err_cm": 15.642419660656007,
+          "pitch_err_deg": 5.936339486218124,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 43
+        }
+      ],
+      "not_holding_episodes": 4
+    },
+    "carry_air_ground_heldout_standard": {
+      "n": 30,
+      "n_holding": 30,
+      "grasp_held_rate": 1.0,
+      "recovery_rate": 0.13333333333333333,
+      "success_rate_e2e": 0.9666666666666667,
+      "carry_success_given_holding": 0.9666666666666667,
+      "pos_ok_given_holding": 1.0,
+      "mean_err_cm_given_holding": 2.016307059675484,
+      "mean_pitch_err_deg_given_holding": 4.188853692787285,
+      "slip_rate_given_holding": 0.0,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 806.3333333333334,
+      "held_failures": [
+        {
+          "ep": 14,
+          "recovered": true,
+          "err_cm": 3.4413581370584456,
+          "pitch_err_deg": 85.83751448433864,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 894
+        }
+      ],
+      "not_holding_episodes": 0
+    },
+    "carry_air_ground_heldout_dr": {
+      "n": 30,
+      "n_holding": 27,
+      "grasp_held_rate": 0.9,
+      "recovery_rate": 0.16666666666666666,
+      "success_rate_e2e": 0.7666666666666667,
+      "carry_success_given_holding": 0.8518518518518519,
+      "pos_ok_given_holding": 0.8888888888888888,
+      "mean_err_cm_given_holding": 3.0512041083154227,
+      "mean_pitch_err_deg_given_holding": 5.674341923855873,
+      "slip_rate_given_holding": 0.1111111111111111,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 785.1851851851852,
+      "held_failures": [
+        {
+          "ep": 6,
+          "recovered": true,
+          "err_cm": 9.570334272103493,
+          "pitch_err_deg": 0.4402178793602367,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 610
+        },
+        {
+          "ep": 9,
+          "recovered": false,
+          "err_cm": 8.620729040494954,
+          "pitch_err_deg": 2.0274505947132084,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 657
+        },
+        {
+          "ep": 13,
+          "recovered": false,
+          "err_cm": 6.152952353221319,
+          "pitch_err_deg": 1.2036803331028096,
+          "slipped": false,
+          "reason": null,
+          "steps": 874
+        },
+        {
+          "ep": 14,
+          "recovered": true,
+          "err_cm": 5.09794581995455,
+          "pitch_err_deg": 86.51004170180096,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 893
+        }
+      ],
+      "not_holding_episodes": 3
+    },
+    "carry_air_air_standard": {
+      "n": 50,
+      "n_holding": 48,
+      "grasp_held_rate": 0.96,
+      "recovery_rate": 0.08,
+      "success_rate_e2e": 0.76,
+      "carry_success_given_holding": 0.7916666666666666,
+      "pos_ok_given_holding": 0.7916666666666666,
+      "mean_err_cm_given_holding": 4.33992520359373,
+      "mean_pitch_err_deg_given_holding": 2.365565744885578,
+      "slip_rate_given_holding": 0.0625,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 511.9375,
+      "held_failures": [
+        {
+          "ep": 3,
+          "recovered": false,
+          "err_cm": 11.884182577059734,
+          "pitch_err_deg": 5.230402119085454,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 8,
+          "recovered": false,
+          "err_cm": 27.170697754137972,
+          "pitch_err_deg": 12.731767654202741,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 110
+        },
+        {
+          "ep": 13,
+          "recovered": false,
+          "err_cm": 10.430170923888351,
+          "pitch_err_deg": 3.1048858976116094,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 15,
+          "recovered": false,
+          "err_cm": 16.0214299049927,
+          "pitch_err_deg": 4.273564376846494,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 23,
+          "recovered": false,
+          "err_cm": 9.336680644015265,
+          "pitch_err_deg": 6.692397160000873,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 28,
+          "recovered": false,
+          "err_cm": 21.102504873299605,
+          "pitch_err_deg": 5.404896479320364,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 22
+        },
+        {
+          "ep": 34,
+          "recovered": false,
+          "err_cm": 10.650272316409492,
+          "pitch_err_deg": 2.4242389302253002,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 36,
+          "recovered": false,
+          "err_cm": 9.92649382507451,
+          "pitch_err_deg": 3.864865044461581,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 530
+        },
+        {
+          "ep": 43,
+          "recovered": false,
+          "err_cm": 7.772055531480286,
+          "pitch_err_deg": 8.115443838807664,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 45,
+          "recovered": false,
+          "err_cm": 10.426459136915055,
+          "pitch_err_deg": 4.174521825588215,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 113
+        }
+      ],
+      "not_holding_episodes": 2
+    },
+    "carry_air_air_dr": {
+      "n": 50,
+      "n_holding": 49,
+      "grasp_held_rate": 0.98,
+      "recovery_rate": 0.18,
+      "success_rate_e2e": 0.68,
+      "carry_success_given_holding": 0.6938775510204082,
+      "pos_ok_given_holding": 0.6938775510204082,
+      "mean_err_cm_given_holding": 7.772516272134196,
+      "mean_pitch_err_deg_given_holding": 4.935972583439186,
+      "slip_rate_given_holding": 0.1836734693877551,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 463.0816326530612,
+      "held_failures": [
+        {
+          "ep": 2,
+          "recovered": true,
+          "err_cm": 28.71795498271672,
+          "pitch_err_deg": 25.276917731380216,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 257
+        },
+        {
+          "ep": 3,
+          "recovered": false,
+          "err_cm": 10.94990831284492,
+          "pitch_err_deg": 5.288939601230055,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 8,
+          "recovered": false,
+          "err_cm": 32.68198535363447,
+          "pitch_err_deg": 4.943195237768919,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 42
+        },
+        {
+          "ep": 9,
+          "recovered": true,
+          "err_cm": 20.489661470365256,
+          "pitch_err_deg": 25.04846259992709,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 243
+        },
+        {
+          "ep": 11,
+          "recovered": false,
+          "err_cm": 38.87013643329927,
+          "pitch_err_deg": 29.70289322174161,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 80
+        },
+        {
+          "ep": 13,
+          "recovered": true,
+          "err_cm": 11.42071736501737,
+          "pitch_err_deg": 3.245828937324575,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 15,
+          "recovered": false,
+          "err_cm": 28.19664475047925,
+          "pitch_err_deg": 13.868604790234343,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 441
+        },
+        {
+          "ep": 23,
+          "recovered": false,
+          "err_cm": 9.865677182608506,
+          "pitch_err_deg": 6.694222332283914,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 25,
+          "recovered": false,
+          "err_cm": 7.668883907492265,
+          "pitch_err_deg": 0.7477844939012499,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 211
+        },
+        {
+          "ep": 30,
+          "recovered": false,
+          "err_cm": 17.012504732076607,
+          "pitch_err_deg": 3.8093083443492333,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 48
+        },
+        {
+          "ep": 33,
+          "recovered": false,
+          "err_cm": 21.824748738767443,
+          "pitch_err_deg": 9.17767549520616,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 39
+        },
+        {
+          "ep": 34,
+          "recovered": false,
+          "err_cm": 11.3304737757522,
+          "pitch_err_deg": 0.8416314294167222,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 36,
+          "recovered": false,
+          "err_cm": 9.871837723960862,
+          "pitch_err_deg": 2.695494126171184,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 43,
+          "recovered": false,
+          "err_cm": 9.064418717198661,
+          "pitch_err_deg": 8.166198659510187,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 44,
+          "recovered": false,
+          "err_cm": 34.96970459749563,
+          "pitch_err_deg": 29.245520591069287,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 51
+        }
+      ],
+      "not_holding_episodes": 1
+    },
+    "carry_air_air_heldout_standard": {
+      "n": 30,
+      "n_holding": 29,
+      "grasp_held_rate": 0.9666666666666667,
+      "recovery_rate": 0.06666666666666667,
+      "success_rate_e2e": 0.7666666666666667,
+      "carry_success_given_holding": 0.7931034482758621,
+      "pos_ok_given_holding": 0.7931034482758621,
+      "mean_err_cm_given_holding": 5.337887510424029,
+      "mean_pitch_err_deg_given_holding": 4.912799725531565,
+      "slip_rate_given_holding": 0.10344827586206896,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 485.55172413793105,
+      "held_failures": [
+        {
+          "ep": 0,
+          "recovered": false,
+          "err_cm": 9.315801295214218,
+          "pitch_err_deg": 3.737354175719503,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 2,
+          "recovered": false,
+          "err_cm": 43.330838476689635,
+          "pitch_err_deg": 22.62248267283715,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 15
+        },
+        {
+          "ep": 16,
+          "recovered": true,
+          "err_cm": 9.644202043477582,
+          "pitch_err_deg": 6.729596755555711,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 19,
+          "recovered": false,
+          "err_cm": 9.08561170708751,
+          "pitch_err_deg": 6.592395302704503,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 520
+        },
+        {
+          "ep": 21,
+          "recovered": false,
+          "err_cm": 16.398606941822468,
+          "pitch_err_deg": 13.449542537883389,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 27
+        },
+        {
+          "ep": 26,
+          "recovered": false,
+          "err_cm": 11.634866262046407,
+          "pitch_err_deg": 26.895586323001154,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 127
+        }
+      ],
+      "not_holding_episodes": 1
+    },
+    "carry_air_air_heldout_dr": {
+      "n": 30,
+      "n_holding": 26,
+      "grasp_held_rate": 0.8666666666666667,
+      "recovery_rate": 0.2,
+      "success_rate_e2e": 0.6666666666666666,
+      "carry_success_given_holding": 0.7692307692307693,
+      "pos_ok_given_holding": 0.7692307692307693,
+      "mean_err_cm_given_holding": 6.713879380138452,
+      "mean_pitch_err_deg_given_holding": 4.063729282244143,
+      "slip_rate_given_holding": 0.15384615384615385,
+      "collision_rate_given_holding": 0.0,
+      "mean_steps_given_holding": 499.6923076923077,
+      "held_failures": [
+        {
+          "ep": 0,
+          "recovered": false,
+          "err_cm": 9.593890505791073,
+          "pitch_err_deg": 2.750008051084066,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 517
+        },
+        {
+          "ep": 16,
+          "recovered": true,
+          "err_cm": 10.430021936785677,
+          "pitch_err_deg": 3.5449507246840852,
+          "slipped": false,
+          "reason": "end_miss",
+          "steps": 519
+        },
+        {
+          "ep": 19,
+          "recovered": false,
+          "err_cm": 38.376329016388034,
+          "pitch_err_deg": 0.2088208369363116,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 26
+        },
+        {
+          "ep": 25,
+          "recovered": false,
+          "err_cm": 20.979729988787838,
+          "pitch_err_deg": 34.66280286240717,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 47
+        },
+        {
+          "ep": 26,
+          "recovered": false,
+          "err_cm": 19.50045138932768,
+          "pitch_err_deg": 8.486101255418166,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 586
+        },
+        {
+          "ep": 28,
+          "recovered": true,
+          "err_cm": 23.417480770210485,
+          "pitch_err_deg": 1.040965606492108,
+          "slipped": true,
+          "reason": "slip",
+          "steps": 517
+        }
+      ],
+      "not_holding_episodes": 4
+    }
+  },
+  "v09_rl": {
+    "status": "training completed and saved policy_v09_aircarry.npz (best = iter 1 by validation score). Full benchmark/held-out RL eval was NOT run before wrap-up.",
+    "checkpoint": "/workspace/benben/policy_v09_aircarry.npz",
+    "train_log": "/workspace/benben/train_log_v09_aircarry.json",
+    "iters": 5,
+    "batch": 16,
+    "max_workers": 2,
+    "wall_s": 1102.4,
+    "val_zero_residual": {
+      "n": 24,
+      "hold": 0.9166666666666666,
+      "e2e": 0.8333333333333334,
+      "cgh": 0.9090909090909091,
+      "reward": 2.331635886624198,
+      "slip": 0.045454545454545456
+    },
+    "val_by_iter": [
+      {
+        "iter": 0,
+        "val_e2e": 0.7916666666666666,
+        "val_cgh": 0.8636363636363636,
+        "score": 1.4763915785514852,
+        "mu_abs_mean": 0.02535593618748505
+      },
+      {
+        "iter": 1,
+        "val_e2e": 0.875,
+        "val_cgh": 0.9545454545454546,
+        "score": 1.6391688338643027,
+        "mu_abs_mean": 0.038729843013472515
+      },
+      {
+        "iter": 2,
+        "val_e2e": 0.7916666666666666,
+        "val_cgh": 0.8636363636363636,
+        "score": 1.4865234636480393,
+        "mu_abs_mean": 0.04007350957009538
+      },
+      {
+        "iter": 3,
+        "val_e2e": 0.875,
+        "val_cgh": 0.9545454545454546,
+        "score": 1.6336108202614708,
+        "mu_abs_mean": 0.036607472470725835
+      },
+      {
+        "iter": 4,
+        "val_e2e": 0.8333333333333334,
+        "val_cgh": 0.9090909090909091,
+        "score": 1.5585500349343688,
+        "mu_abs_mean": 0.04378236973640708
+      }
+    ],
+    "best_score": 1.6391688338643027,
+    "deterministic_residual_on_random_obs": {
+      "mean_abs": [
+        0.000206,
+        0.000352,
+        0.000333,
+        0.1085,
+        9.8e-05
+      ],
+      "max_abs": [
+        0.000604,
+        0.001134,
+        0.000949,
+        0.305,
+        0.000399
+      ],
+      "units": "m, m, m, deg, m",
+      "note": "sub-millimetre / <0.31 deg, so the RL policy is effectively the zero-residual controller; validation gain (e2e 83.3% -> 87.5% on 24 mixed episodes) is one episode and not verified on the benchmark"
+    },
+    "benchmark_heldout_eval": "not run"
+  },
+  "summary_e2e": {
+    "v075_baseline": {
+      "carry_air_ground_standard": 0.38,
+      "carry_air_ground_dr": 0.2,
+      "carry_air_air_standard": 0.32,
+      "carry_air_air_dr": 0.24
+    },
+    "v09_zero_residual": {
+      "carry_air_ground_standard": 0.88,
+      "carry_air_ground_dr": 0.74,
+      "carry_air_ground_heldout_standard": 0.9666666666666667,
+      "carry_air_ground_heldout_dr": 0.7666666666666667,
+      "carry_air_air_standard": 0.76,
+      "carry_air_air_dr": 0.68,
+      "carry_air_air_heldout_standard": 0.7666666666666667,
+      "carry_air_air_heldout_dr": 0.6666666666666666
+    },
+    "v09_rl": "not evaluated on benchmark/held-out"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "version": "v0.9_ground",
+  "date": "2026-12-27",
+  "skill": "ground",
+  "method": "Full closed-loop online visual-servoing & proprioceptive control + multi-stage Actor-Critic PPO with GAE (gamma=0.98, lam=0.95)",
+  "anti_hacking": [
+    "Zero oracle ground-truth leaks during execution (only live qpos/FK, nominal camera table-plane ray projection, online vision obs_map, gripper q5 contact/slip feedback).",
+    "end_err_true_m strictly measured against original end_pose['pos']; residual cannot alter evaluation target.",
+    "Exact v0.8 benchmark specs (std n=50 seed=31000, realistic n=40 seed=21000) + disjoint held-out seeds (81000, 91000)."
+  ],
+  "v08_baseline": {
+    "zero_std": {
+      "n": 50,
+      "holding_rate": 0.6,
+      "success_rate": 0.46,
+      "reward_mean": 1.4557172312233542,
+      "err_cm_mean": 12.734019253991114,
+      "collision_steps_mean": 0.26
+    },
+    "residual_std": {
+      "n": 50,
+      "holding_rate": 0.64,
+      "success_rate": 0.5,
+      "reward_mean": 1.6031681232819275,
+      "err_cm_mean": 11.084801485233392,
+      "collision_steps_mean": 0.0
+    },
+    "zero_realistic": {
+      "n": 40,
+      "holding_rate": 0.375,
+      "success_rate": 0.225,
+      "reward_mean": 0.6258923389603265,
+      "err_cm_mean": 20.167511599268803,
+      "collision_steps_mean": 16.75
+    },
+    "residual_realistic": {
+      "n": 40,
+      "holding_rate": 0.4,
+      "success_rate": 0.3,
+      "reward_mean": 0.7544426966208319,
+      "err_cm_mean": 20.23881607536253,
+      "collision_steps_mean": 14.725
+    }
+  },
+  "v09_eval": {
+    "zero_cl_std": {
+      "n": 50,
+      "holding_rate": 0.86,
+      "success_rate": 0.82,
+      "reward_mean": 2.4470042522135924,
+      "err_cm_mean": 5.992407451973096,
+      "collision_steps_mean": 0.0,
+      "zero_collision_rate": 1.0
+    },
+    "rl_cl_std": {
+      "n": 50,
+      "holding_rate": 0.98,
+      "success_rate": 0.9,
+      "reward_mean": 2.8119118900391613,
+      "err_cm_mean": 2.88528659765035,
+      "collision_steps_mean": 0.0,
+      "zero_collision_rate": 1.0
+    },
+    "zero_cl_realistic": {
+      "n": 40,
+      "holding_rate": 0.75,
+      "success_rate": 0.725,
+      "reward_mean": 2.0206628668433853,
+      "err_cm_mean": 9.52366021971395,
+      "collision_steps_mean": 20.375,
+      "zero_collision_rate": 0.85
+    },
+    "rl_cl_realistic": {
+      "n": 40,
+      "holding_rate": 0.675,
+      "success_rate": 0.625,
+      "reward_mean": 1.7351510524437104,
+      "err_cm_mean": 10.833545589564899,
+      "collision_steps_mean": 25.475,
+      "zero_collision_rate": 0.825
+    },
+    "zero_cl_heldout_std": {
+      "n": 50,
+      "holding_rate": 0.92,
+      "success_rate": 0.82,
+      "reward_mean": 2.58350690450305,
+      "err_cm_mean": 4.755759434903462,
+      "collision_steps_mean": 0.0,
+      "zero_collision_rate": 1.0
+    },
+    "rl_cl_heldout_std": {
+      "n": 50,
+      "holding_rate": 0.92,
+      "success_rate": 0.86,
+      "reward_mean": 2.62780574655375,
+      "err_cm_mean": 4.503494532198215,
+      "collision_steps_mean": 0.0,
+      "zero_collision_rate": 1.0
+    },
+    "zero_cl_heldout_realistic": {
+      "n": 50,
+      "holding_rate": 0.66,
+      "success_rate": 0.62,
+      "reward_mean": 1.725713442303954,
+      "err_cm_mean": 10.541531204218893,
+      "collision_steps_mean": 20.04,
+      "zero_collision_rate": 0.88
+    },
+    "rl_cl_heldout_realistic": {
+      "n": 50,
+      "holding_rate": 0.64,
+      "success_rate": 0.58,
+      "reward_mean": 1.6453178501951458,
+      "err_cm_mean": 11.099303785711733,
+      "collision_steps_mean": 13.02,
+      "zero_collision_rate": 0.9
+    }
+  },
+  "eval_wall_s": 919.9,
+  "files": [
+    "closed_loop_v09_ground.py",
+    "train_v09_ground.py",
+    "eval_v09_ground.py",
+    "policy_v09_ground.npz",
+    "train_log_v09_ground.json",
+    "metrics_v09_ground.json"
+  ]
+}

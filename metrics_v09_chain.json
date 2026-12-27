@@ -1,0 +1,241 @@
+{
+  "version": "v0.9 chain closed-loop RL",
+  "protocol": {
+    "std": "layout seed=999 n=50, episode rng 5000+ep, dr=None",
+    "dr": "layout seed=999 n=50, dr_rng seed=6000, episode rng 6000+ep",
+    "heldout_std": "layout seed=2027 n=30, episode rng 15000+ep, dr=None",
+    "heldout_dr": "layout seed=2027 n=30, dr_rng seed=16000, episode rng 16000+ep",
+    "success": "placed if final xy error < 6cm and cube z < 5cm; lift from controller lifted flag",
+    "max_workers": 2
+  },
+  "before_v08": {
+    "source": "metrics_v0.8.json eval.chain_residual",
+    "std": {
+      "n": 50,
+      "lift_rate": 0.98,
+      "place_rate": 0.94,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 3.4543330206700187
+    },
+    "dr": {
+      "n": 50,
+      "lift_rate": 0.98,
+      "place_rate": 0.84,
+      "collision_rate": 0.02,
+      "mean_place_err_cm": 4.60310932332326
+    },
+    "heldout_std": null,
+    "heldout_dr": null,
+    "heldout_note": "v0.8 did not record held-out chain seeds. skill_models_v0.7.3_selected.pkl and residual_policy_v08_ground.npz are absent from the checkout (npz/pkl gitignored and not present on disk), so the v0.8 held-out baseline could not be rerun."
+  },
+  "after_v09_closed_loop_zero_residual": {
+    "std": {
+      "n": 50,
+      "lift_rate": 1.0,
+      "place_rate": 0.92,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 2.9373508319101758,
+      "median_place_err_cm": 2.1846118200222193,
+      "placed_only_mean_err_cm": 2.324873310111983,
+      "mean_attempts": 1.32
+    },
+    "dr": {
+      "n": 50,
+      "lift_rate": 0.88,
+      "place_rate": 0.78,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 7.5232019433130315,
+      "median_place_err_cm": 3.1439017492008174,
+      "placed_only_mean_err_cm": 2.7507925000295455,
+      "mean_attempts": 1.72
+    },
+    "heldout_std": {
+      "n": 30,
+      "lift_rate": 1.0,
+      "place_rate": 1.0,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 2.47550740241337,
+      "median_place_err_cm": 2.2939190145997634,
+      "placed_only_mean_err_cm": 2.47550740241337,
+      "mean_attempts": 1.2
+    },
+    "heldout_dr": {
+      "n": 30,
+      "lift_rate": 0.9666666666666667,
+      "place_rate": 0.8666666666666667,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 5.430191171471873,
+      "median_place_err_cm": 2.850150311098044,
+      "placed_only_mean_err_cm": 2.9213631081776246,
+      "mean_attempts": 1.6666666666666667
+    }
+  },
+  "after_v09_closed_loop_rl": {
+    "policy": "policy_v09_chain.npz",
+    "checkpoint": "best validation checkpoint (iter 8, val score 89.1376); later iters were not saved",
+    "std": {
+      "n": 50,
+      "lift_rate": 1.0,
+      "place_rate": 1.0,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 2.2483004315036244,
+      "median_place_err_cm": 1.871328370128345,
+      "placed_only_mean_err_cm": 2.2483004315036244,
+      "mean_attempts": 1.06
+    },
+    "dr": {
+      "n": 50,
+      "lift_rate": 1.0,
+      "place_rate": 0.86,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 3.5123203989900156,
+      "median_place_err_cm": 2.4931675130036037,
+      "placed_only_mean_err_cm": 2.296770042321937,
+      "mean_attempts": 1.54
+    },
+    "heldout_std": {
+      "n": 30,
+      "lift_rate": 1.0,
+      "place_rate": 0.9666666666666667,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 2.4557925793427517,
+      "median_place_err_cm": 1.9064735685515815,
+      "placed_only_mean_err_cm": 2.27368037912179,
+      "mean_attempts": 1.1333333333333333
+    },
+    "heldout_dr": {
+      "n": 30,
+      "lift_rate": 0.9666666666666667,
+      "place_rate": 0.7666666666666667,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 6.0792913150903996,
+      "median_place_err_cm": 2.75142889017539,
+      "placed_only_mean_err_cm": 2.4892142396246344,
+      "mean_attempts": 1.6666666666666667
+    }
+  },
+  "training": {
+    "command": "train_v09_chain.py --iters 10 --batch 16 --val-n 16",
+    "total_wall_s": 1617.8,
+    "best_val_score": 89.13761482247051,
+    "val0": {
+      "lift": 0.8125,
+      "place": 0.75,
+      "col": 0.0,
+      "err_cm": 10.596384607976837,
+      "score": 59.46084617606949
+    },
+    "history_val": [
+      {
+        "iter": 1,
+        "val_dr": null,
+        "train_lift": 1.0,
+        "train_place": 1.0,
+        "train_col": 0.0,
+        "train_err_cm": 3.348210508622315
+      },
+      {
+        "iter": 2,
+        "val_dr": {
+          "lift": 0.8125,
+          "place": 0.75,
+          "col": 0.0,
+          "err_cm": 8.26974656219787,
+          "score": 66.44076031340639
+        },
+        "train_lift": 0.9375,
+        "train_place": 0.8125,
+        "train_col": 0.0,
+        "train_err_cm": 5.60663874010713
+      },
+      {
+        "iter": 3,
+        "val_dr": null,
+        "train_lift": 1.0,
+        "train_place": 0.9375,
+        "train_col": 0.0,
+        "train_err_cm": 3.4300249035185852
+      },
+      {
+        "iter": 4,
+        "val_dr": {
+          "lift": 0.875,
+          "place": 0.75,
+          "col": 0.0,
+          "err_cm": 7.425811097439971,
+          "score": 70.22256670768009
+        },
+        "train_lift": 1.0,
+        "train_place": 0.875,
+        "train_col": 0.0625,
+        "train_err_cm": 3.6291356384035276
+      },
+      {
+        "iter": 5,
+        "val_dr": null,
+        "train_lift": 0.9375,
+        "train_place": 0.875,
+        "train_col": 0.0,
+        "train_err_cm": 5.050989490914476
+      },
+      {
+        "iter": 6,
+        "val_dr": {
+          "lift": 0.9375,
+          "place": 0.8125,
+          "col": 0.0,
+          "err_cm": 4.7979925235072844,
+          "score": 85.60602242947814
+        },
+        "train_lift": 0.9375,
+        "train_place": 0.875,
+        "train_col": 0.0,
+        "train_err_cm": 4.523401572407747
+      },
+      {
+        "iter": 7,
+        "val_dr": null,
+        "train_lift": 1.0,
+        "train_place": 0.9375,
+        "train_col": 0.0,
+        "train_err_cm": 4.125900031245057
+      },
+      {
+        "iter": 8,
+        "val_dr": {
+          "lift": 0.9375,
+          "place": 0.875,
+          "col": 0.0,
+          "err_cm": 5.704128392509831,
+          "score": 89.13761482247051
+        },
+        "train_lift": 1.0,
+        "train_place": 1.0,
+        "train_col": 0.0,
+        "train_err_cm": 2.3612023031841525
+      },
+      {
+        "iter": 9,
+        "val_dr": null,
+        "train_lift": 0.875,
+        "train_place": 0.75,
+        "train_col": 0.0,
+        "train_err_cm": 6.592939822860527
+      },
+      {
+        "iter": 10,
+        "val_dr": {
+          "lift": 0.875,
+          "place": 0.8125,
+          "col": 0.0,
+          "err_cm": 7.468397499984423,
+          "score": 76.34480750004673
+        },
+        "train_lift": 0.9375,
+        "train_place": 0.875,
+        "train_col": 0.0,
+        "train_err_cm": 5.821187856914687
+      }
+    ]
+  }
+}

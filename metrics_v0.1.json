@@ -1,0 +1,9 @@
+{
+  "version": "v0.1",
+  "task": "reach_and_close_gripper",
+  "dataset_size": 5516,
+  "train_mse_std": 0.005489301147794363,
+  "eval_success_rate": 1.0,
+  "eval_mean_err_m": 0.003015981837449117,
+  "eval_median_err_m": 0.003004228573361872
+}

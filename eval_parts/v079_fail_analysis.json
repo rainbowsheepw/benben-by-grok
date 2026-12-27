@@ -1,0 +1,200 @@
+{
+  "mono_std": {
+    "n": 50,
+    "held_rate": 0.52,
+    "categories": {
+      "held": 26,
+      "slip_after_release": 6,
+      "xy_eccentric": 1,
+      "squeeze_fly": 8,
+      "z_high_empty": 6,
+      "z_low": 2,
+      "other_empty": 1
+    },
+    "fail_rate_by_cat": {
+      "slip_after_release": 0.12,
+      "xy_eccentric": 0.02,
+      "squeeze_fly": 0.16,
+      "z_high_empty": 0.12,
+      "z_low": 0.04,
+      "other_empty": 0.02
+    },
+    "adv_dz_cm_held": {
+      "mean": -0.999947545994176,
+      "median": -0.9450403013464934,
+      "n": 26
+    },
+    "adv_dz_cm_fail": {
+      "mean": 1.3830854707354518,
+      "median": -0.14247908605094228,
+      "n": 24
+    },
+    "adv_xy_err_cm_held": {
+      "mean": 0.7996797764291639,
+      "median": 0.7688920962860739,
+      "n": 26
+    },
+    "adv_xy_err_cm_fail": {
+      "mean": 7.586276262191293,
+      "median": 1.0255472451483685,
+      "n": 24
+    },
+    "close_disp_cm_fail": {
+      "mean": 0.5430756390762833,
+      "median": 0.19026537631528706,
+      "n": 24
+    },
+    "pen_mm_fail": {
+      "mean": 13.160724493145183,
+      "median": 13.046430976821844,
+      "n": 24
+    },
+    "hand_contact_rate": 0.64,
+    "retries_mean": 0.4
+  },
+  "mono_dr": {
+    "n": 50,
+    "held_rate": 0.28,
+    "categories": {
+      "squeeze_fly": 17,
+      "held": 14,
+      "slip_after_release": 10,
+      "z_low": 6,
+      "z_high_empty": 2,
+      "xy_eccentric": 1
+    },
+    "fail_rate_by_cat": {
+      "squeeze_fly": 0.34,
+      "slip_after_release": 0.2,
+      "z_low": 0.12,
+      "z_high_empty": 0.04,
+      "xy_eccentric": 0.02
+    },
+    "adv_dz_cm_held": {
+      "mean": -1.1241378288832191,
+      "median": -0.5952945195679266,
+      "n": 14
+    },
+    "adv_dz_cm_fail": {
+      "mean": -3.3098445490140507,
+      "median": -0.5711747659308014,
+      "n": 34
+    },
+    "adv_xy_err_cm_held": {
+      "mean": 1.0604794933939445,
+      "median": 1.092696757526265,
+      "n": 14
+    },
+    "adv_xy_err_cm_fail": {
+      "mean": 6.7419156231228285,
+      "median": 1.6597518122608177,
+      "n": 34
+    },
+    "close_disp_cm_fail": {
+      "mean": 0.5622832474695042,
+      "median": 0.459362226392199,
+      "n": 36
+    },
+    "pen_mm_fail": {
+      "mean": 18.02104943135256,
+      "median": 23.269283520724848,
+      "n": 36
+    },
+    "hand_contact_rate": 0.74,
+    "retries_mean": 0.62
+  },
+  "stereo_std": {
+    "n": 50,
+    "held_rate": 0.46,
+    "categories": {
+      "slip_after_release": 12,
+      "held": 23,
+      "squeeze_fly": 6,
+      "z_low": 9
+    },
+    "fail_rate_by_cat": {
+      "slip_after_release": 0.24,
+      "squeeze_fly": 0.12,
+      "z_low": 0.18
+    },
+    "adv_dz_cm_held": {
+      "mean": -0.4605780847820582,
+      "median": -0.555524202275634,
+      "n": 23
+    },
+    "adv_dz_cm_fail": {
+      "mean": -6.007250634672386,
+      "median": -0.17983848935147762,
+      "n": 27
+    },
+    "adv_xy_err_cm_held": {
+      "mean": 0.4983791602779572,
+      "median": 0.4561591226034201,
+      "n": 23
+    },
+    "adv_xy_err_cm_fail": {
+      "mean": 8.623044309176349,
+      "median": 0.8077436168680444,
+      "n": 27
+    },
+    "close_disp_cm_fail": {
+      "mean": 0.5992063253683796,
+      "median": 0.37759748820969735,
+      "n": 27
+    },
+    "pen_mm_fail": {
+      "mean": 18.68151761029225,
+      "median": 26.15734207188652,
+      "n": 27
+    },
+    "hand_contact_rate": 0.4,
+    "retries_mean": 0.58
+  },
+  "stereo_dr": {
+    "n": 50,
+    "held_rate": 0.38,
+    "categories": {
+      "z_low": 14,
+      "slip_after_release": 13,
+      "held": 19,
+      "squeeze_fly": 4
+    },
+    "fail_rate_by_cat": {
+      "z_low": 0.28,
+      "slip_after_release": 0.26,
+      "squeeze_fly": 0.08
+    },
+    "adv_dz_cm_held": {
+      "mean": -0.5982238046549909,
+      "median": -0.6371079987803313,
+      "n": 19
+    },
+    "adv_dz_cm_fail": {
+      "mean": -8.268578423960383,
+      "median": -2.1754529245099046,
+      "n": 31
+    },
+    "adv_xy_err_cm_held": {
+      "mean": 0.5743384997550952,
+      "median": 0.5209290373889389,
+      "n": 19
+    },
+    "adv_xy_err_cm_fail": {
+      "mean": 10.834862801452624,
+      "median": 1.262146657522693,
+      "n": 31
+    },
+    "close_disp_cm_fail": {
+      "mean": 0.5835817232555244,
+      "median": 0.36421046585254374,
+      "n": 31
+    },
+    "pen_mm_fail": {
+      "mean": 14.287508115815346,
+      "median": 15.608718870830828,
+      "n": 31
+    },
+    "hand_contact_rate": 0.52,
+    "retries_mean": 0.8
+  }
+}

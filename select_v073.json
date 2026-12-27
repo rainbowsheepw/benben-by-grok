@@ -1,0 +1,110 @@
+{
+  "chain_std_v071models_v073runtime": {
+    "n": 50,
+    "lift_rate": 0.96,
+    "place_rate": 0.64,
+    "collision_rate": 0.02,
+    "mean_place_err_cm": 8.665834063186406,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 0.98
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.12
+      },
+      "carry_avoid": {
+        "calls": 46,
+        "success_rate": 0.9565217391304348
+      },
+      "place_ground": {
+        "calls": 44,
+        "success_rate": 0.6590909090909091
+      },
+      "retry": {
+        "calls": 13,
+        "success_rate": 0.23076923076923078
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "chain_dr_v071models_v073runtime": {
+    "n": 50,
+    "lift_rate": 0.96,
+    "place_rate": 0.5,
+    "collision_rate": 0.02,
+    "mean_place_err_cm": 9.376398080849945,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success_rate": 0.98
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success_rate": 0.14
+      },
+      "carry_avoid": {
+        "calls": 48,
+        "success_rate": 0.8125
+      },
+      "place_ground": {
+        "calls": 39,
+        "success_rate": 0.5897435897435898
+      },
+      "retry": {
+        "calls": 29,
+        "success_rate": 0.10344827586206896
+      },
+      "home": {
+        "calls": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "grasp_ground_v071": {
+    "n": 50,
+    "success_rate": 0.34,
+    "held_rate": 0.66,
+    "mean_end_err_cm": 13.576929046284373,
+    "collision_rate": 0.0
+  },
+  "grasp_air_v071": {
+    "n": 50,
+    "success_rate": 0.5,
+    "held_rate": 0.5,
+    "mean_end_err_cm": 18.866842893359618,
+    "collision_rate": 0.0
+  },
+  "realistic_v071": {
+    "n": 40,
+    "scenario": "clutter+size28-44mm+yaw+edge+DR",
+    "success_rate": 0.1,
+    "held_rate": 0.375,
+    "collision_rate": 0.15
+  },
+  "grasp_ground_v073": {
+    "n": 50,
+    "success_rate": 0.38,
+    "held_rate": 0.58,
+    "mean_end_err_cm": 15.308921148113761,
+    "collision_rate": 0.0
+  },
+  "grasp_air_v073": {
+    "n": 50,
+    "success_rate": 0.4,
+    "held_rate": 0.4,
+    "mean_end_err_cm": 19.570443342141534,
+    "collision_rate": 0.0
+  },
+  "realistic_v073": {
+    "n": 40,
+    "scenario": "clutter+size28-44mm+yaw+edge+DR",
+    "success_rate": 0.4,
+    "held_rate": 0.5,
+    "collision_rate": 0.175
+  }
+}

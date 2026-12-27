@@ -1,0 +1,674 @@
+{
+  "version": "v0.7.1",
+  "task": "cerebellum_skill_chain_fix",
+  "scene": "scene_v05_fixed.xml",
+  "camera": "wrist_camera_v3",
+  "runtime": "skills_v071.CerebellumV071 (v0.7 skills_v07 unchanged, v0.7 model still loadable)",
+  "model": "skill_models_v0.7.1.pkl",
+  "diagnosis": {
+    "protocol": "seed999 first20 standard chain, v0.7 runtime/model",
+    "summary": {
+      "n": 20,
+      "lift_rate": 0.9,
+      "place_rate": 0.7,
+      "skills": {
+        "search_observe": {
+          "calls": 20,
+          "success": 10,
+          "reasons": {
+            "None": 20
+          }
+        },
+        "grasp_ground": {
+          "calls": 20,
+          "success": 7,
+          "reasons": {
+            "end_miss": 12,
+            "None": 7,
+            "empty_grasp": 1
+          }
+        },
+        "carry_avoid": {
+          "calls": 15,
+          "success": 0,
+          "reasons": {
+            "slip": 15
+          }
+        },
+        "place_ground": {
+          "calls": 0,
+          "success": 0,
+          "reasons": {}
+        },
+        "retry": {
+          "calls": 23,
+          "success": 8,
+          "reasons": {
+            "None": 8,
+            "empty_grasp": 6,
+            "end_miss": 9
+          }
+        },
+        "home": {
+          "calls": 20,
+          "success": 20,
+          "reasons": {
+            "None": 20
+          }
+        }
+      },
+      "carry_segments": {
+        "n": 15,
+        "holding_true": 0,
+        "near_true": 15,
+        "both_true": 0,
+        "min_dist_lt_10cm": 15,
+        "end_dist_cm_median": 3.752119233537312,
+        "min_dist_cm_median": 2.6322247015939686,
+        "cube_true_dist_cm_median": 2.7192670649252713,
+        "target_est_err_cm_median": 1.5842894566928378,
+        "q5_end_median": -0.17452946315901455,
+        "steps_median": 89.0
+      },
+      "search_err_cm": [
+        0.7,
+        1.3,
+        0.7,
+        2.9,
+        2.1,
+        4.0,
+        2.0,
+        25.3,
+        4.6,
+        22.0,
+        3.0,
+        5.2,
+        2.9,
+        6.8,
+        4.4,
+        4.7,
+        7.4,
+        4.7,
+        2.3,
+        22.0
+      ],
+      "search_visible": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "root_cause": "carry real slip from grip squeeze creep during fixed 165-step carry + move_end extra hold time; near criterion met 15/15, target_est err median 1.6cm; cube dropped step 16-119 (median ~76) near target; place_ground open transition est-dist<2.5cm rarely triggered, gripper pushed cube on table 60-121 steps; grasp end_miss retry dropped held cube",
+    "files": [
+      "diag_chain_v071.py/.json/.log",
+      "diag_trace_v071.py/.json/.log",
+      "diag_place_v071.py/.json/.log"
+    ]
+  },
+  "fixes": [
+    "carry_avoid early exit on arrival (tip-target_est<5.5cm, holding, t>=20); success criteria unchanged",
+    "slip detection: q5 snap<-0.10 empty-jaw signal; vision low-cube criterion only when cube_est is not None",
+    "place_ground: open when cube_est down (z<3cm) and tip low (<8cm); empty-jaw with cube_est in zone -> open/retreat; success criterion unchanged (est err<6cm)",
+    "scheduler: grasp end_miss but holding (q5 + cube_est z>8cm) proceeds to carry; in-zone fallback uses vision estimate instead of true cube_pos",
+    "grip servo hold tried and rejected (ablation place 10%)",
+    "DAgger on chain distribution (90 eps, half DR, layouts seed31000): search_observe and place_ground updated; carry_avoid DAgger rejected (20ep carry 25% vs 75%)"
+  ],
+  "ablation_20ep_standard": {
+    "early_only": {
+      "n": 20,
+      "lift_rate": 0.9,
+      "place_rate": 0.45,
+      "collision_rate": 0.05,
+      "mean_place_err_cm": 9.020256313673864,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 20,
+          "success": 10,
+          "success_rate": 0.5
+        },
+        "grasp_ground": {
+          "calls": 20,
+          "success": 7,
+          "success_rate": 0.35
+        },
+        "carry_avoid": {
+          "calls": 20,
+          "success": 14,
+          "success_rate": 0.7
+        },
+        "place_ground": {
+          "calls": 14,
+          "success": 3,
+          "success_rate": 0.21428571428571427
+        },
+        "retry": {
+          "calls": 34,
+          "success": 13,
+          "success_rate": 0.38235294117647056
+        },
+        "home": {
+          "calls": 20,
+          "success": 20,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "servo_only": {
+      "n": 20,
+      "lift_rate": 0.9,
+      "place_rate": 0.1,
+      "collision_rate": 0.05,
+      "mean_place_err_cm": 16.39163995276935,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 20,
+          "success": 10,
+          "success_rate": 0.5
+        },
+        "grasp_ground": {
+          "calls": 20,
+          "success": 5,
+          "success_rate": 0.25
+        },
+        "carry_avoid": {
+          "calls": 15,
+          "success": 6,
+          "success_rate": 0.4
+        },
+        "place_ground": {
+          "calls": 6,
+          "success": 2,
+          "success_rate": 0.3333333333333333
+        },
+        "retry": {
+          "calls": 34,
+          "success": 10,
+          "success_rate": 0.29411764705882354
+        },
+        "home": {
+          "calls": 20,
+          "success": 20,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "both": {
+      "n": 20,
+      "lift_rate": 0.9,
+      "place_rate": 0.05,
+      "collision_rate": 0.05,
+      "mean_place_err_cm": 16.9875854551152,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 20,
+          "success": 10,
+          "success_rate": 0.5
+        },
+        "grasp_ground": {
+          "calls": 20,
+          "success": 5,
+          "success_rate": 0.25
+        },
+        "carry_avoid": {
+          "calls": 13,
+          "success": 11,
+          "success_rate": 0.8461538461538461
+        },
+        "place_ground": {
+          "calls": 11,
+          "success": 1,
+          "success_rate": 0.09090909090909091
+        },
+        "retry": {
+          "calls": 28,
+          "success": 8,
+          "success_rate": 0.2857142857142857
+        },
+        "home": {
+          "calls": 20,
+          "success": 20,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "both_scheduler": {
+      "n": 20,
+      "lift_rate": 0.9,
+      "place_rate": 0.0,
+      "collision_rate": 0.05,
+      "mean_place_err_cm": 15.93817865352685,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 20,
+          "success": 10,
+          "success_rate": 0.5
+        },
+        "grasp_ground": {
+          "calls": 20,
+          "success": 5,
+          "success_rate": 0.25
+        },
+        "carry_avoid": {
+          "calls": 16,
+          "success": 13,
+          "success_rate": 0.8125
+        },
+        "place_ground": {
+          "calls": 13,
+          "success": 0,
+          "success_rate": 0.0
+        },
+        "retry": {
+          "calls": 23,
+          "success": 4,
+          "success_rate": 0.17391304347826086
+        },
+        "home": {
+          "calls": 20,
+          "success": 20,
+          "success_rate": 1.0
+        }
+      }
+    }
+  },
+  "execfix_only_20ep": {
+    "n": 20,
+    "lift_rate": 0.9,
+    "place_rate": 0.65,
+    "collision_rate": 0.05,
+    "mean_place_err_cm": 6.172554209390481,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 20,
+        "success": 10,
+        "success_rate": 0.5
+      },
+      "grasp_ground": {
+        "calls": 20,
+        "success": 7,
+        "success_rate": 0.35
+      },
+      "carry_avoid": {
+        "calls": 24,
+        "success": 18,
+        "success_rate": 0.75
+      },
+      "place_ground": {
+        "calls": 18,
+        "success": 6,
+        "success_rate": 0.3333333333333333
+      },
+      "retry": {
+        "calls": 14,
+        "success": 6,
+        "success_rate": 0.42857142857142855
+      },
+      "home": {
+        "calls": 20,
+        "success": 20,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "dagger_all_20ep": {
+    "n": 20,
+    "lift_rate": 0.95,
+    "place_rate": 0.3,
+    "collision_rate": 0.05,
+    "mean_place_err_cm": 12.799774678133494,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 20,
+        "success": 18,
+        "success_rate": 0.9
+      },
+      "grasp_ground": {
+        "calls": 20,
+        "success": 6,
+        "success_rate": 0.3
+      },
+      "carry_avoid": {
+        "calls": 36,
+        "success": 9,
+        "success_rate": 0.25
+      },
+      "place_ground": {
+        "calls": 9,
+        "success": 4,
+        "success_rate": 0.4444444444444444
+      },
+      "retry": {
+        "calls": 34,
+        "success": 9,
+        "success_rate": 0.2647058823529412
+      },
+      "home": {
+        "calls": 20,
+        "success": 20,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "search_place_dagger_20ep": {
+    "n": 20,
+    "lift_rate": 0.95,
+    "place_rate": 0.7,
+    "collision_rate": 0.05,
+    "mean_place_err_cm": 5.947964164994298,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 20,
+        "success": 18,
+        "success_rate": 0.9
+      },
+      "grasp_ground": {
+        "calls": 20,
+        "success": 6,
+        "success_rate": 0.3
+      },
+      "carry_avoid": {
+        "calls": 22,
+        "success": 18,
+        "success_rate": 0.8181818181818182
+      },
+      "place_ground": {
+        "calls": 18,
+        "success": 10,
+        "success_rate": 0.5555555555555556
+      },
+      "retry": {
+        "calls": 20,
+        "success": 6,
+        "success_rate": 0.3
+      },
+      "home": {
+        "calls": 20,
+        "success": 20,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "train": {
+    "collect": {
+      "eps": 90,
+      "lifted": 79,
+      "placed": 59
+    },
+    "dagger_samples": {
+      "search_observe": 3198,
+      "carry_avoid": 1220,
+      "place_ground": 3711
+    },
+    "carry_avoid": {
+      "base_samples": 48675,
+      "dagger_samples": 1220,
+      "train_samples": 51115,
+      "train_s": 361.4
+    },
+    "place_ground": {
+      "base_samples": 45502,
+      "dagger_samples": 3711,
+      "train_samples": 52924,
+      "train_s": 188.0
+    },
+    "search_observe": {
+      "base_samples": 5997,
+      "dagger_samples": 3198,
+      "train_samples": 12393,
+      "train_s": 55.6
+    },
+    "total_s": 1016.6
+  },
+  "chain_standard_seed999": {
+    "n": 50,
+    "lift_rate": 0.94,
+    "place_rate": 0.64,
+    "collision_rate": 0.08,
+    "mean_place_err_cm": 7.83844096907908,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success": 46,
+        "success_rate": 0.92
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success": 12,
+        "success_rate": 0.24
+      },
+      "carry_avoid": {
+        "calls": 52,
+        "success": 38,
+        "success_rate": 0.7307692307692307
+      },
+      "place_ground": {
+        "calls": 38,
+        "success": 21,
+        "success_rate": 0.5526315789473685
+      },
+      "retry": {
+        "calls": 52,
+        "success": 10,
+        "success_rate": 0.19230769230769232
+      },
+      "home": {
+        "calls": 50,
+        "success": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "chain_dr": {
+    "n": 50,
+    "lift_rate": 0.76,
+    "place_rate": 0.38,
+    "collision_rate": 0.04,
+    "mean_place_err_cm": 14.692144209879734,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 50,
+        "success": 43,
+        "success_rate": 0.86
+      },
+      "grasp_ground": {
+        "calls": 50,
+        "success": 14,
+        "success_rate": 0.28
+      },
+      "carry_avoid": {
+        "calls": 31,
+        "success": 27,
+        "success_rate": 0.8709677419354839
+      },
+      "place_ground": {
+        "calls": 27,
+        "success": 13,
+        "success_rate": 0.48148148148148145
+      },
+      "retry": {
+        "calls": 65,
+        "success": 5,
+        "success_rate": 0.07692307692307693
+      },
+      "home": {
+        "calls": 50,
+        "success": 50,
+        "success_rate": 1.0
+      }
+    }
+  },
+  "baseline_v07": {
+    "chain_standard_seed999": {
+      "n": 50,
+      "lift_rate": 0.88,
+      "place_rate": 0.58,
+      "collision_rate": 0.08,
+      "mean_place_err_cm": 9.78791397642023,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 50,
+          "success_rate": 0.48
+        },
+        "grasp_ground": {
+          "calls": 50,
+          "success_rate": 0.26
+        },
+        "carry_avoid": {
+          "calls": 32,
+          "success_rate": 0.0
+        },
+        "retry": {
+          "calls": 66,
+          "success_rate": 0.2878787878787879
+        },
+        "home": {
+          "calls": 50,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "chain_dr": {
+      "n": 50,
+      "lift_rate": 0.78,
+      "place_rate": 0.36,
+      "collision_rate": 0.06,
+      "mean_place_err_cm": 15.372350812815663,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 50,
+          "success_rate": 0.24
+        },
+        "grasp_ground": {
+          "calls": 50,
+          "success_rate": 0.32
+        },
+        "carry_avoid": {
+          "calls": 25,
+          "success_rate": 0.36
+        },
+        "place_ground": {
+          "calls": 9,
+          "success_rate": 0.3333333333333333
+        },
+        "retry": {
+          "calls": 77,
+          "success_rate": 0.11688311688311688
+        },
+        "home": {
+          "calls": 50,
+          "success_rate": 1.0
+        }
+      }
+    }
+  },
+  "baseline_v061_single_model": {
+    "standard": {
+      "lift_rate": 0.98,
+      "place_rate": 0.72,
+      "collision_rate": 0.04
+    },
+    "dr": {
+      "lift_rate": 0.98,
+      "place_rate": 0.6,
+      "collision_rate": 0.02
+    }
+  },
+  "generalization_seed2027_reference": {
+    "standard": {
+      "n": 50,
+      "lift_rate": 0.9,
+      "place_rate": 0.56,
+      "collision_rate": 0.06,
+      "mean_place_err_cm": 8.45773890718364,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 50,
+          "success": 49,
+          "success_rate": 0.98
+        },
+        "grasp_ground": {
+          "calls": 50,
+          "success": 13,
+          "success_rate": 0.26
+        },
+        "carry_avoid": {
+          "calls": 43,
+          "success": 41,
+          "success_rate": 0.9534883720930233
+        },
+        "place_ground": {
+          "calls": 41,
+          "success": 20,
+          "success_rate": 0.4878048780487805
+        },
+        "retry": {
+          "calls": 47,
+          "success": 4,
+          "success_rate": 0.0851063829787234
+        },
+        "home": {
+          "calls": 50,
+          "success": 50,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "dr": {
+      "n": 50,
+      "lift_rate": 0.7,
+      "place_rate": 0.4,
+      "collision_rate": 0.0,
+      "mean_place_err_cm": 14.917409340596127,
+      "skill_stats": {
+        "search_observe": {
+          "calls": 50,
+          "success": 44,
+          "success_rate": 0.88
+        },
+        "grasp_ground": {
+          "calls": 50,
+          "success": 12,
+          "success_rate": 0.24
+        },
+        "carry_avoid": {
+          "calls": 33,
+          "success": 28,
+          "success_rate": 0.8484848484848485
+        },
+        "place_ground": {
+          "calls": 28,
+          "success": 15,
+          "success_rate": 0.5357142857142857
+        },
+        "retry": {
+          "calls": 63,
+          "success": 3,
+          "success_rate": 0.047619047619047616
+        },
+        "home": {
+          "calls": 50,
+          "success": 50,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "note": "reference only, not same-protocol comparison"
+  }
+}

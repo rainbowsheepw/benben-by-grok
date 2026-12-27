@@ -1,0 +1,13 @@
+{
+  "version": "v0.2",
+  "task": "grasp_and_carry",
+  "expert_demo_kept": 101,
+  "dataset_size": 28236,
+  "train_mse_std": 0.03213293809990569,
+  "eval_n": 50,
+  "eval_lift_rate": 0.66,
+  "eval_place_rate": 0.28,
+  "eval_mean_place_err_m": 0.14742292011237285,
+  "dagger_rounds": 2,
+  "dataset_size_after_dagger": 102532
+}

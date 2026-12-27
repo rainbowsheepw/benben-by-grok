@@ -1,0 +1,42 @@
+{
+  "model": "skill_models_v0.7.pkl",
+  "standard_seed999": {
+    "n": 20,
+    "lift_rate": 0.9,
+    "place_rate": 0.65,
+    "collision_rate": 0.05,
+    "mean_place_err_cm": 6.172554209390481,
+    "skill_stats": {
+      "search_observe": {
+        "calls": 20,
+        "success": 10,
+        "success_rate": 0.5
+      },
+      "grasp_ground": {
+        "calls": 20,
+        "success": 7,
+        "success_rate": 0.35
+      },
+      "carry_avoid": {
+        "calls": 24,
+        "success": 18,
+        "success_rate": 0.75
+      },
+      "place_ground": {
+        "calls": 18,
+        "success": 6,
+        "success_rate": 0.3333333333333333
+      },
+      "retry": {
+        "calls": 14,
+        "success": 6,
+        "success_rate": 0.42857142857142855
+      },
+      "home": {
+        "calls": 20,
+        "success": 20,
+        "success_rate": 1.0
+      }
+    }
+  }
+}

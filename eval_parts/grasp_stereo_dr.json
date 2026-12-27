@@ -1,0 +1,10 @@
+{
+  "n": 50,
+  "success_rate": 0.28,
+  "held_rate": 0.28,
+  "hand_contact_rate": 0.66,
+  "seat_depth_cm_held": 2.069335655270532,
+  "err_cm_held": 3.2257889874599144,
+  "stereo_ok_mean": 36.64,
+  "stereo_fail_mean": 308.48
+}

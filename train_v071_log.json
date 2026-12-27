@@ -1,0 +1,31 @@
+{
+  "collect": {
+    "eps": 90,
+    "lifted": 79,
+    "placed": 59
+  },
+  "dagger_samples": {
+    "search_observe": 3198,
+    "carry_avoid": 1220,
+    "place_ground": 3711
+  },
+  "carry_avoid": {
+    "base_samples": 48675,
+    "dagger_samples": 1220,
+    "train_samples": 51115,
+    "train_s": 361.4
+  },
+  "place_ground": {
+    "base_samples": 45502,
+    "dagger_samples": 3711,
+    "train_samples": 52924,
+    "train_s": 188.0
+  },
+  "search_observe": {
+    "base_samples": 5997,
+    "dagger_samples": 3198,
+    "train_samples": 12393,
+    "train_s": 55.6
+  },
+  "total_s": 1016.6
+}

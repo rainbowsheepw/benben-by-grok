@@ -1,0 +1,74 @@
+{
+  "depth_0.5cm": {
+    "n": 30,
+    "success_rate": 0.26666666666666666,
+    "held_rate": 0.26666666666666666,
+    "hand_contact_rate": 0.5333333333333333,
+    "hand_min_cm_mean": 4.7836506633414935,
+    "pen_mm_mean": 21.83393827892845,
+    "pen_mm_max": 32.6398594855538,
+    "seat_depth_cm_held": 1.4095652410316186,
+    "seat_before_cm_held": 1.9362150237903073,
+    "err_cm_held": 2.7658559977337926
+  },
+  "depth_1.0cm": {
+    "n": 30,
+    "success_rate": 0.5,
+    "held_rate": 0.5,
+    "hand_contact_rate": 0.6,
+    "hand_min_cm_mean": 4.542779105080819,
+    "pen_mm_mean": 21.594585572193047,
+    "pen_mm_max": 31.766598325247205,
+    "seat_depth_cm_held": 1.572383423096602,
+    "seat_before_cm_held": 1.8852688994872173,
+    "err_cm_held": 2.2547484698080194
+  },
+  "depth_1.4cm": {
+    "n": 30,
+    "success_rate": 0.5666666666666667,
+    "held_rate": 0.5666666666666667,
+    "hand_contact_rate": 0.7666666666666667,
+    "hand_min_cm_mean": 4.274779457140772,
+    "pen_mm_mean": 21.669618473235303,
+    "pen_mm_max": 33.3099954943456,
+    "seat_depth_cm_held": 1.8720948893403317,
+    "seat_before_cm_held": 2.184982647951776,
+    "err_cm_held": 2.3340467399916034
+  },
+  "depth_2.0cm": {
+    "n": 30,
+    "success_rate": 0.4666666666666667,
+    "held_rate": 0.4666666666666667,
+    "hand_contact_rate": 0.9,
+    "hand_min_cm_mean": 4.020676269767929,
+    "pen_mm_mean": 23.11263844036553,
+    "pen_mm_max": 32.79878972142933,
+    "seat_depth_cm_held": 1.9520556426039621,
+    "seat_before_cm_held": 2.636382501508869,
+    "err_cm_held": 2.618061723701544
+  },
+  "depth_2.5cm": {
+    "n": 30,
+    "success_rate": 0.4666666666666667,
+    "held_rate": 0.4666666666666667,
+    "hand_contact_rate": 0.8666666666666667,
+    "hand_min_cm_mean": 3.9006583112861275,
+    "pen_mm_mean": 22.762900707374534,
+    "pen_mm_max": 35.18465400118893,
+    "seat_depth_cm_held": 2.3315852607519676,
+    "seat_before_cm_held": 2.8458335728662703,
+    "err_cm_held": 2.5267158420291707
+  },
+  "depth_3.0cm": {
+    "n": 30,
+    "success_rate": 0.36666666666666664,
+    "held_rate": 0.36666666666666664,
+    "hand_contact_rate": 0.9333333333333333,
+    "hand_min_cm_mean": 3.125283354357128,
+    "pen_mm_mean": 23.905970118552908,
+    "pen_mm_max": 35.095353752575875,
+    "seat_depth_cm_held": 2.2514733388212194,
+    "seat_before_cm_held": 3.1953403673720233,
+    "err_cm_held": 2.637840729813544
+  }
+}
