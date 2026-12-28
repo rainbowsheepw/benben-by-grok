@@ -1,0 +1,1113 @@
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.3280.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8910.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3440.
+
+[val iter 0 zero residual] full=83.3% grasp=93.8% rew=-2.016 errors=0 by_size={'(100, 70, 1.6)': 0.875, '(80, 60, 1.6)': 0.625, '(50, 50, 1.6)': 0.875, '(100, 70, 0.8)': 0.875, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 1.0} t=96s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6340.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0720.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6360.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0270.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6430.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7690.
+
+[it 01/40] train full= 75.0% grasp= 95.8% rew=-4.935 kl=0.0380 ep_done=4 early_stop=1 std=0.300 |mu|=0.008 mean|u|=0.239 steps=1476 err=0 t=92s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4800.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0720.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.8200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4690.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8960.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.4020.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4130.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1850.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.5120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4710.
+
+[it 02/40] train full= 75.0% grasp= 95.8% rew=-4.655 kl=0.0454 ep_done=7 early_stop=1 std=0.300 |mu|=0.024 mean|u|=0.237 steps=1476 err=0 t=189s || val full= 77.1% rew=-3.069 by_size={'(100, 70, 1.6)': 0.875, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.25, '(100, 70, 0.8)': 0.875, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 1.0} (val 95s)
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.6530.
+
+[it 03/40] train full= 89.6% grasp= 97.9% rew=-0.795 kl=0.0384 ep_done=7 early_stop=1 std=0.300 |mu|=0.031 mean|u|=0.239 steps=1506 err=0 t=93s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7890.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6990.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.5860.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.1420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7910.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4430.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7260.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.8060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9090.
+
+[it 04/40] train full= 62.5% grasp= 85.4% rew=-5.591 kl=0.0466 ep_done=6 early_stop=1 std=0.300 |mu|=0.047 mean|u|=0.243 steps=1326 err=0 t=2086s || val full= 77.1% rew=-4.496 by_size={'(100, 70, 1.6)': 0.75, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 1.0} (val 93s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4690.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8490.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5530.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0400.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9690.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5930.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8010.
+
+[it 05/40] train full= 66.7% grasp= 85.4% rew=-4.850 kl=0.0474 ep_done=8 early_stop=1 std=0.301 |mu|=0.062 mean|u|=0.244 steps=1326 err=0 t=85s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4300.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7080.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2560.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6260.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9080.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4620.
+
+[it 06/40] train full= 81.2% grasp= 87.5% rew=-0.984 kl=0.0357 ep_done=7 early_stop=1 std=0.301 |mu|=0.067 mean|u|=0.249 steps=1356 err=0 t=183s || val full= 77.1% rew=-4.505 by_size={'(100, 70, 1.6)': 0.75, '(80, 60, 1.6)': 0.625, '(50, 50, 1.6)': 0.75, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 1.0} (val 93s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.8970.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.8620.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5910.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.9620.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 58.8800.
+
+[it 07/40] train full= 66.7% grasp= 83.3% rew=-3.321 kl=0.0381 ep_done=7 early_stop=1 std=0.300 |mu|=0.072 mean|u|=0.245 steps=1296 err=0 t=1300s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.7210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3380.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2810.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7010.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7280.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1970.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 14.4620.
+
+[it 08/40] train full= 68.8% grasp= 97.9% rew=-6.288 kl=0.0314 ep_done=5 early_stop=1 std=0.300 |mu|=0.075 mean|u|=0.251 steps=1506 err=0 t=1602s || val full= 75.0% rew=-2.821 by_size={'(100, 70, 1.6)': 0.625, '(80, 60, 1.6)': 0.625, '(50, 50, 1.6)': 0.5, '(100, 70, 0.8)': 0.875, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 1.0} (val 95s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5750.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 52.4600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9470.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.3820.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5620.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.0630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.1590.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8590.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5910.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8110.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5400.
+
+[it 09/40] train full= 68.8% grasp= 97.9% rew=-7.315 kl=0.0322 ep_done=6 early_stop=1 std=0.300 |mu|=0.069 mean|u|=0.247 steps=1506 err=0 t=1922s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9770.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.3160.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7070.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 51.6650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 6. The simulation is unstable. Time = 48.9820.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.4500.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4780.
+
+[it 10/40] train full= 77.1% grasp= 85.4% rew=-1.950 kl=0.0471 ep_done=8 early_stop=1 std=0.300 |mu|=0.072 mean|u|=0.250 steps=1326 err=0 t=1833s || val full= 70.8% rew=-3.918 by_size={'(100, 70, 1.6)': 0.75, '(80, 60, 1.6)': 0.5, '(50, 50, 1.6)': 0.375, '(100, 70, 0.8)': 0.75, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 1.0} (val 96s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4410.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4360.
+
+[it 11/40] train full= 72.9% grasp= 93.8% rew=-3.553 kl=0.0308 ep_done=7 early_stop=1 std=0.300 |mu|=0.075 mean|u|=0.250 steps=1446 err=0 t=1670s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6900.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.6540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5720.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5500.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.5240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5960.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.5630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6110.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7290.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.4490.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3080.
+
+[it 12/40] train full= 58.3% grasp= 87.5% rew=-8.537 kl=0.0486 ep_done=8 early_stop=1 std=0.300 |mu|=0.083 mean|u|=0.250 steps=1356 err=0 t=1656s || val full= 77.1% rew=-2.975 by_size={'(100, 70, 1.6)': 0.625, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.75, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 1.0} (val 91s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8910.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4890.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9360.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8220.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8550.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.5980.
+
+[it 13/40] train full= 68.8% grasp= 93.8% rew=-5.375 kl=0.0344 ep_done=6 early_stop=1 std=0.300 |mu|=0.075 mean|u|=0.250 steps=1446 err=0 t=2010s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.4880.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4070.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5990.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.7180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7330.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.4240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4980.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.3580.
+
+[it 14/40] train full= 58.3% grasp= 85.4% rew=-5.450 kl=0.0493 ep_done=7 early_stop=1 std=0.300 |mu|=0.093 mean|u|=0.260 steps=1326 err=0 t=1796s || val full= 66.7% rew=-4.589 by_size={'(100, 70, 1.6)': 0.625, '(80, 60, 1.6)': 0.5, '(50, 50, 1.6)': 0.5, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 0.875} (val 97s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4390.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0830.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.3500.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6220.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7460.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.5570.
+
+[it 15/40] train full= 62.5% grasp= 91.7% rew=-5.848 kl=0.0365 ep_done=8 early_stop=1 std=0.300 |mu|=0.083 mean|u|=0.258 steps=1416 err=0 t=1558s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5110.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.9990.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7830.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.6610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.0040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2400.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1780.
+
+[it 16/40] train full= 75.0% grasp= 93.8% rew=-3.402 kl=0.0217 ep_done=8 early_stop=0 std=0.300 |mu|=0.091 mean|u|=0.256 steps=1446 err=0 t=2085s || val full= 72.9% rew=-4.642 by_size={'(100, 70, 1.6)': 0.5, '(80, 60, 1.6)': 0.5, '(50, 50, 1.6)': 0.875, '(100, 70, 0.8)': 0.75, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 0.875} (val 92s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4480.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5290.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5870.
+
+[it 17/40] train full= 72.9% grasp= 85.4% rew=-2.656 kl=0.0181 ep_done=8 early_stop=0 std=0.300 |mu|=0.085 mean|u|=0.255 steps=1326 err=0 t=1685s
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.5420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.7210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.9790.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.7230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.8940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8750.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.1400.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5860.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.0010.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9390.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4410.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3870.
+
+[it 18/40] train full= 58.3% grasp= 81.2% rew=-4.965 kl=0.0173 ep_done=8 early_stop=0 std=0.300 |mu|=0.087 mean|u|=0.255 steps=1266 err=0 t=1940s || val full= 77.1% rew=-3.484 by_size={'(100, 70, 1.6)': 0.75, '(80, 60, 1.6)': 0.625, '(50, 50, 1.6)': 0.875, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 1.0} (val 90s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5990.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8360.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.0260.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7490.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9830.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6380.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0330.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9450.
+
+[it 19/40] train full= 50.0% grasp= 85.4% rew=-8.050 kl=0.0166 ep_done=8 early_stop=0 std=0.300 |mu|=0.088 mean|u|=0.256 steps=1326 err=0 t=701s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2480.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.6210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2520.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2020.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.5660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4390.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3860.
+
+[it 20/40] train full= 79.2% grasp= 97.9% rew=-3.373 kl=0.0098 ep_done=8 early_stop=0 std=0.300 |mu|=0.083 mean|u|=0.253 steps=1506 err=0 t=182s || val full= 81.2% rew=-3.370 by_size={'(100, 70, 1.6)': 0.75, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.875, '(100, 70, 0.8)': 0.75, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 1.0} (val 89s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8320.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.0780.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7900.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0550.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0530.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4680.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4790.
+
+[it 21/40] train full= 60.4% grasp= 87.5% rew=-5.601 kl=0.0187 ep_done=8 early_stop=0 std=0.300 |mu|=0.085 mean|u|=0.260 steps=1356 err=0 t=91s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9920.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.0200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.7570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4730.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4000.
+
+[it 22/40] train full= 66.7% grasp= 85.4% rew=-3.022 kl=0.0205 ep_done=8 early_stop=0 std=0.299 |mu|=0.094 mean|u|=0.260 steps=1326 err=0 t=177s || val full= 68.8% rew=-4.768 by_size={'(100, 70, 1.6)': 0.625, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.5, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 0.875} (val 89s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6020.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.2400.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4910.
+
+[it 23/40] train full= 72.9% grasp= 89.6% rew=-3.830 kl=0.0058 ep_done=8 early_stop=0 std=0.299 |mu|=0.082 mean|u|=0.256 steps=1386 err=0 t=91s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.8290.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5990.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2310.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6930.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.9100.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6310.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8590.
+
+[it 24/40] train full= 45.8% grasp= 70.8% rew=-5.413 kl=0.0053 ep_done=8 early_stop=0 std=0.299 |mu|=0.098 mean|u|=0.265 steps=1116 err=0 t=170s || val full= 66.7% rew=-5.293 by_size={'(100, 70, 1.6)': 0.5, '(80, 60, 1.6)': 0.5, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 0.875} (val 89s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3410.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3590.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6080.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1440.
+
+[it 25/40] train full= 56.2% grasp= 79.2% rew=-5.351 kl=0.0047 ep_done=8 early_stop=0 std=0.299 |mu|=0.093 mean|u|=0.260 steps=1236 err=0 t=91s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1110.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.3880.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.7600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.0570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7750.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8640.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3360.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.6030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5220.
+
+[it 26/40] train full= 68.8% grasp= 87.5% rew=-4.359 kl=0.0009 ep_done=8 early_stop=0 std=0.299 |mu|=0.097 mean|u|=0.260 steps=1356 err=0 t=181s || val full= 72.9% rew=-3.551 by_size={'(100, 70, 1.6)': 0.5, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.875, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 0.875} (val 91s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9360.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7670.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9620.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.7690.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1640.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.8060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7730.
+
+[it 27/40] train full= 58.3% grasp= 87.5% rew=-6.663 kl=0.0071 ep_done=8 early_stop=0 std=0.299 |mu|=0.100 mean|u|=0.258 steps=1356 err=0 t=90s
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 51.2100.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8330.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.2760.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5430.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2900.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1950.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.3370.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0770.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9470.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0490.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3630.
+
+[it 28/40] train full= 60.4% grasp= 89.6% rew=-7.034 kl=0.0089 ep_done=8 early_stop=0 std=0.299 |mu|=0.094 mean|u|=0.260 steps=1386 err=0 t=182s || val full= 70.8% rew=-3.933 by_size={'(100, 70, 1.6)': 0.5, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.875, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 0.75} (val 88s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6260.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5800.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.4830.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3790.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6670.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5590.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.9880.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6600.
+
+[it 29/40] train full= 60.4% grasp= 87.5% rew=-7.254 kl=0.0011 ep_done=8 early_stop=0 std=0.299 |mu|=0.094 mean|u|=0.256 steps=1356 err=0 t=90s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 16.9810.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9470.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7370.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7530.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2740.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2850.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3640.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7890.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.3320.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9110.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2880.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8100.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.2220.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9020.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0740.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5050.
+
+[it 30/40] train full= 58.3% grasp= 85.4% rew=-6.538 kl=0.0013 ep_done=8 early_stop=0 std=0.299 |mu|=0.101 mean|u|=0.266 steps=1326 err=0 t=177s || val full= 62.5% rew=-6.478 by_size={'(100, 70, 1.6)': 0.375, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.625, '(100, 70, 3.2)': 0.75} (val 92s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8480.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4140.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3820.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3930.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5960.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3920.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6800.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5130.
+
+[it 31/40] train full= 41.7% grasp= 77.1% rew=-8.814 kl=0.0011 ep_done=8 early_stop=0 std=0.299 |mu|=0.100 mean|u|=0.263 steps=1206 err=0 t=81s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6930.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1910.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9930.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1830.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9680.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0740.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.1200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.5750.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5850.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1370.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4130.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7010.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.3040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 15.5470.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2790.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.7550.
+
+[it 32/40] train full= 41.7% grasp= 81.2% rew=-9.356 kl=0.0008 ep_done=8 early_stop=0 std=0.299 |mu|=0.087 mean|u|=0.257 steps=1266 err=0 t=173s || val full= 62.5% rew=-6.477 by_size={'(100, 70, 1.6)': 0.25, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 0.75} (val 89s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.9710.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7920.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.0530.
+
+[it 33/40] train full= 79.2% grasp= 95.8% rew=-3.775 kl=0.0022 ep_done=8 early_stop=0 std=0.299 |mu|=0.096 mean|u|=0.262 steps=1476 err=0 t=91s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6860.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3890.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.5120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5410.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9890.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1340.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0020.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9820.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9820.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3560.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4430.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7220.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 50.5940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.9630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 13.9320.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4120.
+
+[it 34/40] train full= 43.8% grasp= 83.3% rew=-10.011 kl=0.0029 ep_done=8 early_stop=0 std=0.299 |mu|=0.090 mean|u|=0.260 steps=1296 err=0 t=177s || val full= 64.6% rew=-5.576 by_size={'(100, 70, 1.6)': 0.375, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.5, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 0.75} (val 92s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.6180.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6410.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.3650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6790.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.3110.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4590.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6380.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 13.9090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 51.0470.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0670.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6390.
+
+[it 35/40] train full= 58.3% grasp= 85.4% rew=-6.885 kl=-0.0000 ep_done=8 early_stop=0 std=0.299 |mu|=0.093 mean|u|=0.258 steps=1326 err=0 t=92s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2280.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.1630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.1750.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.0740.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.5130.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7240.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3850.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.1310.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.7700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.1820.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3570.
+
+[it 36/40] train full= 58.3% grasp= 89.6% rew=-7.245 kl=-0.0002 ep_done=8 early_stop=0 std=0.299 |mu|=0.097 mean|u|=0.258 steps=1386 err=0 t=176s || val full= 68.8% rew=-5.329 by_size={'(100, 70, 1.6)': 0.5, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.75, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.625, '(100, 70, 3.2)': 0.875} (val 87s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5280.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.6510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2530.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 7. The simulation is unstable. Time = 49.0140.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8430.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.9050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.5980.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.7850.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0010.
+
+[it 37/40] train full= 39.6% grasp= 70.8% rew=-7.623 kl=0.0002 ep_done=8 early_stop=0 std=0.299 |mu|=0.107 mean|u|=0.263 steps=1116 err=0 t=79s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2390.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 16.8980.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.6870.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9530.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.5290.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2330.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7920.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 14.7250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7720.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2570.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9510.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6790.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.9650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7930.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6080.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7790.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8430.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8280.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7590.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.1940.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6660.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 14.6150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8580.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5160.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.6630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2720.
+
+[it 38/40] train full= 35.4% grasp= 85.4% rew=-11.946 kl=0.0012 ep_done=8 early_stop=0 std=0.299 |mu|=0.087 mean|u|=0.260 steps=1326 err=0 t=175s || val full= 66.7% rew=-5.558 by_size={'(100, 70, 1.6)': 0.375, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.75, '(100, 70, 2.4)': 0.75, '(100, 70, 3.2)': 0.75} (val 87s)
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3230.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4440.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4530.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8380.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4550.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.6350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.3540.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.4870.
+
+[it 39/40] train full= 52.1% grasp= 77.1% rew=-6.146 kl=0.0009 ep_done=8 early_stop=0 std=0.299 |mu|=0.099 mean|u|=0.262 steps=1206 err=0 t=86s
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4380.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7080.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 47.8390.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8080.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.0880.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.2450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7440.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.8120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5030.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.8600.
+
+[it 40/40] train full= 56.2% grasp= 75.0% rew=-3.727 kl=0.0017 ep_done=8 early_stop=0 std=0.299 |mu|=0.106 mean|u|=0.263 steps=1176 err=0 t=176s || val full= 68.8% rew=-4.370 by_size={'(100, 70, 1.6)': 0.5, '(80, 60, 1.6)': 0.75, '(50, 50, 1.6)': 0.625, '(100, 70, 0.8)': 0.625, '(100, 70, 2.4)': 0.875, '(100, 70, 3.2)': 0.75} (val 94s)
+DONE training: 40 iters in 27407.7s, zero val full=83.3%, best val full=83.3% (iter 0)
+final eval: /workspace/benben/.venv/bin/python -u /workspace/benben/eval_v10_hold.py --n 8 --policy /workspace/benben/policy_v10_hold.npz --out /workspace/benben/metrics_v10_hold.json --workers 2
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.4190.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.6650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.9010.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.4170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.9610.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.4170.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.9610.
+
+benchmark_std {'v09_zero': 0.8542, 'v10_zero': 0.8542, 'v10_rl': 0.8542} elapsed 221
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.4060.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7860.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6330.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2420.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6630.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7860.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.6330.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.3700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.2420.
+
+benchmark_dr {'v09_zero': 0.3958, 'v10_zero': 0.8333, 'v10_rl': 0.8333} elapsed 481
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.6680.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.7320.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.7840.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 40.7840.
+
+heldout_std {'v09_zero': 0.9167, 'v10_zero': 0.9167, 'v10_rl': 0.9167} elapsed 706
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 19.8260.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 49.0520.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.0340.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.7070.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 49.5050.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.5800.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.2210.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 48.7090.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 50.0340.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 48.7070.
+
+heldout_dr {'v09_zero': 0.5833, 'v10_zero': 0.8125, 'v10_rl': 0.7292} elapsed 967
+saved /workspace/benben/metrics_v10_hold.json
+ALL_DONE

@@ -1,0 +1,1872 @@
+{
+  "version": "v1.0_irreg",
+  "iters": [
+    {
+      "iter": 0,
+      "n_episodes": 56,
+      "n_steps": 329,
+      "holding_rate": 0.5892857142857143,
+      "reward_v08_mean": 1.3669239746267474,
+      "reward_train_mean": 4.1595852823459065,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.001,
+      "rollout_s": 39.2,
+      "by_family_pct": {
+        "L": 64.7,
+        "T": 66.7,
+        "bar": 83.3,
+        "cube": 50.0,
+        "dumbbell": 69.2,
+        "random_union": 30.8
+      },
+      "clip_frac": 0.18571566358024694,
+      "approx_kl": 0.01782370425106608,
+      "v_loss": 5.656757989855783,
+      "mu_abs_mean": 0.028095108909038696,
+      "std_mean": 0.3463787159224994,
+      "wall_s": 39.3
+    },
+    {
+      "iter": 1,
+      "n_episodes": 56,
+      "n_steps": 323,
+      "holding_rate": 0.6428571428571429,
+      "reward_v08_mean": 1.4840293424680213,
+      "reward_train_mean": 4.881374015730991,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.0009986218559570393,
+      "rollout_s": 43.8,
+      "by_family_pct": {
+        "L": 57.1,
+        "T": 50.0,
+        "bar": 100.0,
+        "cube": 66.7,
+        "dumbbell": 61.1,
+        "random_union": 69.2
+      },
+      "clip_frac": 0.1890625,
+      "approx_kl": 0.017138818307199054,
+      "v_loss": 5.82183505955606,
+      "mu_abs_mean": 0.05005217785528474,
+      "std_mean": 0.34601231060150434,
+      "val_holding_rate": 0.7333333333333333,
+      "val_reward": 1.697128090333002,
+      "val_is_best": true,
+      "wall_s": 80.3
+    },
+    {
+      "iter": 2,
+      "n_episodes": 56,
+      "n_steps": 324,
+      "holding_rate": 0.6428571428571429,
+      "reward_v08_mean": 1.4893140918803527,
+      "reward_train_mean": 4.964020588776029,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.000994496361621113,
+      "rollout_s": 39.5,
+      "by_family_pct": {
+        "L": 54.5,
+        "T": 50.0,
+        "bar": 60.0,
+        "cube": 71.4,
+        "dumbbell": 75.0,
+        "random_union": 63.6
+      },
+      "clip_frac": 0.2065972222222222,
+      "approx_kl": 0.02161006405993469,
+      "v_loss": 5.336094336619859,
+      "mu_abs_mean": 0.06355382383856958,
+      "std_mean": 0.34532114407522024,
+      "wall_s": 39.5
+    },
+    {
+      "iter": 3,
+      "n_episodes": 56,
+      "n_steps": 334,
+      "holding_rate": 0.5714285714285714,
+      "reward_v08_mean": 1.3476072342967995,
+      "reward_train_mean": 4.135411522223728,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.6071428571428571,
+      "lr_actor": 0.0009876502724060722,
+      "rollout_s": 45.2,
+      "by_family_pct": {
+        "L": 57.1,
+        "T": 25.0,
+        "bar": 100.0,
+        "cube": 33.3,
+        "dumbbell": 64.3,
+        "random_union": 57.1
+      },
+      "clip_frac": 0.15414186507936506,
+      "approx_kl": 0.013724949232641143,
+      "v_loss": 4.782840567822076,
+      "mu_abs_mean": 0.06587444608243878,
+      "std_mean": 0.34469108216676275,
+      "val_holding_rate": 0.7333333333333333,
+      "val_reward": 1.7022775752441996,
+      "val_is_best": true,
+      "wall_s": 84.5
+    },
+    {
+      "iter": 4,
+      "n_episodes": 56,
+      "n_steps": 345,
+      "holding_rate": 0.6785714285714286,
+      "reward_v08_mean": 1.5685374145183881,
+      "reward_train_mean": 4.7853530196859095,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5892857142857143,
+      "lr_actor": 0.0009781279878275369,
+      "rollout_s": 39.0,
+      "by_family_pct": {
+        "L": 91.7,
+        "T": 71.4,
+        "bar": 60.0,
+        "cube": 28.6,
+        "dumbbell": 83.3,
+        "random_union": 53.8
+      },
+      "clip_frac": 0.16822916666666665,
+      "approx_kl": 0.016454783155318817,
+      "v_loss": 5.1843703400241345,
+      "mu_abs_mean": 0.07433786066709115,
+      "std_mean": 0.34481956391407814,
+      "wall_s": 39.0
+    },
+    {
+      "iter": 5,
+      "n_episodes": 56,
+      "n_steps": 335,
+      "holding_rate": 0.6785714285714286,
+      "reward_v08_mean": 1.5760680584284625,
+      "reward_train_mean": 5.079729489539146,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5714285714285714,
+      "lr_actor": 0.0009659912635550003,
+      "rollout_s": 32.2,
+      "by_family_pct": {
+        "L": 50.0,
+        "T": 75.0,
+        "bar": 100.0,
+        "cube": 80.0,
+        "dumbbell": 57.1,
+        "random_union": 75.0
+      },
+      "clip_frac": 0.1685185185185185,
+      "approx_kl": 0.015233970296936608,
+      "v_loss": 5.253464019645092,
+      "mu_abs_mean": 0.08319814463268858,
+      "std_mean": 0.34470839719998336,
+      "val_holding_rate": 0.7666666666666667,
+      "val_reward": 1.7726084646407476,
+      "val_is_best": true,
+      "wall_s": 56.6
+    },
+    {
+      "iter": 6,
+      "n_episodes": 56,
+      "n_steps": 288,
+      "holding_rate": 0.7321428571428571,
+      "reward_v08_mean": 1.6881138385573025,
+      "reward_train_mean": 6.089900001052188,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.3392857142857143,
+      "lr_actor": 0.0009513188109026142,
+      "rollout_s": 22.3,
+      "by_family_pct": {
+        "L": 80.0,
+        "T": 100.0,
+        "bar": 70.0,
+        "cube": 71.4,
+        "dumbbell": 84.6,
+        "random_union": 53.8
+      },
+      "clip_frac": 0.13958333333333334,
+      "approx_kl": 0.01543188750094092,
+      "v_loss": 4.934533635596158,
+      "mu_abs_mean": 0.08720383845159,
+      "std_mean": 0.3438658553272444,
+      "wall_s": 22.3
+    },
+    {
+      "iter": 7,
+      "n_episodes": 56,
+      "n_steps": 336,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.4506825893132722,
+      "reward_train_mean": 4.297383954219886,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5892857142857143,
+      "lr_actor": 0.0009342057863561128,
+      "rollout_s": 26.0,
+      "by_family_pct": {
+        "L": 65.0,
+        "T": 100.0,
+        "bar": 60.0,
+        "cube": 50.0,
+        "dumbbell": 68.8,
+        "random_union": 45.5
+      },
+      "clip_frac": 0.140625,
+      "approx_kl": 0.016686923972382015,
+      "v_loss": 5.119147117610471,
+      "mu_abs_mean": 0.10093400692616133,
+      "std_mean": 0.3427950705010479,
+      "val_holding_rate": 0.7333333333333333,
+      "val_reward": 1.6974636887895342,
+      "val_is_best": false,
+      "wall_s": 51.3
+    },
+    {
+      "iter": 8,
+      "n_episodes": 56,
+      "n_steps": 325,
+      "holding_rate": 0.6785714285714286,
+      "reward_v08_mean": 1.5683933974775712,
+      "reward_train_mean": 4.952502629465438,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5535714285714286,
+      "lr_actor": 0.000914763174446488,
+      "rollout_s": 24.6,
+      "by_family_pct": {
+        "L": 55.6,
+        "T": 100.0,
+        "bar": 100.0,
+        "cube": 71.4,
+        "dumbbell": 55.6,
+        "random_union": 69.2
+      },
+      "clip_frac": 0.13350694444444444,
+      "approx_kl": 0.01594468868632438,
+      "v_loss": 5.919350455090691,
+      "mu_abs_mean": 0.1010515049806207,
+      "std_mean": 0.34148936269413244,
+      "wall_s": 24.6
+    },
+    {
+      "iter": 9,
+      "n_episodes": 56,
+      "n_steps": 324,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.4529378369448158,
+      "reward_train_mean": 4.722821968947626,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.000893117067972718,
+      "rollout_s": 26.1,
+      "by_family_pct": {
+        "L": 53.3,
+        "T": 50.0,
+        "bar": 100.0,
+        "cube": 50.0,
+        "dumbbell": 73.3,
+        "random_union": 60.0
+      },
+      "clip_frac": 0.1657986111111111,
+      "approx_kl": 0.021307211808046383,
+      "v_loss": 4.0419277598520384,
+      "mu_abs_mean": 0.10406674956216662,
+      "std_mean": 0.3415408766064005,
+      "val_holding_rate": 0.75,
+      "val_reward": 1.7354932279741349,
+      "val_is_best": false,
+      "wall_s": 52.0
+    },
+    {
+      "iter": 10,
+      "n_episodes": 56,
+      "n_steps": 344,
+      "holding_rate": 0.5714285714285714,
+      "reward_v08_mean": 1.337444688882337,
+      "reward_train_mean": 3.823047511188086,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.6071428571428571,
+      "lr_actor": 0.0008694078502415797,
+      "rollout_s": 27.6,
+      "by_family_pct": {
+        "L": 62.5,
+        "T": 71.4,
+        "bar": 100.0,
+        "cube": 33.3,
+        "dumbbell": 55.6,
+        "random_union": 44.4
+      },
+      "clip_frac": 0.13368055555555558,
+      "approx_kl": 0.01288896004540648,
+      "v_loss": 3.9391068134588627,
+      "mu_abs_mean": 0.11139288392387854,
+      "std_mean": 0.3411601353383524,
+      "wall_s": 27.6
+    },
+    {
+      "iter": 11,
+      "n_episodes": 56,
+      "n_steps": 317,
+      "holding_rate": 0.6607142857142857,
+      "reward_v08_mean": 1.527563870689989,
+      "reward_train_mean": 5.008826218246427,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5,
+      "lr_actor": 0.0008437892846280353,
+      "rollout_s": 24.6,
+      "by_family_pct": {
+        "L": 66.7,
+        "T": 75.0,
+        "bar": 50.0,
+        "cube": 60.0,
+        "dumbbell": 73.3,
+        "random_union": 58.3
+      },
+      "clip_frac": 0.17766393442622952,
+      "approx_kl": 0.017453432231319305,
+      "v_loss": 4.60015245211031,
+      "mu_abs_mean": 0.1179499682566911,
+      "std_mean": 0.34128134508105606,
+      "val_holding_rate": 0.7166666666666667,
+      "val_reward": 1.6640750166329255,
+      "val_is_best": false,
+      "wall_s": 51.9
+    },
+    {
+      "iter": 12,
+      "n_episodes": 56,
+      "n_steps": 325,
+      "holding_rate": 0.6428571428571429,
+      "reward_v08_mean": 1.4873236640973317,
+      "reward_train_mean": 4.992181987920304,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5,
+      "lr_actor": 0.0008164275173607412,
+      "rollout_s": 26.4,
+      "by_family_pct": {
+        "L": 52.9,
+        "T": 75.0,
+        "bar": 100.0,
+        "cube": 85.7,
+        "dumbbell": 53.8,
+        "random_union": 55.6
+      },
+      "clip_frac": 0.1842013888888889,
+      "approx_kl": 0.018256005348012767,
+      "v_loss": 4.979480686341017,
+      "mu_abs_mean": 0.12349091633915518,
+      "std_mean": 0.34186713778606875,
+      "wall_s": 26.4
+    },
+    {
+      "iter": 13,
+      "n_episodes": 56,
+      "n_steps": 348,
+      "holding_rate": 0.5714285714285714,
+      "reward_v08_mean": 1.3345072763567793,
+      "reward_train_mean": 3.8464944130678953,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.6428571428571429,
+      "lr_actor": 0.0007875,
+      "rollout_s": 28.2,
+      "by_family_pct": {
+        "L": 64.7,
+        "T": 66.7,
+        "bar": 75.0,
+        "cube": 50.0,
+        "dumbbell": 64.3,
+        "random_union": 35.7
+      },
+      "clip_frac": 0.14409722222222224,
+      "approx_kl": 0.01612458017900837,
+      "v_loss": 4.2834186084582715,
+      "mu_abs_mean": 0.12443823773891452,
+      "std_mean": 0.3424487037311308,
+      "val_holding_rate": 0.6833333333333333,
+      "val_reward": 1.5968571585644113,
+      "val_is_best": false,
+      "wall_s": 55.2
+    },
+    {
+      "iter": 14,
+      "n_episodes": 56,
+      "n_steps": 338,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.4505504782348315,
+      "reward_train_mean": 4.678950704770061,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5892857142857143,
+      "lr_actor": 0.000757194338596298,
+      "rollout_s": 26.4,
+      "by_family_pct": {
+        "L": 62.5,
+        "T": 75.0,
+        "bar": 75.0,
+        "cube": 100.0,
+        "dumbbell": 50.0,
+        "random_union": 59.1
+      },
+      "clip_frac": 0.1671489197530864,
+      "approx_kl": 0.016615431839974715,
+      "v_loss": 3.4692802333374697,
+      "mu_abs_mean": 0.12059261588745467,
+      "std_mean": 0.34263409103808745,
+      "wall_s": 26.4
+    },
+    {
+      "iter": 15,
+      "n_episodes": 56,
+      "n_steps": 333,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.438492762566101,
+      "reward_train_mean": 4.202177437303446,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5892857142857143,
+      "lr_actor": 0.0007257070769930776,
+      "rollout_s": 26.0,
+      "by_family_pct": {
+        "L": 62.5,
+        "T": 100.0,
+        "bar": 87.5,
+        "cube": 100.0,
+        "dumbbell": 75.0,
+        "random_union": 42.9
+      },
+      "clip_frac": 0.13314636752136752,
+      "approx_kl": 0.013001476235287274,
+      "v_loss": 4.218480773888647,
+      "mu_abs_mean": 0.1214549372266927,
+      "std_mean": 0.34245426321056116,
+      "val_holding_rate": 0.7333333333333333,
+      "val_reward": 1.7029032229223022,
+      "val_is_best": false,
+      "wall_s": 51.4
+    },
+    {
+      "iter": 16,
+      "n_episodes": 56,
+      "n_steps": 335,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.4490183536462997,
+      "reward_train_mean": 4.362796410516047,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5535714285714286,
+      "lr_actor": 0.0006932424221644924,
+      "rollout_s": 26.4,
+      "by_family_pct": {
+        "L": 94.1,
+        "T": 25.0,
+        "bar": 60.0,
+        "cube": 100.0,
+        "dumbbell": 50.0,
+        "random_union": 47.1
+      },
+      "clip_frac": 0.18585069444444444,
+      "approx_kl": 0.01909306243215968,
+      "v_loss": 4.097108187091207,
+      "mu_abs_mean": 0.12225843263663376,
+      "std_mean": 0.3416305938672551,
+      "wall_s": 26.4
+    },
+    {
+      "iter": 17,
+      "n_episodes": 56,
+      "n_steps": 312,
+      "holding_rate": 0.7857142857142857,
+      "reward_v08_mean": 1.8191775910509826,
+      "reward_train_mean": 6.468123882666246,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4642857142857143,
+      "lr_actor": 0.000660010919854819,
+      "rollout_s": 36.6,
+      "by_family_pct": {
+        "L": 61.5,
+        "T": 85.7,
+        "bar": 100.0,
+        "cube": 100.0,
+        "dumbbell": 66.7,
+        "random_union": 90.0
+      },
+      "clip_frac": 0.14386160714285715,
+      "approx_kl": 0.0148548811040705,
+      "v_loss": 4.364727189821861,
+      "mu_abs_mean": 0.12638784288292398,
+      "std_mean": 0.3419371248969594,
+      "val_holding_rate": 0.7666666666666667,
+      "val_reward": 1.7733484583391077,
+      "val_is_best": true,
+      "wall_s": 77.5
+    },
+    {
+      "iter": 18,
+      "n_episodes": 56,
+      "n_steps": 336,
+      "holding_rate": 0.6964285714285714,
+      "reward_v08_mean": 1.6187111355095631,
+      "reward_train_mean": 5.251190649130712,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5714285714285714,
+      "lr_actor": 0.0006262280891085123,
+      "rollout_s": 41.8,
+      "by_family_pct": {
+        "L": 56.2,
+        "T": 66.7,
+        "bar": 100.0,
+        "cube": 100.0,
+        "dumbbell": 76.9,
+        "random_union": 60.0
+      },
+      "clip_frac": 0.11979166666666667,
+      "approx_kl": 0.011951202377536711,
+      "v_loss": 3.7761321939162165,
+      "mu_abs_mean": 0.1334605238608099,
+      "std_mean": 0.34176964180277297,
+      "wall_s": 41.9
+    },
+    {
+      "iter": 19,
+      "n_episodes": 56,
+      "n_steps": 328,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.445805346233104,
+      "reward_train_mean": 4.687373428709557,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.0005921130245465013,
+      "rollout_s": 39.9,
+      "by_family_pct": {
+        "L": 52.9,
+        "T": 75.0,
+        "bar": 60.0,
+        "cube": 40.0,
+        "dumbbell": 82.4,
+        "random_union": 50.0
+      },
+      "clip_frac": 0.158203125,
+      "approx_kl": 0.013462025822692014,
+      "v_loss": 5.231690359224892,
+      "mu_abs_mean": 0.12498746571311516,
+      "std_mean": 0.3423864374005882,
+      "val_holding_rate": 0.7833333333333333,
+      "val_reward": 1.8051985381119136,
+      "val_is_best": true,
+      "wall_s": 81.1
+    },
+    {
+      "iter": 20,
+      "n_episodes": 56,
+      "n_steps": 312,
+      "holding_rate": 0.7678571428571429,
+      "reward_v08_mean": 1.7722897474515311,
+      "reward_train_mean": 6.500575290360307,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4642857142857143,
+      "lr_actor": 0.0005578869754534986,
+      "rollout_s": 27.1,
+      "by_family_pct": {
+        "L": 77.8,
+        "T": 66.7,
+        "bar": 83.3,
+        "cube": 71.4,
+        "dumbbell": 76.9,
+        "random_union": 77.8
+      },
+      "clip_frac": 0.17410714285714288,
+      "approx_kl": 0.014951668934764337,
+      "v_loss": 3.721460765272476,
+      "mu_abs_mean": 0.11970118303864649,
+      "std_mean": 0.34211706968155425,
+      "wall_s": 27.2
+    },
+    {
+      "iter": 21,
+      "n_episodes": 56,
+      "n_steps": 322,
+      "holding_rate": 0.7321428571428571,
+      "reward_v08_mean": 1.6774399048514377,
+      "reward_train_mean": 5.639504098275906,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.48214285714285715,
+      "lr_actor": 0.0005237719108914878,
+      "rollout_s": 39.5,
+      "by_family_pct": {
+        "L": 61.1,
+        "T": 75.0,
+        "bar": 100.0,
+        "cube": 87.5,
+        "dumbbell": 83.3,
+        "random_union": 66.7
+      },
+      "clip_frac": 0.12109375,
+      "approx_kl": 0.012129737006007849,
+      "v_loss": 4.552764751675222,
+      "mu_abs_mean": 0.13256167687454787,
+      "std_mean": 0.3416273819264515,
+      "val_holding_rate": 0.75,
+      "val_reward": 1.739654538654054,
+      "val_is_best": false,
+      "wall_s": 83.7
+    },
+    {
+      "iter": 22,
+      "n_episodes": 56,
+      "n_steps": 323,
+      "holding_rate": 0.75,
+      "reward_v08_mean": 1.732464883071544,
+      "reward_train_mean": 6.071358550781321,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5,
+      "lr_actor": 0.0004899890801451812,
+      "rollout_s": 39.9,
+      "by_family_pct": {
+        "L": 64.3,
+        "T": 100.0,
+        "bar": 87.5,
+        "cube": 50.0,
+        "dumbbell": 76.9,
+        "random_union": 76.9
+      },
+      "clip_frac": 0.1484375,
+      "approx_kl": 0.012719719997411822,
+      "v_loss": 4.3529388256682395,
+      "mu_abs_mean": 0.13601617821581674,
+      "std_mean": 0.3416226318625007,
+      "wall_s": 39.9
+    },
+    {
+      "iter": 23,
+      "n_episodes": 56,
+      "n_steps": 313,
+      "holding_rate": 0.6071428571428571,
+      "reward_v08_mean": 1.4058401297202945,
+      "reward_train_mean": 4.2859731716799105,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5,
+      "lr_actor": 0.00045675757783550765,
+      "rollout_s": 39.3,
+      "by_family_pct": {
+        "L": 53.8,
+        "T": 80.0,
+        "bar": 83.3,
+        "cube": 50.0,
+        "dumbbell": 83.3,
+        "random_union": 50.0
+      },
+      "clip_frac": 0.16850877192982455,
+      "approx_kl": 0.013899575599786922,
+      "v_loss": 4.427289260735355,
+      "mu_abs_mean": 0.13445555854828442,
+      "std_mean": 0.3413463900863072,
+      "val_holding_rate": 0.6666666666666666,
+      "val_reward": 1.5425168071855266,
+      "val_is_best": false,
+      "wall_s": 84.8
+    },
+    {
+      "iter": 24,
+      "n_episodes": 56,
+      "n_steps": 330,
+      "holding_rate": 0.6607142857142857,
+      "reward_v08_mean": 1.526550007222015,
+      "reward_train_mean": 4.6084212538596745,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.00042429292300692235,
+      "rollout_s": 45.9,
+      "by_family_pct": {
+        "L": 72.7,
+        "T": 33.3,
+        "bar": 40.0,
+        "cube": 57.1,
+        "dumbbell": 85.7,
+        "random_union": 62.5
+      },
+      "clip_frac": 0.18031250000000001,
+      "approx_kl": 0.015757137612798483,
+      "v_loss": 5.208291014370762,
+      "mu_abs_mean": 0.13099978331673054,
+      "std_mean": 0.3410676435701698,
+      "wall_s": 45.9
+    },
+    {
+      "iter": 25,
+      "n_episodes": 56,
+      "n_steps": 323,
+      "holding_rate": 0.5535714285714286,
+      "reward_v08_mean": 1.2977551657708273,
+      "reward_train_mean": 3.9025863486997343,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.0003928056614037019,
+      "rollout_s": 41.3,
+      "by_family_pct": {
+        "L": 56.2,
+        "T": 80.0,
+        "bar": 66.7,
+        "cube": 25.0,
+        "dumbbell": 50.0,
+        "random_union": 54.5
+      },
+      "clip_frac": 0.14583333333333334,
+      "approx_kl": 0.011503082516673202,
+      "v_loss": 4.6147123400941386,
+      "mu_abs_mean": 0.12788179862887114,
+      "std_mean": 0.34036535944279106,
+      "val_holding_rate": 0.6833333333333333,
+      "val_reward": 1.5877345601378172,
+      "val_is_best": false,
+      "wall_s": 82.3
+    },
+    {
+      "iter": 26,
+      "n_episodes": 56,
+      "n_steps": 298,
+      "holding_rate": 0.75,
+      "reward_v08_mean": 1.7367643055538646,
+      "reward_train_mean": 6.389609379956825,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.39285714285714285,
+      "lr_actor": 0.00036250000000000003,
+      "rollout_s": 35.8,
+      "by_family_pct": {
+        "L": 69.2,
+        "T": 100.0,
+        "bar": 77.8,
+        "cube": 85.7,
+        "dumbbell": 75.0,
+        "random_union": 63.6
+      },
+      "clip_frac": 0.13613095238095238,
+      "approx_kl": 0.011698001082985767,
+      "v_loss": 3.5630069353704807,
+      "mu_abs_mean": 0.13999837593180783,
+      "std_mean": 0.34004052694834513,
+      "wall_s": 35.8
+    },
+    {
+      "iter": 27,
+      "n_episodes": 56,
+      "n_steps": 321,
+      "holding_rate": 0.6071428571428571,
+      "reward_v08_mean": 1.4081771580983495,
+      "reward_train_mean": 4.477706751193387,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5178571428571429,
+      "lr_actor": 0.0003335724826392588,
+      "rollout_s": 25.6,
+      "by_family_pct": {
+        "L": 50.0,
+        "T": 100.0,
+        "bar": 83.3,
+        "cube": 66.7,
+        "dumbbell": 66.7,
+        "random_union": 41.7
+      },
+      "clip_frac": 0.13802083333333334,
+      "approx_kl": 0.010701133918024413,
+      "v_loss": 3.9209728846815306,
+      "mu_abs_mean": 0.1411453730551077,
+      "std_mean": 0.3400235066474419,
+      "val_holding_rate": 0.6833333333333333,
+      "val_reward": 1.5909523770916223,
+      "val_is_best": false,
+      "wall_s": 52.6
+    },
+    {
+      "iter": 28,
+      "n_episodes": 56,
+      "n_steps": 334,
+      "holding_rate": 0.5892857142857143,
+      "reward_v08_mean": 1.3669051833371912,
+      "reward_train_mean": 4.095875799134169,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5714285714285714,
+      "lr_actor": 0.0003062107153719647,
+      "rollout_s": 26.7,
+      "by_family_pct": {
+        "L": 42.1,
+        "T": 25.0,
+        "bar": 100.0,
+        "cube": 50.0,
+        "dumbbell": 81.8,
+        "random_union": 58.3
+      },
+      "clip_frac": 0.13950892857142858,
+      "approx_kl": 0.011808313074377772,
+      "v_loss": 4.6479584722257865,
+      "mu_abs_mean": 0.14458629075029056,
+      "std_mean": 0.33933483239717366,
+      "wall_s": 26.8
+    },
+    {
+      "iter": 29,
+      "n_episodes": 56,
+      "n_steps": 309,
+      "holding_rate": 0.75,
+      "reward_v08_mean": 1.733562162625733,
+      "reward_train_mean": 6.208519281554091,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.42857142857142855,
+      "lr_actor": 0.00028059214975842026,
+      "rollout_s": 23.9,
+      "by_family_pct": {
+        "L": 76.9,
+        "T": 40.0,
+        "bar": 60.0,
+        "cube": 100.0,
+        "dumbbell": 84.6,
+        "random_union": 78.9
+      },
+      "clip_frac": 0.10328223270440251,
+      "approx_kl": 0.00813546729355335,
+      "v_loss": 4.161629533895737,
+      "mu_abs_mean": 0.14427855007461685,
+      "std_mean": 0.3393223977620283,
+      "val_holding_rate": 0.7833333333333333,
+      "val_reward": 1.8102772488514907,
+      "val_is_best": true,
+      "wall_s": 49.7
+    },
+    {
+      "iter": 30,
+      "n_episodes": 56,
+      "n_steps": 337,
+      "holding_rate": 0.6607142857142857,
+      "reward_v08_mean": 1.5262504116565443,
+      "reward_train_mean": 4.631487370026273,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5535714285714286,
+      "lr_actor": 0.00025688293202728196,
+      "rollout_s": 26.4,
+      "by_family_pct": {
+        "L": 80.0,
+        "T": 33.3,
+        "bar": 100.0,
+        "cube": 42.9,
+        "dumbbell": 81.8,
+        "random_union": 61.1
+      },
+      "clip_frac": 0.12464256535947713,
+      "approx_kl": 0.010839594746046786,
+      "v_loss": 4.612543398589018,
+      "mu_abs_mean": 0.14043490953021928,
+      "std_mean": 0.3395183441268035,
+      "wall_s": 26.4
+    },
+    {
+      "iter": 31,
+      "n_episodes": 56,
+      "n_steps": 330,
+      "holding_rate": 0.625,
+      "reward_v08_mean": 1.445625508457853,
+      "reward_train_mean": 4.375104401286562,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.00023523682555351208,
+      "rollout_s": 27.0,
+      "by_family_pct": {
+        "L": 61.1,
+        "T": 100.0,
+        "bar": 83.3,
+        "cube": 0.0,
+        "dumbbell": 40.0,
+        "random_union": 84.6
+      },
+      "clip_frac": 0.10130208333333332,
+      "approx_kl": 0.0072484528831267886,
+      "v_loss": 5.2626957061606054,
+      "mu_abs_mean": 0.1462943453464835,
+      "std_mean": 0.33911996674657824,
+      "val_holding_rate": 0.7666666666666667,
+      "val_reward": 1.7697533410296813,
+      "val_is_best": false,
+      "wall_s": 54.3
+    },
+    {
+      "iter": 32,
+      "n_episodes": 56,
+      "n_steps": 306,
+      "holding_rate": 0.7321428571428571,
+      "reward_v08_mean": 1.6831553824813894,
+      "reward_train_mean": 6.040344567021768,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4107142857142857,
+      "lr_actor": 0.0002157942136438873,
+      "rollout_s": 25.1,
+      "by_family_pct": {
+        "L": 73.3,
+        "T": 100.0,
+        "bar": 66.7,
+        "cube": 60.0,
+        "dumbbell": 66.7,
+        "random_union": 78.6
+      },
+      "clip_frac": 0.082125,
+      "approx_kl": 0.006211795033617788,
+      "v_loss": 4.567964556042102,
+      "mu_abs_mean": 0.14899367790129647,
+      "std_mean": 0.33883723571153773,
+      "wall_s": 25.2
+    },
+    {
+      "iter": 33,
+      "n_episodes": 56,
+      "n_steps": 309,
+      "holding_rate": 0.7321428571428571,
+      "reward_v08_mean": 1.692062676495557,
+      "reward_train_mean": 6.2337528464933945,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.44642857142857145,
+      "lr_actor": 0.00019868118909738584,
+      "rollout_s": 25.7,
+      "by_family_pct": {
+        "L": 56.2,
+        "T": 66.7,
+        "bar": 100.0,
+        "cube": 100.0,
+        "dumbbell": 100.0,
+        "random_union": 61.1
+      },
+      "clip_frac": 0.0693691037735849,
+      "approx_kl": 0.00594386523528374,
+      "v_loss": 4.0511586456182185,
+      "mu_abs_mean": 0.147848467854419,
+      "std_mean": 0.33858691871113966,
+      "val_holding_rate": 0.7166666666666667,
+      "val_reward": 1.6594516278343503,
+      "val_is_best": false,
+      "wall_s": 53.6
+    },
+    {
+      "iter": 34,
+      "n_episodes": 56,
+      "n_steps": 325,
+      "holding_rate": 0.6607142857142857,
+      "reward_v08_mean": 1.5392367917915364,
+      "reward_train_mean": 4.974336047126711,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5,
+      "lr_actor": 0.00018400873644499973,
+      "rollout_s": 26.9,
+      "by_family_pct": {
+        "L": 71.4,
+        "T": 66.7,
+        "bar": 100.0,
+        "cube": 66.7,
+        "dumbbell": 70.0,
+        "random_union": 50.0
+      },
+      "clip_frac": 0.10347222222222223,
+      "approx_kl": 0.007829281155165702,
+      "v_loss": 4.598425077916632,
+      "mu_abs_mean": 0.15504095458400857,
+      "std_mean": 0.3382319175114279,
+      "wall_s": 26.9
+    },
+    {
+      "iter": 35,
+      "n_episodes": 56,
+      "n_steps": 321,
+      "holding_rate": 0.6428571428571429,
+      "reward_v08_mean": 1.4855307067829895,
+      "reward_train_mean": 4.700228699082233,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.00017187201217246318,
+      "rollout_s": 25.2,
+      "by_family_pct": {
+        "L": 73.3,
+        "T": 60.0,
+        "bar": 83.3,
+        "cube": 50.0,
+        "dumbbell": 77.8,
+        "random_union": 47.4
+      },
+      "clip_frac": 0.050520833333333334,
+      "approx_kl": 0.004578859520875232,
+      "v_loss": 4.405577261834368,
+      "mu_abs_mean": 0.16214912171970994,
+      "std_mean": 0.33849133307363793,
+      "val_holding_rate": 0.7333333333333333,
+      "val_reward": 1.6931698334984076,
+      "val_is_best": false,
+      "wall_s": 52.4
+    },
+    {
+      "iter": 36,
+      "n_episodes": 56,
+      "n_steps": 310,
+      "holding_rate": 0.5892857142857143,
+      "reward_v08_mean": 1.3653091750441704,
+      "reward_train_mean": 4.07941299364237,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.48214285714285715,
+      "lr_actor": 0.00016234972759392787,
+      "rollout_s": 24.3,
+      "by_family_pct": {
+        "L": 55.6,
+        "T": 57.1,
+        "bar": 40.0,
+        "cube": 60.0,
+        "dumbbell": 81.8,
+        "random_union": 52.6
+      },
+      "clip_frac": 0.06533564814814814,
+      "approx_kl": 0.005612632943819573,
+      "v_loss": 6.11610432416609,
+      "mu_abs_mean": 0.1613447587077346,
+      "std_mean": 0.33835059817823304,
+      "wall_s": 24.3
+    },
+    {
+      "iter": 37,
+      "n_episodes": 56,
+      "n_steps": 304,
+      "holding_rate": 0.7321428571428571,
+      "reward_v08_mean": 1.6961401255344886,
+      "reward_train_mean": 5.9454580075350645,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.42857142857142855,
+      "lr_actor": 0.00015550363837888703,
+      "rollout_s": 24.5,
+      "by_family_pct": {
+        "L": 66.7,
+        "T": 80.0,
+        "bar": 50.0,
+        "cube": 66.7,
+        "dumbbell": 81.2,
+        "random_union": 78.6
+      },
+      "clip_frac": 0.06597222222222222,
+      "approx_kl": 0.005506209870613436,
+      "v_loss": 4.574260438135402,
+      "mu_abs_mean": 0.17022090619553273,
+      "std_mean": 0.33833900628343083,
+      "val_holding_rate": 0.7166666666666667,
+      "val_reward": 1.6533331980547108,
+      "val_is_best": false,
+      "wall_s": 51.0
+    },
+    {
+      "iter": 38,
+      "n_episodes": 56,
+      "n_steps": 292,
+      "holding_rate": 0.8035714285714286,
+      "reward_v08_mean": 1.8485549214145744,
+      "reward_train_mean": 7.109678643298418,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.3392857142857143,
+      "lr_actor": 0.00015137814404296077,
+      "rollout_s": 32.5,
+      "by_family_pct": {
+        "L": 66.7,
+        "T": 50.0,
+        "bar": 100.0,
+        "cube": 100.0,
+        "dumbbell": 100.0,
+        "random_union": 81.2
+      },
+      "clip_frac": 0.044502314814814814,
+      "approx_kl": 0.003683711814795265,
+      "v_loss": 3.832235172977217,
+      "mu_abs_mean": 0.16769108342997843,
+      "std_mean": 0.3381326162743254,
+      "wall_s": 32.6
+    },
+    {
+      "iter": 39,
+      "n_episodes": 56,
+      "n_steps": 329,
+      "holding_rate": 0.6785714285714286,
+      "reward_v08_mean": 1.5755798061091808,
+      "reward_train_mean": 5.201041242731255,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.5357142857142857,
+      "lr_actor": 0.00015,
+      "rollout_s": 35.9,
+      "by_family_pct": {
+        "L": 58.8,
+        "T": 33.3,
+        "bar": 66.7,
+        "cube": 85.7,
+        "dumbbell": 66.7,
+        "random_union": 78.6
+      },
+      "clip_frac": 0.07127700617283951,
+      "approx_kl": 0.005984912656462123,
+      "v_loss": 4.268995601018719,
+      "mu_abs_mean": 0.17223612981388653,
+      "std_mean": 0.33794833268434027,
+      "val_holding_rate": 0.75,
+      "val_reward": 1.7355647121757678,
+      "val_is_best": false,
+      "wall_s": 73.8
+    }
+  ],
+  "val_checks": [
+    {
+      "iter": -1,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7,
+      "reward_v08_mean": 1.6180825545229276,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.5
+        }
+      }
+    },
+    {
+      "iter": 1,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.697128090333002,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.65
+        }
+      }
+    },
+    {
+      "iter": 3,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.7022775752441996,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.5
+        }
+      }
+    },
+    {
+      "iter": 5,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7666666666666667,
+      "reward_v08_mean": 1.7726084646407476,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.65
+        }
+      }
+    },
+    {
+      "iter": 7,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.6974636887895342,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.55
+        }
+      }
+    },
+    {
+      "iter": 9,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.75,
+      "reward_v08_mean": 1.7354932279741349,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.65
+        }
+      }
+    },
+    {
+      "iter": 11,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7166666666666667,
+      "reward_v08_mean": 1.6640750166329255,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.5
+        }
+      }
+    },
+    {
+      "iter": 13,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.6833333333333333,
+      "reward_v08_mean": 1.5968571585644113,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.375
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.5
+        }
+      }
+    },
+    {
+      "iter": 15,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.7029032229223022,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.36666666666666664,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.5
+        }
+      }
+    },
+    {
+      "iter": 17,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7666666666666667,
+      "reward_v08_mean": 1.7733484583391077,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.6
+        }
+      }
+    },
+    {
+      "iter": 19,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7833333333333333,
+      "reward_v08_mean": 1.8051985381119136,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.65
+        }
+      }
+    },
+    {
+      "iter": 21,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.75,
+      "reward_v08_mean": 1.739654538654054,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.55
+        }
+      }
+    },
+    {
+      "iter": 23,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.6666666666666666,
+      "reward_v08_mean": 1.5425168071855266,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.48333333333333334,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.45
+        }
+      }
+    },
+    {
+      "iter": 25,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.6833333333333333,
+      "reward_v08_mean": 1.5877345601378172,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.48333333333333334,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.5
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.6
+        }
+      }
+    },
+    {
+      "iter": 27,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.6833333333333333,
+      "reward_v08_mean": 1.5909523770916223,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.45,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.55
+        }
+      }
+    },
+    {
+      "iter": 29,
+      "is_best": true,
+      "n": 60,
+      "holding_rate": 0.7833333333333333,
+      "reward_v08_mean": 1.8102772488514907,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.6
+        }
+      }
+    },
+    {
+      "iter": 31,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7666666666666667,
+      "reward_v08_mean": 1.7697533410296813,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.43333333333333335,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.7
+        }
+      }
+    },
+    {
+      "iter": 33,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7166666666666667,
+      "reward_v08_mean": 1.6594516278343503,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.45,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.55
+        }
+      }
+    },
+    {
+      "iter": 35,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.6931698334984076,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.48333333333333334,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.6
+        }
+      }
+    },
+    {
+      "iter": 37,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.7166666666666667,
+      "reward_v08_mean": 1.6533331980547108,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.45,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.6
+        }
+      }
+    },
+    {
+      "iter": 39,
+      "is_best": false,
+      "n": 60,
+      "holding_rate": 0.75,
+      "reward_v08_mean": 1.7355647121757678,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.45,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.6
+        }
+      }
+    }
+  ],
+  "batch": 56,
+  "max_workers": 2,
+  "planned_iters": 40,
+  "smoke": false,
+  "bounds": [
+    0.024,
+    0.024,
+    0.024,
+    0.66,
+    0.54,
+    0.30000000000000004
+  ],
+  "v09_nominal_bounds": [
+    0.008,
+    0.008,
+    0.008,
+    0.22,
+    0.18,
+    0.1
+  ],
+  "obs_dim": 49,
+  "val_seed": 910000,
+  "val_n": 60,
+  "init": "exact_zero_residual",
+  "zero_val_holding_rate": 0.7,
+  "best_iter": 29,
+  "best_val_holding_rate": 0.7833333333333333,
+  "elapsed_s": 1934.1,
+  "total_episodes": 2240,
+  "wall_s": 1934.1
+}

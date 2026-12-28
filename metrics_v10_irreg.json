@@ -1,0 +1,3110 @@
+{
+  "version": "v1.0_irreg",
+  "date": "2026-12-27",
+  "method": "v0.9 closed-loop chassis + deep residual PPO (3x wider residual bounds, 49D shape/geometry-aware obs with running normalization, 64x64 actor/critic, dense phase rewards, extra post-close grip decision, hard-shape oversampling, 40 PPO iters)",
+  "policy": "/workspace/benben/policy_v10_irreg.npz",
+  "reference_v09": {
+    "benchmark_seed41000_n60": {
+      "v09_closed_loop_zero": {
+        "n": 60,
+        "holding_rate": 0.85,
+        "reward_v08_mean": 1.9583618885204077,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.38333333333333336,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.85
+          }
+        }
+      },
+      "v09_closed_loop_rl": {
+        "n": 60,
+        "holding_rate": 0.85,
+        "reward_v08_mean": 1.9583618885204077,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.38333333333333336,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.85
+          }
+        }
+      }
+    },
+    "heldout_seeds": {
+      "seed_52000_n60": {
+        "v09_closed_loop_zero": {
+          "n": 60,
+          "holding_rate": 0.7333333333333333,
+          "reward_v08_mean": 1.7027923448816076,
+          "collision_steps_mean": 0.0,
+          "recovery_rate": 0.38333333333333336,
+          "by_family": {
+            "L": {
+              "n": 8,
+              "held_rate": 0.375
+            },
+            "T": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "bar": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "cube": {
+              "n": 8,
+              "held_rate": 1.0
+            },
+            "dumbbell": {
+              "n": 8,
+              "held_rate": 0.625
+            },
+            "random_union": {
+              "n": 20,
+              "held_rate": 0.7
+            }
+          }
+        },
+        "v09_closed_loop_rl": {
+          "n": 60,
+          "holding_rate": 0.7333333333333333,
+          "reward_v08_mean": 1.7027923448816076,
+          "collision_steps_mean": 0.0,
+          "recovery_rate": 0.38333333333333336,
+          "by_family": {
+            "L": {
+              "n": 8,
+              "held_rate": 0.375
+            },
+            "T": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "bar": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "cube": {
+              "n": 8,
+              "held_rate": 1.0
+            },
+            "dumbbell": {
+              "n": 8,
+              "held_rate": 0.625
+            },
+            "random_union": {
+              "n": 20,
+              "held_rate": 0.7
+            }
+          }
+        }
+      },
+      "seed_63000_n60": {
+        "v09_closed_loop_zero": {
+          "n": 60,
+          "holding_rate": 0.7333333333333333,
+          "reward_v08_mean": 1.690918638900124,
+          "collision_steps_mean": 0.0,
+          "recovery_rate": 0.43333333333333335,
+          "by_family": {
+            "L": {
+              "n": 8,
+              "held_rate": 0.75
+            },
+            "T": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "bar": {
+              "n": 8,
+              "held_rate": 0.75
+            },
+            "cube": {
+              "n": 8,
+              "held_rate": 0.5
+            },
+            "dumbbell": {
+              "n": 8,
+              "held_rate": 0.75
+            },
+            "random_union": {
+              "n": 20,
+              "held_rate": 0.75
+            }
+          }
+        },
+        "v09_closed_loop_rl": {
+          "n": 60,
+          "holding_rate": 0.75,
+          "reward_v08_mean": 1.7288250066198587,
+          "collision_steps_mean": 0.0,
+          "recovery_rate": 0.4166666666666667,
+          "by_family": {
+            "L": {
+              "n": 8,
+              "held_rate": 0.75
+            },
+            "T": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "bar": {
+              "n": 8,
+              "held_rate": 0.875
+            },
+            "cube": {
+              "n": 8,
+              "held_rate": 0.5
+            },
+            "dumbbell": {
+              "n": 8,
+              "held_rate": 0.75
+            },
+            "random_union": {
+              "n": 20,
+              "held_rate": 0.75
+            }
+          }
+        }
+      }
+    },
+    "heldout_combined_n120": {
+      "v09_closed_loop_zero": {
+        "n": 120,
+        "holding_rate": 0.7333333333333333,
+        "reward_v08_mean": 1.6968554918908656,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.4083333333333333,
+        "by_family": {
+          "L": {
+            "n": 16,
+            "held_rate": 0.5625
+          },
+          "T": {
+            "n": 16,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 16,
+            "held_rate": 0.8125
+          },
+          "cube": {
+            "n": 16,
+            "held_rate": 0.75
+          },
+          "dumbbell": {
+            "n": 16,
+            "held_rate": 0.6875
+          },
+          "random_union": {
+            "n": 40,
+            "held_rate": 0.725
+          }
+        }
+      },
+      "v09_closed_loop_rl": {
+        "n": 120,
+        "holding_rate": 0.7416666666666667,
+        "reward_v08_mean": 1.7158086757507331,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.4,
+        "by_family": {
+          "L": {
+            "n": 16,
+            "held_rate": 0.5625
+          },
+          "T": {
+            "n": 16,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 16,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 16,
+            "held_rate": 0.75
+          },
+          "dumbbell": {
+            "n": 16,
+            "held_rate": 0.6875
+          },
+          "random_union": {
+            "n": 40,
+            "held_rate": 0.725
+          }
+        }
+      }
+    }
+  },
+  "benchmark_seed41000_n60": {
+    "v10_closed_loop_zero": {
+      "n": 60,
+      "holding_rate": 0.85,
+      "reward_v08_mean": 1.9583618885204077,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.625
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.85
+        }
+      },
+      "episodes": [
+        {
+          "ep": 0,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 20.12,
+          "used_recovery": false
+        },
+        {
+          "ep": 1,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 19.95,
+          "used_recovery": false
+        },
+        {
+          "ep": 2,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 17.86,
+          "used_recovery": true
+        },
+        {
+          "ep": 3,
+          "family": "dumbbell",
+          "holding": false,
+          "obj_z_cm": 14.05,
+          "used_recovery": true
+        },
+        {
+          "ep": 4,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 20.6,
+          "used_recovery": false
+        },
+        {
+          "ep": 5,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 16.72,
+          "used_recovery": true
+        },
+        {
+          "ep": 6,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 24.99,
+          "used_recovery": false
+        },
+        {
+          "ep": 7,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 16.45,
+          "used_recovery": false
+        },
+        {
+          "ep": 8,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 22.2,
+          "used_recovery": true
+        },
+        {
+          "ep": 9,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 21.48,
+          "used_recovery": false
+        },
+        {
+          "ep": 10,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 22.37,
+          "used_recovery": false
+        },
+        {
+          "ep": 11,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 14.72,
+          "used_recovery": true
+        },
+        {
+          "ep": 12,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 19.93,
+          "used_recovery": true
+        },
+        {
+          "ep": 13,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 19.75,
+          "used_recovery": false
+        },
+        {
+          "ep": 14,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.24,
+          "used_recovery": false
+        },
+        {
+          "ep": 15,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 24.57,
+          "used_recovery": false
+        },
+        {
+          "ep": 16,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 17.94,
+          "used_recovery": false
+        },
+        {
+          "ep": 17,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.13,
+          "used_recovery": true
+        },
+        {
+          "ep": 18,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 18.07,
+          "used_recovery": false
+        },
+        {
+          "ep": 19,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 17.53,
+          "used_recovery": false
+        },
+        {
+          "ep": 20,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 16.73,
+          "used_recovery": true
+        },
+        {
+          "ep": 21,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 23.24,
+          "used_recovery": false
+        },
+        {
+          "ep": 22,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 14.9,
+          "used_recovery": false
+        },
+        {
+          "ep": 23,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 19.93,
+          "used_recovery": false
+        },
+        {
+          "ep": 24,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 21.49,
+          "used_recovery": false
+        },
+        {
+          "ep": 25,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 20.19,
+          "used_recovery": false
+        },
+        {
+          "ep": 26,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 20.54,
+          "used_recovery": true
+        },
+        {
+          "ep": 27,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 19.89,
+          "used_recovery": false
+        },
+        {
+          "ep": 28,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 21.8,
+          "used_recovery": false
+        },
+        {
+          "ep": 29,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 20.05,
+          "used_recovery": true
+        },
+        {
+          "ep": 30,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 19.62,
+          "used_recovery": false
+        },
+        {
+          "ep": 31,
+          "family": "L",
+          "holding": false,
+          "obj_z_cm": 1.09,
+          "used_recovery": true
+        },
+        {
+          "ep": 32,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.42,
+          "used_recovery": false
+        },
+        {
+          "ep": 33,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 10.39,
+          "used_recovery": true
+        },
+        {
+          "ep": 34,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 22.24,
+          "used_recovery": false
+        },
+        {
+          "ep": 35,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 19.08,
+          "used_recovery": true
+        },
+        {
+          "ep": 36,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 19.78,
+          "used_recovery": false
+        },
+        {
+          "ep": 37,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 17.03,
+          "used_recovery": true
+        },
+        {
+          "ep": 38,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 24.95,
+          "used_recovery": false
+        },
+        {
+          "ep": 39,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 19.33,
+          "used_recovery": false
+        },
+        {
+          "ep": 40,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 19.99,
+          "used_recovery": false
+        },
+        {
+          "ep": 41,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 15.03,
+          "used_recovery": true
+        },
+        {
+          "ep": 42,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 23.94,
+          "used_recovery": false
+        },
+        {
+          "ep": 43,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 17.89,
+          "used_recovery": false
+        },
+        {
+          "ep": 44,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.11,
+          "used_recovery": true
+        },
+        {
+          "ep": 45,
+          "family": "bar",
+          "holding": false,
+          "obj_z_cm": 1.16,
+          "used_recovery": true
+        },
+        {
+          "ep": 46,
+          "family": "L",
+          "holding": false,
+          "obj_z_cm": 1.04,
+          "used_recovery": true
+        },
+        {
+          "ep": 47,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 19.33,
+          "used_recovery": true
+        },
+        {
+          "ep": 48,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 20.66,
+          "used_recovery": false
+        },
+        {
+          "ep": 49,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 25.93,
+          "used_recovery": false
+        },
+        {
+          "ep": 50,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.52,
+          "used_recovery": false
+        },
+        {
+          "ep": 51,
+          "family": "L",
+          "holding": false,
+          "obj_z_cm": 1.18,
+          "used_recovery": true
+        },
+        {
+          "ep": 52,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 21.1,
+          "used_recovery": false
+        },
+        {
+          "ep": 53,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 17.1,
+          "used_recovery": false
+        },
+        {
+          "ep": 54,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 20.91,
+          "used_recovery": false
+        },
+        {
+          "ep": 55,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 18.34,
+          "used_recovery": false
+        },
+        {
+          "ep": 56,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 20.09,
+          "used_recovery": false
+        },
+        {
+          "ep": 57,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 15.78,
+          "used_recovery": true
+        },
+        {
+          "ep": 58,
+          "family": "dumbbell",
+          "holding": false,
+          "obj_z_cm": 14.79,
+          "used_recovery": true
+        },
+        {
+          "ep": 59,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 2.5,
+          "used_recovery": true
+        }
+      ]
+    },
+    "v10_deep_residual_rl": {
+      "n": 60,
+      "holding_rate": 0.6833333333333333,
+      "reward_v08_mean": 1.5823721426856912,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4,
+      "by_family": {
+        "L": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "bar": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "cube": {
+          "n": 8,
+          "held_rate": 1.0
+        },
+        "dumbbell": {
+          "n": 8,
+          "held_rate": 0.75
+        },
+        "random_union": {
+          "n": 20,
+          "held_rate": 0.45
+        }
+      },
+      "episodes": [
+        {
+          "ep": 0,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 19.86,
+          "used_recovery": false
+        },
+        {
+          "ep": 1,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 19.52,
+          "used_recovery": false
+        },
+        {
+          "ep": 2,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.28,
+          "used_recovery": true
+        },
+        {
+          "ep": 3,
+          "family": "dumbbell",
+          "holding": false,
+          "obj_z_cm": 1.66,
+          "used_recovery": true
+        },
+        {
+          "ep": 4,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 19.6,
+          "used_recovery": false
+        },
+        {
+          "ep": 5,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 16.53,
+          "used_recovery": false
+        },
+        {
+          "ep": 6,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 26.91,
+          "used_recovery": false
+        },
+        {
+          "ep": 7,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 14.93,
+          "used_recovery": false
+        },
+        {
+          "ep": 8,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.05,
+          "used_recovery": true
+        },
+        {
+          "ep": 9,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 21.21,
+          "used_recovery": false
+        },
+        {
+          "ep": 10,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 19.13,
+          "used_recovery": false
+        },
+        {
+          "ep": 11,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 20.3,
+          "used_recovery": false
+        },
+        {
+          "ep": 12,
+          "family": "T",
+          "holding": false,
+          "obj_z_cm": 1.35,
+          "used_recovery": true
+        },
+        {
+          "ep": 13,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 21.08,
+          "used_recovery": false
+        },
+        {
+          "ep": 14,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 0.61,
+          "used_recovery": true
+        },
+        {
+          "ep": 15,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 26.1,
+          "used_recovery": true
+        },
+        {
+          "ep": 16,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 17.67,
+          "used_recovery": false
+        },
+        {
+          "ep": 17,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.13,
+          "used_recovery": true
+        },
+        {
+          "ep": 18,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 17.24,
+          "used_recovery": false
+        },
+        {
+          "ep": 19,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 17.44,
+          "used_recovery": false
+        },
+        {
+          "ep": 20,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.08,
+          "used_recovery": true
+        },
+        {
+          "ep": 21,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 22.39,
+          "used_recovery": true
+        },
+        {
+          "ep": 22,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 14.63,
+          "used_recovery": false
+        },
+        {
+          "ep": 23,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 19.69,
+          "used_recovery": false
+        },
+        {
+          "ep": 24,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 22.59,
+          "used_recovery": false
+        },
+        {
+          "ep": 25,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 19.8,
+          "used_recovery": false
+        },
+        {
+          "ep": 26,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.81,
+          "used_recovery": true
+        },
+        {
+          "ep": 27,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 19.76,
+          "used_recovery": false
+        },
+        {
+          "ep": 28,
+          "family": "dumbbell",
+          "holding": false,
+          "obj_z_cm": 17.67,
+          "used_recovery": true
+        },
+        {
+          "ep": 29,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.92,
+          "used_recovery": true
+        },
+        {
+          "ep": 30,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 19.41,
+          "used_recovery": false
+        },
+        {
+          "ep": 31,
+          "family": "L",
+          "holding": false,
+          "obj_z_cm": 1.09,
+          "used_recovery": true
+        },
+        {
+          "ep": 32,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.81,
+          "used_recovery": false
+        },
+        {
+          "ep": 33,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 16.93,
+          "used_recovery": true
+        },
+        {
+          "ep": 34,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 22.26,
+          "used_recovery": false
+        },
+        {
+          "ep": 35,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.47,
+          "used_recovery": true
+        },
+        {
+          "ep": 36,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 19.93,
+          "used_recovery": false
+        },
+        {
+          "ep": 37,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 20.54,
+          "used_recovery": false
+        },
+        {
+          "ep": 38,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 0.98,
+          "used_recovery": true
+        },
+        {
+          "ep": 39,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 18.99,
+          "used_recovery": false
+        },
+        {
+          "ep": 40,
+          "family": "bar",
+          "holding": false,
+          "obj_z_cm": 1.07,
+          "used_recovery": true
+        },
+        {
+          "ep": 41,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.91,
+          "used_recovery": true
+        },
+        {
+          "ep": 42,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 24.37,
+          "used_recovery": false
+        },
+        {
+          "ep": 43,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 21.71,
+          "used_recovery": false
+        },
+        {
+          "ep": 44,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.82,
+          "used_recovery": true
+        },
+        {
+          "ep": 45,
+          "family": "bar",
+          "holding": false,
+          "obj_z_cm": 1.16,
+          "used_recovery": true
+        },
+        {
+          "ep": 46,
+          "family": "L",
+          "holding": false,
+          "obj_z_cm": 16.79,
+          "used_recovery": true
+        },
+        {
+          "ep": 47,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.1,
+          "used_recovery": true
+        },
+        {
+          "ep": 48,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 20.69,
+          "used_recovery": false
+        },
+        {
+          "ep": 49,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 20.38,
+          "used_recovery": false
+        },
+        {
+          "ep": 50,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 18.73,
+          "used_recovery": false
+        },
+        {
+          "ep": 51,
+          "family": "L",
+          "holding": true,
+          "obj_z_cm": 14.43,
+          "used_recovery": false
+        },
+        {
+          "ep": 52,
+          "family": "T",
+          "holding": true,
+          "obj_z_cm": 27.17,
+          "used_recovery": false
+        },
+        {
+          "ep": 53,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 17.38,
+          "used_recovery": false
+        },
+        {
+          "ep": 54,
+          "family": "cube",
+          "holding": true,
+          "obj_z_cm": 20.0,
+          "used_recovery": false
+        },
+        {
+          "ep": 55,
+          "family": "bar",
+          "holding": true,
+          "obj_z_cm": 18.49,
+          "used_recovery": false
+        },
+        {
+          "ep": 56,
+          "family": "random_union",
+          "holding": true,
+          "obj_z_cm": 19.86,
+          "used_recovery": false
+        },
+        {
+          "ep": 57,
+          "family": "T",
+          "holding": false,
+          "obj_z_cm": 1.32,
+          "used_recovery": true
+        },
+        {
+          "ep": 58,
+          "family": "dumbbell",
+          "holding": true,
+          "obj_z_cm": 15.0,
+          "used_recovery": false
+        },
+        {
+          "ep": 59,
+          "family": "random_union",
+          "holding": false,
+          "obj_z_cm": 1.45,
+          "used_recovery": true
+        }
+      ]
+    },
+    "rl_vs_zero_paired": {
+      "gained": 2,
+      "lost": 12
+    }
+  },
+  "heldout_seeds": {
+    "seed_52000_n60": {
+      "v10_closed_loop_zero": {
+        "n": 60,
+        "holding_rate": 0.7333333333333333,
+        "reward_v08_mean": 1.7027923448816076,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.38333333333333336,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.375
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.7
+          }
+        },
+        "episodes": [
+          {
+            "ep": 0,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 21.63,
+            "used_recovery": false
+          },
+          {
+            "ep": 1,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.24,
+            "used_recovery": true
+          },
+          {
+            "ep": 2,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.4,
+            "used_recovery": true
+          },
+          {
+            "ep": 3,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 1.54,
+            "used_recovery": true
+          },
+          {
+            "ep": 4,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.5,
+            "used_recovery": false
+          },
+          {
+            "ep": 5,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 0.1,
+            "used_recovery": true
+          },
+          {
+            "ep": 6,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.02,
+            "used_recovery": true
+          },
+          {
+            "ep": 7,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 16.17,
+            "used_recovery": false
+          },
+          {
+            "ep": 8,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 22.0,
+            "used_recovery": false
+          },
+          {
+            "ep": 9,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.88,
+            "used_recovery": false
+          },
+          {
+            "ep": 10,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.21,
+            "used_recovery": false
+          },
+          {
+            "ep": 11,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 15.16,
+            "used_recovery": true
+          },
+          {
+            "ep": 12,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 16.34,
+            "used_recovery": false
+          },
+          {
+            "ep": 13,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 1.71,
+            "used_recovery": true
+          },
+          {
+            "ep": 14,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 24.8,
+            "used_recovery": false
+          },
+          {
+            "ep": 15,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.43,
+            "used_recovery": false
+          },
+          {
+            "ep": 16,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.57,
+            "used_recovery": true
+          },
+          {
+            "ep": 17,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.9,
+            "used_recovery": false
+          },
+          {
+            "ep": 18,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 17.84,
+            "used_recovery": false
+          },
+          {
+            "ep": 19,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 20.96,
+            "used_recovery": false
+          },
+          {
+            "ep": 20,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 18.56,
+            "used_recovery": true
+          },
+          {
+            "ep": 21,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.1,
+            "used_recovery": true
+          },
+          {
+            "ep": 22,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.1,
+            "used_recovery": false
+          },
+          {
+            "ep": 23,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.59,
+            "used_recovery": true
+          },
+          {
+            "ep": 24,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.53,
+            "used_recovery": false
+          },
+          {
+            "ep": 25,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.19,
+            "used_recovery": false
+          },
+          {
+            "ep": 26,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.46,
+            "used_recovery": true
+          },
+          {
+            "ep": 27,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.84,
+            "used_recovery": false
+          },
+          {
+            "ep": 28,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 20.38,
+            "used_recovery": false
+          },
+          {
+            "ep": 29,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.31,
+            "used_recovery": false
+          },
+          {
+            "ep": 30,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.13,
+            "used_recovery": false
+          },
+          {
+            "ep": 31,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 17.86,
+            "used_recovery": false
+          },
+          {
+            "ep": 32,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.52,
+            "used_recovery": true
+          },
+          {
+            "ep": 33,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 20.65,
+            "used_recovery": false
+          },
+          {
+            "ep": 34,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 18.77,
+            "used_recovery": false
+          },
+          {
+            "ep": 35,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 21.02,
+            "used_recovery": true
+          },
+          {
+            "ep": 36,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.86,
+            "used_recovery": false
+          },
+          {
+            "ep": 37,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.64,
+            "used_recovery": false
+          },
+          {
+            "ep": 38,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 16.41,
+            "used_recovery": true
+          },
+          {
+            "ep": 39,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.55,
+            "used_recovery": false
+          },
+          {
+            "ep": 40,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.34,
+            "used_recovery": false
+          },
+          {
+            "ep": 41,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.0,
+            "used_recovery": false
+          },
+          {
+            "ep": 42,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 1.18,
+            "used_recovery": true
+          },
+          {
+            "ep": 43,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 19.99,
+            "used_recovery": false
+          },
+          {
+            "ep": 44,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.47,
+            "used_recovery": true
+          },
+          {
+            "ep": 45,
+            "family": "bar",
+            "holding": false,
+            "obj_z_cm": 1.16,
+            "used_recovery": true
+          },
+          {
+            "ep": 46,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 15.11,
+            "used_recovery": true
+          },
+          {
+            "ep": 47,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 0.1,
+            "used_recovery": true
+          },
+          {
+            "ep": 48,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 21.08,
+            "used_recovery": false
+          },
+          {
+            "ep": 49,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.97,
+            "used_recovery": false
+          },
+          {
+            "ep": 50,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.71,
+            "used_recovery": false
+          },
+          {
+            "ep": 51,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 19.95,
+            "used_recovery": true
+          },
+          {
+            "ep": 52,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 20.02,
+            "used_recovery": false
+          },
+          {
+            "ep": 53,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.34,
+            "used_recovery": false
+          },
+          {
+            "ep": 54,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 18.98,
+            "used_recovery": false
+          },
+          {
+            "ep": 55,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.96,
+            "used_recovery": false
+          },
+          {
+            "ep": 56,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 21.66,
+            "used_recovery": false
+          },
+          {
+            "ep": 57,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.96,
+            "used_recovery": true
+          },
+          {
+            "ep": 58,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 19.02,
+            "used_recovery": true
+          },
+          {
+            "ep": 59,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.99,
+            "used_recovery": false
+          }
+        ]
+      },
+      "v10_deep_residual_rl": {
+        "n": 60,
+        "holding_rate": 0.8166666666666667,
+        "reward_v08_mean": 1.8813178569491493,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.4,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.625
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.75
+          }
+        },
+        "episodes": [
+          {
+            "ep": 0,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 18.99,
+            "used_recovery": true
+          },
+          {
+            "ep": 1,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.24,
+            "used_recovery": true
+          },
+          {
+            "ep": 2,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 17.05,
+            "used_recovery": false
+          },
+          {
+            "ep": 3,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 17.98,
+            "used_recovery": true
+          },
+          {
+            "ep": 4,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 20.2,
+            "used_recovery": false
+          },
+          {
+            "ep": 5,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 14.38,
+            "used_recovery": true
+          },
+          {
+            "ep": 6,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 17.59,
+            "used_recovery": false
+          },
+          {
+            "ep": 7,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 15.65,
+            "used_recovery": false
+          },
+          {
+            "ep": 8,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 22.88,
+            "used_recovery": false
+          },
+          {
+            "ep": 9,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 18.23,
+            "used_recovery": true
+          },
+          {
+            "ep": 10,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 21.83,
+            "used_recovery": false
+          },
+          {
+            "ep": 11,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 14.42,
+            "used_recovery": true
+          },
+          {
+            "ep": 12,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 1.32,
+            "used_recovery": true
+          },
+          {
+            "ep": 13,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 17.5,
+            "used_recovery": true
+          },
+          {
+            "ep": 14,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 26.65,
+            "used_recovery": false
+          },
+          {
+            "ep": 15,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.2,
+            "used_recovery": false
+          },
+          {
+            "ep": 16,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 21.95,
+            "used_recovery": false
+          },
+          {
+            "ep": 17,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.09,
+            "used_recovery": false
+          },
+          {
+            "ep": 18,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 17.56,
+            "used_recovery": false
+          },
+          {
+            "ep": 19,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.41,
+            "used_recovery": false
+          },
+          {
+            "ep": 20,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 17.77,
+            "used_recovery": false
+          },
+          {
+            "ep": 21,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 15.11,
+            "used_recovery": false
+          },
+          {
+            "ep": 22,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.96,
+            "used_recovery": false
+          },
+          {
+            "ep": 23,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.59,
+            "used_recovery": true
+          },
+          {
+            "ep": 24,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.68,
+            "used_recovery": false
+          },
+          {
+            "ep": 25,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.65,
+            "used_recovery": false
+          },
+          {
+            "ep": 26,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.51,
+            "used_recovery": true
+          },
+          {
+            "ep": 27,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.65,
+            "used_recovery": false
+          },
+          {
+            "ep": 28,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 21.03,
+            "used_recovery": false
+          },
+          {
+            "ep": 29,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.27,
+            "used_recovery": false
+          },
+          {
+            "ep": 30,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.99,
+            "used_recovery": false
+          },
+          {
+            "ep": 31,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 17.62,
+            "used_recovery": true
+          },
+          {
+            "ep": 32,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.14,
+            "used_recovery": true
+          },
+          {
+            "ep": 33,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 19.69,
+            "used_recovery": false
+          },
+          {
+            "ep": 34,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 18.43,
+            "used_recovery": false
+          },
+          {
+            "ep": 35,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.45,
+            "used_recovery": true
+          },
+          {
+            "ep": 36,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 19.19,
+            "used_recovery": false
+          },
+          {
+            "ep": 37,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.93,
+            "used_recovery": false
+          },
+          {
+            "ep": 38,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 15.34,
+            "used_recovery": true
+          },
+          {
+            "ep": 39,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.61,
+            "used_recovery": false
+          },
+          {
+            "ep": 40,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.39,
+            "used_recovery": false
+          },
+          {
+            "ep": 41,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.59,
+            "used_recovery": false
+          },
+          {
+            "ep": 42,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 1.18,
+            "used_recovery": true
+          },
+          {
+            "ep": 43,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 19.29,
+            "used_recovery": false
+          },
+          {
+            "ep": 44,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.47,
+            "used_recovery": true
+          },
+          {
+            "ep": 45,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 18.6,
+            "used_recovery": true
+          },
+          {
+            "ep": 46,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 22.02,
+            "used_recovery": true
+          },
+          {
+            "ep": 47,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 0.1,
+            "used_recovery": true
+          },
+          {
+            "ep": 48,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 21.2,
+            "used_recovery": false
+          },
+          {
+            "ep": 49,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.27,
+            "used_recovery": false
+          },
+          {
+            "ep": 50,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.21,
+            "used_recovery": false
+          },
+          {
+            "ep": 51,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.48,
+            "used_recovery": true
+          },
+          {
+            "ep": 52,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 1.28,
+            "used_recovery": true
+          },
+          {
+            "ep": 53,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.78,
+            "used_recovery": false
+          },
+          {
+            "ep": 54,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.14,
+            "used_recovery": false
+          },
+          {
+            "ep": 55,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.61,
+            "used_recovery": false
+          },
+          {
+            "ep": 56,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 22.41,
+            "used_recovery": false
+          },
+          {
+            "ep": 57,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.01,
+            "used_recovery": true
+          },
+          {
+            "ep": 58,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 16.52,
+            "used_recovery": true
+          },
+          {
+            "ep": 59,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 24.46,
+            "used_recovery": true
+          }
+        ]
+      },
+      "rl_vs_zero_paired": {
+        "gained": 9,
+        "lost": 4
+      }
+    },
+    "seed_63000_n60": {
+      "v10_closed_loop_zero": {
+        "n": 60,
+        "holding_rate": 0.7333333333333333,
+        "reward_v08_mean": 1.6906750736420277,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.43333333333333335,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.5
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.7
+          }
+        },
+        "episodes": [
+          {
+            "ep": 0,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 17.81,
+            "used_recovery": false
+          },
+          {
+            "ep": 1,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.32,
+            "used_recovery": true
+          },
+          {
+            "ep": 2,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 17.11,
+            "used_recovery": false
+          },
+          {
+            "ep": 3,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 22.5,
+            "used_recovery": false
+          },
+          {
+            "ep": 4,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.8,
+            "used_recovery": true
+          },
+          {
+            "ep": 5,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.0,
+            "used_recovery": true
+          },
+          {
+            "ep": 6,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.97,
+            "used_recovery": false
+          },
+          {
+            "ep": 7,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.54,
+            "used_recovery": false
+          },
+          {
+            "ep": 8,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 0.66,
+            "used_recovery": true
+          },
+          {
+            "ep": 9,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.88,
+            "used_recovery": true
+          },
+          {
+            "ep": 10,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.26,
+            "used_recovery": false
+          },
+          {
+            "ep": 11,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.21,
+            "used_recovery": true
+          },
+          {
+            "ep": 12,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 1.7,
+            "used_recovery": true
+          },
+          {
+            "ep": 13,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 16.74,
+            "used_recovery": false
+          },
+          {
+            "ep": 14,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.48,
+            "used_recovery": true
+          },
+          {
+            "ep": 15,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.0,
+            "used_recovery": false
+          },
+          {
+            "ep": 16,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.53,
+            "used_recovery": false
+          },
+          {
+            "ep": 17,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 17.05,
+            "used_recovery": true
+          },
+          {
+            "ep": 18,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 25.46,
+            "used_recovery": false
+          },
+          {
+            "ep": 19,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 24.01,
+            "used_recovery": false
+          },
+          {
+            "ep": 20,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 29.67,
+            "used_recovery": true
+          },
+          {
+            "ep": 21,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 12.34,
+            "used_recovery": true
+          },
+          {
+            "ep": 22,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 20.58,
+            "used_recovery": false
+          },
+          {
+            "ep": 23,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.24,
+            "used_recovery": true
+          },
+          {
+            "ep": 24,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.5,
+            "used_recovery": false
+          },
+          {
+            "ep": 25,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.07,
+            "used_recovery": false
+          },
+          {
+            "ep": 26,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.43,
+            "used_recovery": true
+          },
+          {
+            "ep": 27,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.43,
+            "used_recovery": false
+          },
+          {
+            "ep": 28,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 17.13,
+            "used_recovery": false
+          },
+          {
+            "ep": 29,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 16.46,
+            "used_recovery": false
+          },
+          {
+            "ep": 30,
+            "family": "bar",
+            "holding": false,
+            "obj_z_cm": 1.21,
+            "used_recovery": true
+          },
+          {
+            "ep": 31,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.09,
+            "used_recovery": true
+          },
+          {
+            "ep": 32,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.11,
+            "used_recovery": false
+          },
+          {
+            "ep": 33,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 19.3,
+            "used_recovery": false
+          },
+          {
+            "ep": 34,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 20.02,
+            "used_recovery": false
+          },
+          {
+            "ep": 35,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 15.07,
+            "used_recovery": true
+          },
+          {
+            "ep": 36,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.97,
+            "used_recovery": false
+          },
+          {
+            "ep": 37,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.78,
+            "used_recovery": false
+          },
+          {
+            "ep": 38,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.36,
+            "used_recovery": false
+          },
+          {
+            "ep": 39,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.61,
+            "used_recovery": true
+          },
+          {
+            "ep": 40,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 17.01,
+            "used_recovery": false
+          },
+          {
+            "ep": 41,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.85,
+            "used_recovery": true
+          },
+          {
+            "ep": 42,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.83,
+            "used_recovery": true
+          },
+          {
+            "ep": 43,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 1.66,
+            "used_recovery": true
+          },
+          {
+            "ep": 44,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 14.39,
+            "used_recovery": true
+          },
+          {
+            "ep": 45,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 20.21,
+            "used_recovery": false
+          },
+          {
+            "ep": 46,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 19.85,
+            "used_recovery": false
+          },
+          {
+            "ep": 47,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 16.91,
+            "used_recovery": false
+          },
+          {
+            "ep": 48,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 21.69,
+            "used_recovery": false
+          },
+          {
+            "ep": 49,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 20.46,
+            "used_recovery": false
+          },
+          {
+            "ep": 50,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 16.95,
+            "used_recovery": true
+          },
+          {
+            "ep": 51,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.66,
+            "used_recovery": false
+          },
+          {
+            "ep": 52,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 21.24,
+            "used_recovery": true
+          },
+          {
+            "ep": 53,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.31,
+            "used_recovery": false
+          },
+          {
+            "ep": 54,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.06,
+            "used_recovery": true
+          },
+          {
+            "ep": 55,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 17.91,
+            "used_recovery": false
+          },
+          {
+            "ep": 56,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.08,
+            "used_recovery": false
+          },
+          {
+            "ep": 57,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 20.18,
+            "used_recovery": false
+          },
+          {
+            "ep": 58,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 1.89,
+            "used_recovery": true
+          },
+          {
+            "ep": 59,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 14.4,
+            "used_recovery": true
+          }
+        ]
+      },
+      "v10_deep_residual_rl": {
+        "n": 60,
+        "holding_rate": 0.75,
+        "reward_v08_mean": 1.7335633073565886,
+        "collision_steps_mean": 0.0,
+        "recovery_rate": 0.36666666666666664,
+        "by_family": {
+          "L": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "T": {
+            "n": 8,
+            "held_rate": 0.75
+          },
+          "bar": {
+            "n": 8,
+            "held_rate": 1.0
+          },
+          "cube": {
+            "n": 8,
+            "held_rate": 0.5
+          },
+          "dumbbell": {
+            "n": 8,
+            "held_rate": 0.875
+          },
+          "random_union": {
+            "n": 20,
+            "held_rate": 0.7
+          }
+        },
+        "episodes": [
+          {
+            "ep": 0,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 17.79,
+            "used_recovery": false
+          },
+          {
+            "ep": 1,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 1.32,
+            "used_recovery": true
+          },
+          {
+            "ep": 2,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 17.19,
+            "used_recovery": true
+          },
+          {
+            "ep": 3,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 18.71,
+            "used_recovery": false
+          },
+          {
+            "ep": 4,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.8,
+            "used_recovery": true
+          },
+          {
+            "ep": 5,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 2.44,
+            "used_recovery": true
+          },
+          {
+            "ep": 6,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 22.11,
+            "used_recovery": true
+          },
+          {
+            "ep": 7,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 21.17,
+            "used_recovery": false
+          },
+          {
+            "ep": 8,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.73,
+            "used_recovery": false
+          },
+          {
+            "ep": 9,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.85,
+            "used_recovery": true
+          },
+          {
+            "ep": 10,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 21.11,
+            "used_recovery": false
+          },
+          {
+            "ep": 11,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.21,
+            "used_recovery": true
+          },
+          {
+            "ep": 12,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 3.37,
+            "used_recovery": true
+          },
+          {
+            "ep": 13,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 17.58,
+            "used_recovery": false
+          },
+          {
+            "ep": 14,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.48,
+            "used_recovery": true
+          },
+          {
+            "ep": 15,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.87,
+            "used_recovery": false
+          },
+          {
+            "ep": 16,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 17.94,
+            "used_recovery": false
+          },
+          {
+            "ep": 17,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.8,
+            "used_recovery": true
+          },
+          {
+            "ep": 18,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 24.64,
+            "used_recovery": false
+          },
+          {
+            "ep": 19,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 23.61,
+            "used_recovery": false
+          },
+          {
+            "ep": 20,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.22,
+            "used_recovery": true
+          },
+          {
+            "ep": 21,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 19.01,
+            "used_recovery": false
+          },
+          {
+            "ep": 22,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 22.06,
+            "used_recovery": false
+          },
+          {
+            "ep": 23,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.24,
+            "used_recovery": true
+          },
+          {
+            "ep": 24,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 21.46,
+            "used_recovery": false
+          },
+          {
+            "ep": 25,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.4,
+            "used_recovery": false
+          },
+          {
+            "ep": 26,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 22.31,
+            "used_recovery": false
+          },
+          {
+            "ep": 27,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 18.27,
+            "used_recovery": false
+          },
+          {
+            "ep": 28,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 16.52,
+            "used_recovery": false
+          },
+          {
+            "ep": 29,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 15.3,
+            "used_recovery": false
+          },
+          {
+            "ep": 30,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 15.9,
+            "used_recovery": true
+          },
+          {
+            "ep": 31,
+            "family": "L",
+            "holding": false,
+            "obj_z_cm": 18.93,
+            "used_recovery": true
+          },
+          {
+            "ep": 32,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 21.07,
+            "used_recovery": false
+          },
+          {
+            "ep": 33,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 19.49,
+            "used_recovery": false
+          },
+          {
+            "ep": 34,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.18,
+            "used_recovery": false
+          },
+          {
+            "ep": 35,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.15,
+            "used_recovery": false
+          },
+          {
+            "ep": 36,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 18.27,
+            "used_recovery": false
+          },
+          {
+            "ep": 37,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.14,
+            "used_recovery": false
+          },
+          {
+            "ep": 38,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 20.43,
+            "used_recovery": false
+          },
+          {
+            "ep": 39,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.61,
+            "used_recovery": true
+          },
+          {
+            "ep": 40,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 17.56,
+            "used_recovery": false
+          },
+          {
+            "ep": 41,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 18.54,
+            "used_recovery": true
+          },
+          {
+            "ep": 42,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 17.88,
+            "used_recovery": true
+          },
+          {
+            "ep": 43,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 21.28,
+            "used_recovery": false
+          },
+          {
+            "ep": 44,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 1.06,
+            "used_recovery": true
+          },
+          {
+            "ep": 45,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.59,
+            "used_recovery": false
+          },
+          {
+            "ep": 46,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 20.05,
+            "used_recovery": false
+          },
+          {
+            "ep": 47,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 17.13,
+            "used_recovery": false
+          },
+          {
+            "ep": 48,
+            "family": "dumbbell",
+            "holding": true,
+            "obj_z_cm": 21.93,
+            "used_recovery": false
+          },
+          {
+            "ep": 49,
+            "family": "cube",
+            "holding": true,
+            "obj_z_cm": 19.43,
+            "used_recovery": false
+          },
+          {
+            "ep": 50,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.1,
+            "used_recovery": false
+          },
+          {
+            "ep": 51,
+            "family": "L",
+            "holding": true,
+            "obj_z_cm": 17.46,
+            "used_recovery": false
+          },
+          {
+            "ep": 52,
+            "family": "T",
+            "holding": false,
+            "obj_z_cm": 1.06,
+            "used_recovery": true
+          },
+          {
+            "ep": 53,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.8,
+            "used_recovery": false
+          },
+          {
+            "ep": 54,
+            "family": "cube",
+            "holding": false,
+            "obj_z_cm": 1.8,
+            "used_recovery": true
+          },
+          {
+            "ep": 55,
+            "family": "bar",
+            "holding": true,
+            "obj_z_cm": 19.18,
+            "used_recovery": false
+          },
+          {
+            "ep": 56,
+            "family": "random_union",
+            "holding": true,
+            "obj_z_cm": 19.72,
+            "used_recovery": false
+          },
+          {
+            "ep": 57,
+            "family": "T",
+            "holding": true,
+            "obj_z_cm": 19.28,
+            "used_recovery": false
+          },
+          {
+            "ep": 58,
+            "family": "dumbbell",
+            "holding": false,
+            "obj_z_cm": 1.97,
+            "used_recovery": true
+          },
+          {
+            "ep": 59,
+            "family": "random_union",
+            "holding": false,
+            "obj_z_cm": 0.37,
+            "used_recovery": true
+          }
+        ]
+      },
+      "rl_vs_zero_paired": {
+        "gained": 5,
+        "lost": 4
+      }
+    }
+  },
+  "training_summary": {
+    "total_episodes": 2240,
+    "wall_s": 1934.1,
+    "best_val_holding_rate": 0.7833333333333333,
+    "best_iter": 29,
+    "zero_val_holding_rate": 0.7,
+    "n_iters": 40,
+    "val_seed": 910000
+  },
+  "heldout_combined_n120": {
+    "v10_closed_loop_zero": {
+      "n": 120,
+      "holding_rate": 0.7333333333333333,
+      "reward_v08_mean": 1.6967337092618175,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.4083333333333333,
+      "by_family": {
+        "L": {
+          "n": 16,
+          "held_rate": 0.5625
+        },
+        "T": {
+          "n": 16,
+          "held_rate": 0.875
+        },
+        "bar": {
+          "n": 16,
+          "held_rate": 0.875
+        },
+        "cube": {
+          "n": 16,
+          "held_rate": 0.75
+        },
+        "dumbbell": {
+          "n": 16,
+          "held_rate": 0.6875
+        },
+        "random_union": {
+          "n": 40,
+          "held_rate": 0.7
+        }
+      }
+    },
+    "v10_deep_residual_rl": {
+      "n": 120,
+      "holding_rate": 0.7833333333333333,
+      "reward_v08_mean": 1.807440582152869,
+      "collision_steps_mean": 0.0,
+      "recovery_rate": 0.38333333333333336,
+      "by_family": {
+        "L": {
+          "n": 16,
+          "held_rate": 0.75
+        },
+        "T": {
+          "n": 16,
+          "held_rate": 0.6875
+        },
+        "bar": {
+          "n": 16,
+          "held_rate": 1.0
+        },
+        "cube": {
+          "n": 16,
+          "held_rate": 0.75
+        },
+        "dumbbell": {
+          "n": 16,
+          "held_rate": 0.875
+        },
+        "random_union": {
+          "n": 40,
+          "held_rate": 0.725
+        }
+      }
+    }
+  },
+  "eval_wall_s": 192.4
+}

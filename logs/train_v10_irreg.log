@@ -1,0 +1,51 @@
+[val zero chassis] held=70.0% rew=1.618 col=0.00 t=29s fams={'L': 87.5, 'T': 75.0, 'bar': 87.5, 'cube': 87.5, 'dumbbell': 62.5, 'random_union': 50.0}
+[it 00/40] train held= 58.9% rew_train=4.160 kl=0.0178 std=0.346 |mu|=0.028 steps=329 t=39s
+[it 01/40] train held= 64.3% rew_train=4.881 kl=0.0171 std=0.346 |mu|=0.050 steps=323 t=80s || val held= 73.3% rew=1.697 fams={'L': 75.0, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 50.0, 'random_union': 65.0}  -> NEW BEST saved (val 36s)
+[it 02/40] train held= 64.3% rew_train=4.964 kl=0.0216 std=0.345 |mu|=0.064 steps=324 t=40s
+[it 03/40] train held= 57.1% rew_train=4.135 kl=0.0137 std=0.345 |mu|=0.066 steps=334 t=84s || val held= 73.3% rew=1.702 fams={'L': 87.5, 'T': 87.5, 'bar': 100.0, 'cube': 100.0, 'dumbbell': 50.0, 'random_union': 50.0}  -> NEW BEST saved (val 39s)
+[it 04/40] train held= 67.9% rew_train=4.785 kl=0.0165 std=0.345 |mu|=0.074 steps=345 t=39s
+[it 05/40] train held= 67.9% rew_train=5.080 kl=0.0152 std=0.345 |mu|=0.083 steps=335 t=57s || val held= 76.7% rew=1.773 fams={'L': 75.0, 'T': 75.0, 'bar': 87.5, 'cube': 87.5, 'dumbbell': 87.5, 'random_union': 65.0}  -> NEW BEST saved (val 24s)
+[it 06/40] train held= 73.2% rew_train=6.090 kl=0.0154 std=0.344 |mu|=0.087 steps=288 t=22s
+[it 07/40] train held= 62.5% rew_train=4.297 kl=0.0167 std=0.343 |mu|=0.101 steps=336 t=51s || val held= 73.3% rew=1.697 fams={'L': 100.0, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 50.0, 'random_union': 55.0} (val 25s)
+[it 08/40] train held= 67.9% rew_train=4.953 kl=0.0159 std=0.341 |mu|=0.101 steps=325 t=25s
+[it 09/40] train held= 62.5% rew_train=4.723 kl=0.0213 std=0.342 |mu|=0.104 steps=324 t=52s || val held= 75.0% rew=1.735 fams={'L': 87.5, 'T': 75.0, 'bar': 87.5, 'cube': 87.5, 'dumbbell': 62.5, 'random_union': 65.0} (val 26s)
+[it 10/40] train held= 57.1% rew_train=3.823 kl=0.0129 std=0.341 |mu|=0.111 steps=344 t=28s
+[it 11/40] train held= 66.1% rew_train=5.009 kl=0.0175 std=0.341 |mu|=0.118 steps=317 t=52s || val held= 71.7% rew=1.664 fams={'L': 75.0, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 75.0, 'random_union': 50.0} (val 27s)
+[it 12/40] train held= 64.3% rew_train=4.992 kl=0.0183 std=0.342 |mu|=0.123 steps=325 t=26s
+[it 13/40] train held= 57.1% rew_train=3.846 kl=0.0161 std=0.342 |mu|=0.124 steps=348 t=55s || val held= 68.3% rew=1.597 fams={'L': 87.5, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 37.5, 'random_union': 50.0} (val 27s)
+[it 14/40] train held= 62.5% rew_train=4.679 kl=0.0166 std=0.343 |mu|=0.121 steps=338 t=26s
+[it 15/40] train held= 62.5% rew_train=4.202 kl=0.0130 std=0.342 |mu|=0.121 steps=333 t=51s || val held= 73.3% rew=1.703 fams={'L': 100.0, 'T': 75.0, 'bar': 100.0, 'cube': 87.5, 'dumbbell': 62.5, 'random_union': 50.0} (val 25s)
+[it 16/40] train held= 62.5% rew_train=4.363 kl=0.0191 std=0.342 |mu|=0.122 steps=335 t=26s
+[it 17/40] train held= 78.6% rew_train=6.468 kl=0.0149 std=0.342 |mu|=0.126 steps=312 t=78s || val held= 76.7% rew=1.773 fams={'L': 87.5, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 75.0, 'random_union': 60.0}  -> NEW BEST saved (val 41s)
+[it 18/40] train held= 69.6% rew_train=5.251 kl=0.0120 std=0.342 |mu|=0.133 steps=336 t=42s
+[it 19/40] train held= 62.5% rew_train=4.687 kl=0.0135 std=0.342 |mu|=0.125 steps=328 t=81s || val held= 78.3% rew=1.805 fams={'L': 87.5, 'T': 75.0, 'bar': 87.5, 'cube': 87.5, 'dumbbell': 87.5, 'random_union': 65.0}  -> NEW BEST saved (val 41s)
+[it 20/40] train held= 76.8% rew_train=6.501 kl=0.0150 std=0.342 |mu|=0.120 steps=312 t=27s
+[it 21/40] train held= 73.2% rew_train=5.640 kl=0.0121 std=0.342 |mu|=0.133 steps=322 t=84s || val held= 75.0% rew=1.740 fams={'L': 87.5, 'T': 75.0, 'bar': 100.0, 'cube': 100.0, 'dumbbell': 62.5, 'random_union': 55.0} (val 44s)
+[it 22/40] train held= 75.0% rew_train=6.071 kl=0.0127 std=0.342 |mu|=0.136 steps=323 t=40s
+[it 23/40] train held= 60.7% rew_train=4.286 kl=0.0139 std=0.341 |mu|=0.134 steps=313 t=85s || val held= 66.7% rew=1.543 fams={'L': 75.0, 'T': 75.0, 'bar': 100.0, 'cube': 87.5, 'dumbbell': 50.0, 'random_union': 45.0} (val 46s)
+[it 24/40] train held= 66.1% rew_train=4.608 kl=0.0158 std=0.341 |mu|=0.131 steps=330 t=46s
+[it 25/40] train held= 55.4% rew_train=3.903 kl=0.0115 std=0.340 |mu|=0.128 steps=323 t=82s || val held= 68.3% rew=1.588 fams={'L': 75.0, 'T': 75.0, 'bar': 87.5, 'cube': 75.0, 'dumbbell': 50.0, 'random_union': 60.0} (val 41s)
+[it 26/40] train held= 75.0% rew_train=6.390 kl=0.0117 std=0.340 |mu|=0.140 steps=298 t=36s
+[it 27/40] train held= 60.7% rew_train=4.478 kl=0.0107 std=0.340 |mu|=0.141 steps=321 t=53s || val held= 68.3% rew=1.591 fams={'L': 75.0, 'T': 75.0, 'bar': 100.0, 'cube': 62.5, 'dumbbell': 62.5, 'random_union': 55.0} (val 27s)
+[it 28/40] train held= 58.9% rew_train=4.096 kl=0.0118 std=0.339 |mu|=0.145 steps=334 t=27s
+[it 29/40] train held= 75.0% rew_train=6.209 kl=0.0081 std=0.339 |mu|=0.144 steps=309 t=50s || val held= 78.3% rew=1.810 fams={'L': 87.5, 'T': 75.0, 'bar': 100.0, 'cube': 100.0, 'dumbbell': 75.0, 'random_union': 60.0}  -> NEW BEST saved (val 26s)
+[it 30/40] train held= 66.1% rew_train=4.631 kl=0.0108 std=0.340 |mu|=0.140 steps=337 t=26s
+[it 31/40] train held= 62.5% rew_train=4.375 kl=0.0072 std=0.339 |mu|=0.146 steps=330 t=54s || val held= 76.7% rew=1.770 fams={'L': 87.5, 'T': 62.5, 'bar': 100.0, 'cube': 87.5, 'dumbbell': 62.5, 'random_union': 70.0} (val 27s)
+[it 32/40] train held= 73.2% rew_train=6.040 kl=0.0062 std=0.339 |mu|=0.149 steps=306 t=25s
+[it 33/40] train held= 73.2% rew_train=6.234 kl=0.0059 std=0.339 |mu|=0.148 steps=309 t=54s || val held= 71.7% rew=1.659 fams={'L': 100.0, 'T': 62.5, 'bar': 100.0, 'cube': 62.5, 'dumbbell': 75.0, 'random_union': 55.0} (val 28s)
+[it 34/40] train held= 66.1% rew_train=4.974 kl=0.0078 std=0.338 |mu|=0.155 steps=325 t=27s
+[it 35/40] train held= 64.3% rew_train=4.700 kl=0.0046 std=0.338 |mu|=0.162 steps=321 t=52s || val held= 73.3% rew=1.693 fams={'L': 75.0, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 62.5, 'random_union': 60.0} (val 27s)
+[it 36/40] train held= 58.9% rew_train=4.079 kl=0.0056 std=0.338 |mu|=0.161 steps=310 t=24s
+[it 37/40] train held= 73.2% rew_train=5.945 kl=0.0055 std=0.338 |mu|=0.170 steps=304 t=51s || val held= 71.7% rew=1.653 fams={'L': 75.0, 'T': 75.0, 'bar': 87.5, 'cube': 87.5, 'dumbbell': 62.5, 'random_union': 60.0} (val 26s)
+[it 38/40] train held= 80.4% rew_train=7.110 kl=0.0037 std=0.338 |mu|=0.168 steps=292 t=33s
+[it 39/40] train held= 67.9% rew_train=5.201 kl=0.0060 std=0.338 |mu|=0.172 steps=329 t=74s || val held= 75.0% rew=1.736 fams={'L': 87.5, 'T': 75.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 62.5, 'random_union': 60.0} (val 38s)
+DONE training: 40 iters in 1934.1s, zero val=70.0%, best val=78.3% (iter 29)
+[bench 41000] v10_closed_loop_zero  : held= 85.0% rew=1.958 col=0.00 rec=38.3% fams={'L': 62.5, 'T': 100.0, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 75.0, 'random_union': 85.0}
+[bench 41000] v10_deep_residual_rl  : held= 68.3% rew=1.582 col=0.00 rec=40.0% fams={'L': 75.0, 'T': 75.0, 'bar': 75.0, 'cube': 100.0, 'dumbbell': 75.0, 'random_union': 45.0}
+[heldout 52000] zero: held= 73.3% rew=1.703 col=0.00 fams={'L': 37.5, 'T': 87.5, 'bar': 87.5, 'cube': 100.0, 'dumbbell': 62.5, 'random_union': 70.0}
+[heldout 52000] rl  : held= 81.7% rew=1.881 col=0.00 fams={'L': 75.0, 'T': 62.5, 'bar': 100.0, 'cube': 100.0, 'dumbbell': 87.5, 'random_union': 75.0}
+[heldout 63000] zero: held= 73.3% rew=1.691 col=0.00 fams={'L': 75.0, 'T': 87.5, 'bar': 87.5, 'cube': 50.0, 'dumbbell': 75.0, 'random_union': 70.0}
+[heldout 63000] rl  : held= 75.0% rew=1.734 col=0.00 fams={'L': 75.0, 'T': 75.0, 'bar': 100.0, 'cube': 50.0, 'dumbbell': 87.5, 'random_union': 70.0}
+[summary] bench zero=85.0% rl=68.3% | heldout120 zero=73.3% rl=78.3%
+Saved /workspace/benben/metrics_v10_irreg.json in 192.4s
+ALL_DONE

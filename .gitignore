@@ -37,3 +37,10 @@ ckpt_v09_irreg/
 # Keep all v0.9 / v0.95 policy weights for deployment
 !policy_v09*.npz
 !policy_v095*.npz
+
+# Keep all v1.0 policy weights for deployment
+!policy_v10*.npz
+
+# v1.0 smoke-test outputs and per-iteration checkpoints
+*_smoke*
+ckpt_v10_*/
